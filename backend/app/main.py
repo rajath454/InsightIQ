@@ -1,0 +1,254 @@
+import os
+import io
+import pandas as pd
+from typing import Dict, Any, Optional
+from fastapi import FastAPI, UploadFile, File, HTTPException, Query
+from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel
+
+from app.core.config import settings
+from app.services.profiling_service import profile_dataset
+from app.services.quality_service import evaluate_data_quality
+from app.services.cleaning_service import apply_cleaning_action
+from app.services.sql_guard_service import execute_sandboxed_sql
+from app.services.copilot_service import generate_copilot_response
+from app.services.analytics_service import compute_rfm_segmentation, detect_anomalies
+
+app = FastAPI(
+    title="InsightIQ API",
+    description="Enterprise-grade AI-Powered Business Intelligence & Analytical Copilot Core",
+    version="1.0.0"
+)
+
+# CORS Configuration
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+# In-memory repository of active DataFrames
+datasets_store: Dict[str, pd.DataFrame] = {}
+datasets_original_store: Dict[str, pd.DataFrame] = {}
+cleaning_audit_logs: Dict[str, list] = {}
+
+# Locate sample data directory
+SAMPLE_DATA_DIR = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+    "sample_data"
+)
+
+SAMPLE_METADATA = {
+    "ecommerce_sales": {
+        "id": "ecommerce_sales",
+        "name": "E-Commerce Global Sales",
+        "category": "Retail & E-Commerce",
+        "description": "1,515 sales orders with revenue, profit, categories, regions, and quality imperfections.",
+        "filename": "ecommerce_sales.csv"
+    },
+    "customer_transactions": {
+        "id": "customer_transactions",
+        "name": "Customer Transactions & RFM",
+        "category": "Customer Analytics",
+        "description": "2,000 multi-channel transactions ideal for RFM segmentation and loyalty tier analysis.",
+        "filename": "customer_transactions.csv"
+    },
+    "retail_inventory": {
+        "id": "retail_inventory",
+        "name": "Retail Inventory & Supply Chain",
+        "category": "Operations",
+        "description": "800 SKUs tracking stock levels, reorder points, warehouse lead times, and unit costs.",
+        "filename": "retail_inventory.csv"
+    },
+    "food_delivery": {
+        "id": "food_delivery",
+        "name": "Food Delivery Operations",
+        "category": "Logistics & Food",
+        "description": "1,200 orders tracking delivery durations, cuisines, customer tips, and ratings.",
+        "filename": "food_delivery.csv"
+    },
+    "banking_transactions": {
+        "id": "banking_transactions",
+        "name": "Banking & Anomaly Surveillance",
+        "category": "Finance",
+        "description": "1,500 banking transactions with high-value flags and balance tracking for anomaly detection.",
+        "filename": "banking_transactions.csv"
+    }
+}
+
+def load_sample_datasets():
+    for dataset_id, meta in SAMPLE_METADATA.items():
+        filepath = os.path.join(SAMPLE_DATA_DIR, meta["filename"])
+        if os.path.exists(filepath):
+            try:
+                df = pd.read_csv(filepath)
+                datasets_store[dataset_id] = df.copy()
+                datasets_original_store[dataset_id] = df.copy()
+                cleaning_audit_logs[dataset_id] = []
+            except Exception as e:
+                print(f"Error loading {filepath}: {e}")
+
+# Load sample data on startup
+load_sample_datasets()
+
+# Pydantic Schemas for Requests
+class CleanActionRequest(BaseModel):
+    action_type: str # remove_duplicates, trim_whitespace, impute_nulls, cap_outliers
+    column: Optional[str] = None
+    method: Optional[str] = "auto"
+
+class SQLQueryRequest(BaseModel):
+    query: str
+    dataset_id: str = "ecommerce_sales"
+
+class CopilotChatRequest(BaseModel):
+    question: str
+    dataset_id: str = "ecommerce_sales"
+    sql_override: Optional[str] = None
+
+# Endpoints
+@app.get("/api/v1/health")
+def health_check():
+    return {
+        "status": "healthy",
+        "service": "InsightIQ Analytical API",
+        "version": "1.0.0",
+        "loaded_datasets": list(datasets_store.keys()),
+        "llm_provider": settings.LLM_PROVIDER
+    }
+
+@app.get("/api/v1/datasets")
+def list_datasets():
+    result = []
+    for d_id, df in datasets_store.items():
+        meta = SAMPLE_METADATA.get(d_id, {
+            "id": d_id,
+            "name": d_id.replace("_", " ").title(),
+            "category": "Custom Upload",
+            "description": "User uploaded dataset.",
+            "filename": f"{d_id}.csv"
+        })
+        result.append({
+            **meta,
+            "row_count": len(df),
+            "column_count": len(df.columns),
+            "has_cleaned_actions": len(cleaning_audit_logs.get(d_id, [])) > 0
+        })
+    return result
+
+@app.get("/api/v1/datasets/{dataset_id}/profile")
+def get_dataset_profile(dataset_id: str):
+    if dataset_id not in datasets_store:
+        raise HTTPException(status_code=404, detail="Dataset not found")
+    df = datasets_store[dataset_id]
+    return profile_dataset(df)
+
+@app.get("/api/v1/datasets/{dataset_id}/quality")
+def get_dataset_quality(dataset_id: str):
+    if dataset_id not in datasets_store:
+        raise HTTPException(status_code=404, detail="Dataset not found")
+    df = datasets_store[dataset_id]
+    return evaluate_data_quality(df)
+
+@app.post("/api/v1/datasets/{dataset_id}/clean")
+def clean_dataset(dataset_id: str, req: CleanActionRequest):
+    if dataset_id not in datasets_store:
+        raise HTTPException(status_code=404, detail="Dataset not found")
+    df = datasets_store[dataset_id]
+    
+    cleaned_df, audit_entry = apply_cleaning_action(
+        df, 
+        action_type=req.action_type, 
+        params={"column": req.column, "method": req.method}
+    )
+    
+    datasets_store[dataset_id] = cleaned_df
+    cleaning_audit_logs.setdefault(dataset_id, []).append(audit_entry)
+    
+    return {
+        "success": True,
+        "audit_entry": audit_entry,
+        "audit_history": cleaning_audit_logs[dataset_id],
+        "profile": profile_dataset(cleaned_df),
+        "quality": evaluate_data_quality(cleaned_df)
+    }
+
+@app.post("/api/v1/datasets/{dataset_id}/revert")
+def revert_dataset(dataset_id: str):
+    if dataset_id not in datasets_original_store:
+        raise HTTPException(status_code=404, detail="Original dataset not found")
+    datasets_store[dataset_id] = datasets_original_store[dataset_id].copy()
+    cleaning_audit_logs[dataset_id] = []
+    return {
+        "success": True,
+        "message": "Dataset reverted to original state.",
+        "quality": evaluate_data_quality(datasets_store[dataset_id])
+    }
+
+@app.post("/api/v1/sql/query")
+def run_sql(req: SQLQueryRequest):
+    if req.dataset_id not in datasets_store:
+        raise HTTPException(status_code=404, detail="Dataset not found")
+    df = datasets_store[req.dataset_id]
+    return execute_sandboxed_sql(df, req.query, table_name="dataset")
+
+@app.post("/api/v1/copilot/chat")
+def copilot_chat(req: CopilotChatRequest):
+    if req.dataset_id not in datasets_store:
+        raise HTTPException(status_code=404, detail="Dataset not found")
+    df = datasets_store[req.dataset_id]
+    return generate_copilot_response(df, req.question, sql_override=req.sql_override)
+
+@app.get("/api/v1/analytics/{dataset_id}/rfm")
+def get_rfm(dataset_id: str):
+    if dataset_id not in datasets_store:
+        raise HTTPException(status_code=404, detail="Dataset not found")
+    df = datasets_store[dataset_id]
+    return compute_rfm_segmentation(df)
+
+@app.get("/api/v1/analytics/{dataset_id}/anomalies")
+def get_anomalies(dataset_id: str):
+    if dataset_id not in datasets_store:
+        raise HTTPException(status_code=404, detail="Dataset not found")
+    df = datasets_store[dataset_id]
+    return detect_anomalies(df)
+
+@app.post("/api/v1/datasets/upload")
+async def upload_dataset(file: UploadFile = File(...)):
+    filename = file.filename
+    content = await file.read()
+    
+    dataset_id = os.path.splitext(filename)[0].lower().replace(" ", "_").replace("-", "_")
+    
+    try:
+        if filename.endswith(".csv"):
+            df = pd.read_csv(io.BytesIO(content))
+        elif filename.endswith((".xlsx", ".xls")):
+            df = pd.read_excel(io.BytesIO(content))
+        else:
+            raise HTTPException(status_code=400, detail="Only CSV and Excel files are supported.")
+            
+        datasets_store[dataset_id] = df.copy()
+        datasets_original_store[dataset_id] = df.copy()
+        cleaning_audit_logs[dataset_id] = []
+        
+        SAMPLE_METADATA[dataset_id] = {
+            "id": dataset_id,
+            "name": dataset_id.replace("_", " ").title(),
+            "category": "User Upload",
+            "description": f"Uploaded file: {filename} with {len(df)} rows and {len(df.columns)} columns.",
+            "filename": filename
+        }
+        
+        return {
+            "success": True,
+            "dataset_id": dataset_id,
+            "row_count": len(df),
+            "col_count": len(df.columns),
+            "profile": profile_dataset(df),
+            "quality": evaluate_data_quality(df)
+        }
+    except Exception as e:
+        raise HTTPException(status_code=400, detail=f"Failed to parse file: {str(e)}")

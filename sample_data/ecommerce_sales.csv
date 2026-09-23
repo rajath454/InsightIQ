@@ -1,0 +1,1516 @@
+order_id,order_date,customer_id,category,sub_category,region,quantity,unit_price,discount,revenue,profit,payment_method,is_returned
+ORD-20240001,2024-12-12,CUST-1139,Office Supplies,Paper,North,5,6.88,0.05,32.68,7.37,Cash on Delivery,No
+ORD-20240002,2024-06-11,CUST-1056,Technology,Laptops,West,1,301.43,0.0,301.43,69.72,Cash on Delivery,No
+ORD-20240003,2024-05-27,CUST-1024,Technology,Smartphones,East,1,852.86,0.05,810.22,75.76,UPI,No
+ORD-20240004,2024-12-09,CUST-1220,Technology,Accessories,East,5,666.66,0.15,2833.3,607.99,Cash on Delivery,No
+ORD-20240005,2024-06-25,CUST-1162,Technology,Laptops,East,2,810.45,0.0,1620.9,255.18,Debit Card,No
+ORD-20240006,2024-03-04,CUST-1118,Technology,Audio,West,2,857.09,0.0,1714.18,407.46,UPI,No
+ORD-20240007,2024-01-26,CUST-1054,Office Supplies,Binders,Central,1,56.35,0.05,53.53,8.69,UPI,No
+ORD-20240008,2024-04-12,CUST-1191,Furniture,Tables,Central,4,535.42,0.05,2034.6,405.12,Net Banking,No
+ORD-20240009,2024-02-29,CUST-1160,Furniture,Bookcases,South,2,162.82,0.2,260.51,69.83,Net Banking,No
+ORD-20240010,2024-09-21,CUST-1184,Furniture,Tables,North,4,373.7,0.2,1195.84,342.92,Cash on Delivery,No
+ORD-20240011,2024-04-12,CUST-1248,Office Supplies,Storage,Central,7,13.37,0.05,88.91,24.13,Debit Card,No
+ORD-20240012,2024-10-29,CUST-1236,Technology,Audio,Central,1,1017.92,0.05,967.02,187.66,Credit Card,No
+ORD-20240013,2024-01-31,CUST-1021,Furniture,Chairs,West,3,102.65,0.1,277.15,55.57,Credit Card,No
+ORD-20240014,2024-03-23,CUST-1237,Office Supplies,Binders,Central,8,14.63,0.2,93.63,19.62,Debit Card,No
+ORD-20240015,2024-08-03,CUST-1058,Furniture,Bookcases,Central,4,285.34,0.0,1141.36,85.42,Debit Card,Yes
+ORD-20240016,2024-03-24,CUST-1138,Office Supplies,Paper,South,1,22.17,0.1,19.95,4.47,Cash on Delivery,No
+ORD-20240017,2024-12-01,CUST-1186,Technology,Accessories,North,1,978.62,0.0,978.62,161.04,Credit Card,No
+ORD-20240018,2024-03-12,CUST-1071,Office Supplies,Storage,West,2,65.04,0.05,123.58,12.64,Debit Card,No
+ORD-20240019,2024-02-06,CUST-1237,Technology,Accessories,South,3,979.23,0.0,2937.69,770.52,Debit Card,No
+ORD-20240020,2024-10-31,CUST-1200,Furniture,Desks,West,1,524.2,0.05,497.99,65.24,UPI,No
+ORD-20240021,2024-10-17,CUST-1080,Office Supplies,Pens,North,5,16.61,0.05,78.9,15.36,Credit Card,No
+ORD-20240022,2024-11-30,CUST-1060,Office Supplies,Binders,West,9,9.27,0.0,83.43,7.14,Credit Card,No
+ORD-20240023,2024-05-02,CUST-1239,Office Supplies,Binders,East,1,48.42,0.2,38.74,7.75,Debit Card,No
+ORD-20240024,2024-01-04,CUST-1117,Furniture,Desks,Central,2,188.74,0.1,339.73,96.9,Cash on Delivery,No
+ORD-20240025,2024-03-02,CUST-1112,Technology,Smartphones,Central,1,631.77,0.1,568.59,88.13,UPI,No
+ORD-20240026,2024-04-12,CUST-1029,Office Supplies,Paper,North,9,55.09,0.1,446.23,121.36,Cash on Delivery,No
+ORD-20240027,2024-01-20,CUST-1023,Furniture,Desks,West,2,441.86,0.1,795.35,221.8,UPI,No
+ORD-20240028,2024-01-04,CUST-1028,Furniture,Desks,North,3,396.78,0.05,1130.82,190.39,Debit Card,No
+ORD-20240029,2024-01-16,CUST-1230,Furniture,Desks,East,1,280.68,0.1,252.61,74.17,Debit Card,No
+ORD-20240030,2024-04-01,CUST-1221,Office Supplies,Paper,South,9,31.53,0.15,241.2,68.24,Debit Card,No
+ORD-20240031,2024-04-13,CUST-1040,Technology,Smartphones,North,1,897.05,0.15,762.49,195.56,Net Banking,No
+ORD-20240032,2024-01-10,CUST-1168,Furniture,Desks,South,4,151.76,0.1,546.34,66.84,Net Banking,No
+ORD-20240033,2024-04-11,CUST-1045,Technology,Audio,Central,1,453.82,0.2,363.06,98.65,UPI,Yes
+ORD-20240034,2024-08-11,CUST-1048,Office Supplies,Pens,East,6,30.93,0.15,157.74,25.02,Credit Card,No
+ORD-20240035,2024-12-15,CUST-1076,Technology,Smartphones,Central,1,468.85,0.1,421.96,41.63,UPI,No
+ORD-20240036,2024-12-16,CUST-1044,Furniture,Tables,Central,2,430.44,0.05,817.84,184.65,Cash on Delivery,No
+ORD-20240037,2024-06-20,CUST-1113,Office Supplies,Paper,South,4,27.79,0.15,94.49,13.62,Cash on Delivery,No
+ORD-20240038,2024-10-18,CUST-1060,Office Supplies,Binders,East,5,54.41,0.2,217.64,19.91,Debit Card,No
+ORD-20240039,2024-09-01,CUST-1147,Technology,Laptops,South,5,103.15,0.2,412.6,68.21,Net Banking,No
+ORD-20240040,2024-09-27,CUST-1132,Technology,Smartphones,West,1,804.47,0.0,804.47,205.1,Credit Card,No
+ORD-20240041,2024-12-12,CUST-1113,Technology,Accessories,Central,1,203.34,0.2,162.67,46.93,Cash on Delivery,No
+ORD-20240042,2024-10-24,CUST-1199,Office Supplies,Pens,Central,8,72.29,0.15,491.57,106.5,Net Banking,No
+ORD-20240043,2024-02-23,CUST-1038,Furniture,Tables,South,3,83.39,0.05,237.66,46.16,Net Banking,No
+ORD-20240044,2024-06-12,CUST-1099,Office Supplies,Binders,Central,7,9.82,0.1,61.87,7.27,Credit Card,No
+ORD-20240045,2024-06-11,CUST-1137,Office Supplies,Pens,Central,6,40.77,0.1,220.16,63.69,Cash on Delivery,No
+ORD-20240046,2024-10-08,CUST-1042,Furniture,Desks,West,4,192.84,0.0,771.36,195.6,Debit Card,No
+ORD-20240047,2024-12-02,CUST-1118,Office Supplies,Paper,South,10,73.02,0.2,584.16,98.48,Credit Card,No
+ORD-20240048,2024-11-20,CUST-1020,Furniture,Desks,West,3,294.63,0.15,751.31,125.44,Credit Card,No
+ORD-20240049,2024-01-08,CUST-1159,Technology,Audio,South,1,307.86,0.0,307.86,35.67,Debit Card,No
+ORD-20240050,2024-08-23,CUST-1246,Office Supplies,Paper,North,4,47.3,0.15,160.82,17.46,Debit Card,No
+ORD-20240051,2024-09-25,CUST-1212,Technology,Laptops,South,1,1118.22,0.15,950.49,83.15,Credit Card,No
+ORD-20240052,2024-09-08,CUST-1087,Furniture,Chairs,North,1,485.89,0.1,437.3,37.55,Net Banking,No
+ORD-20240053,2024-09-09,CUST-1069,Technology,Accessories,Central,2,1154.91,0.15,1963.35,468.79,Cash on Delivery,No
+ORD-20240054,2024-12-08,CUST-1115,Furniture,Tables,South,3,502.41,0.1,1356.51,121.99,Net Banking,No
+ORD-20240055,2024-05-12,CUST-1071,Office Supplies,Pens,Central,8,30.23,0.1,217.66,55.18,UPI,No
+ORD-20240056,2024-10-03,CUST-1125,Office Supplies,Binders,West,7,11.42,0.15,67.95,12.2,Credit Card,No
+ORD-20240057,2024-10-16,CUST-1140,Technology,Accessories,East,1,845.56,0.2,676.45,100.83,UPI,No
+ORD-20240058,2024-09-25,CUST-1047,Furniture,Bookcases,South,1,180.79,0.05,171.75,49.58,Debit Card,No
+ORD-20240059,2024-07-26,CUST-1032,Furniture,Bookcases,East,2,589.09,0.1,1060.36,77.68,Credit Card,No
+ORD-20240060,2024-07-04,CUST-1112, Office Supplies ,Storage,East,3,57.31,0.15,146.14,19.79,Debit Card,No
+ORD-20240061,2024-02-28,CUST-1038,Furniture,Tables,Central,1,103.89,0.15,88.31,20.12,UPI,No
+ORD-20240062,2024-06-23,CUST-1232,Technology,Laptops,West,1,691.78,0.2,553.42,105.26,UPI,No
+ORD-20240063,2024-08-30,CUST-1054,Furniture,Bookcases,East,1,358.43,0.2,286.74,70.37,Credit Card,No
+ORD-20240064,2024-04-19,CUST-1179,Technology,Laptops,West,1,230.01,0.2,184.01,25.07,Credit Card,No
+ORD-20240065,2024-03-05,CUST-1202,Furniture,Desks,East,2,278.08,0.05,528.35,45.66,Cash on Delivery,No
+ORD-20240066,2024-07-10,CUST-1112,Office Supplies,Storage,North,8,37.94,0.1,273.17,50.57,Cash on Delivery,Yes
+ORD-20240067,2024-08-16,CUST-1243,Furniture,Bookcases,North,1,378.08,0.0,378.08,101.29,UPI,No
+ORD-20240068,2024-07-09,CUST-1248,Technology,Accessories,North,1,646.81,0.1,582.13,125.74,Net Banking,No
+ORD-20240069,2024-06-04,CUST-1208,Furniture,Bookcases,Central,2,415.27,0.1,747.49,166.24,Credit Card,No
+ORD-20240070,2024-06-28,CUST-1105, Furniture ,Bookcases,North,4,221.03,0.2,707.3,190.94,Debit Card,No
+ORD-20240071,2024-12-08,CUST-1178,Office Supplies,Pens,West,1,51.91,0.05,49.31,6.72,Credit Card,Yes
+ORD-20240072,2024-11-22,CUST-1233,Office Supplies,Binders,North,5,58.23,,291.15,35.43,Net Banking,No
+ORD-20240073,2024-07-02,CUST-1062,Office Supplies,Binders,West,5,42.38,0.2,169.52,30.68,Cash on Delivery,No
+ORD-20240074,2024-01-01,CUST-1072,Technology,Smartphones,East,1,1043.63,0.15,887.09,116.61,Cash on Delivery,No
+ORD-20240075,2024-05-26,CUST-1116,Office Supplies,Pens,East,8,69.89,0.2,447.3,109.79,Debit Card,No
+ORD-20240076,2024-05-28,CUST-1098,Technology,Accessories,South,2,318.6,0.0,637.2,178.47,Net Banking,No
+ORD-20240077,2024-02-25,CUST-1104,Technology,Audio,South,3,1050.16,0.15,2677.91,196.91,Credit Card,No
+ORD-20240078,2024-05-27,CUST-1244,Furniture,Bookcases,East,4,389.03,0.0,1556.12,416.49,Net Banking,No
+ORD-20240079,2024-02-08,CUST-1194,Technology,Laptops,North,2,319.99,0.1,575.98,97.81,Net Banking,No
+ORD-20240080,2024-06-09,CUST-1144,Furniture,Chairs,South,1,65.75,0.1,59.17,7.47,Debit Card,No
+ORD-20240081,2024-04-08,CUST-1117,Office Supplies,Pens,East,4,51.48,0.15,175.03,30.82,Credit Card,No
+ORD-20240082,2024-09-05,CUST-1246,Furniture,Bookcases,West,2,419.46,0.0,838.92,172.1,UPI,No
+ORD-20240083,2024-09-28,CUST-1075,Furniture,Desks,North,4,599.65,0.0,2398.6,485.01,Net Banking,No
+ORD-20240084,2024-03-26,CUST-1162,Office Supplies,Paper,South,8,73.3,0.1,527.76,134.29,Cash on Delivery,No
+ORD-20240085,2024-02-21,CUST-1023,Office Supplies,Binders,East,1,52.12,0.1,46.91,7.22,UPI,No
+ORD-20240086,2024-04-09,CUST-1233,Technology,Smartphones,West,1,201.98,0.1,181.78,47.45,UPI,No
+ORD-20240087,2024-09-18,CUST-1101,Furniture,Chairs,Central,1,302.27,0.05,287.16,64.77,UPI,No
+ORD-20240088,2024-05-27,CUST-1210,Furniture,Chairs,East,1,188.1,0.15,159.89,20.83,Credit Card,No
+ORD-20240089,2024-12-19,CUST-1179,Furniture,Chairs,East,3,386.95,0.2,928.68,240.98,Net Banking,No
+ORD-20240090,2024-05-24,CUST-1171,Technology,Laptops,Central,1,400.02,0.0,400.02,63.76,Net Banking,No
+ORD-20240091,2024-09-25,CUST-1094,Office Supplies,Binders,South,2,71.41,0.15,121.4,16.31,Net Banking,No
+ORD-20240092,2024-04-17,CUST-1048,Technology,Audio,North,2,164.26,0.2,262.82,22.06,Net Banking,No
+ORD-20240093,2024-08-03,CUST-1053,Technology,Laptops,Central,1,108.17,0.05,102.76,26.81,Debit Card,No
+ORD-20240094,2024-02-20,CUST-1138,Technology,Audio,East,2,940.52,,1881.04,194.27,Debit Card,No
+ORD-20240095,2024-02-19,CUST-1189, Technology ,Smartphones,West,2,67.09,0.05,127.47,16.7,Cash on Delivery,No
+ORD-20240096,2024-01-17,CUST-1186,Technology,Accessories,Central,1,565.52,0.2,452.42,130.05,UPI,No
+ORD-20240097,2024-01-29,CUST-1230,Technology,Laptops,North,3,1198.37,0.15,3055.84,853.29,UPI,No
+ORD-20240098,2024-04-24,CUST-1116,Technology,Smartphones,Central,2,366.27,0.2,586.03,121.54,Cash on Delivery,No
+ORD-20240099,2024-11-17,CUST-1116,Office Supplies,Paper,West,9,68.96,0.05,589.61,97.39,Net Banking,No
+ORD-20240100,2024-02-05,CUST-1212,Furniture,Tables,North,3,215.01,0.1,580.53,103.96,Credit Card,No
+ORD-20240101,2024-02-17,CUST-1105,Office Supplies,Storage,East,9,65.88,0.0,592.92,86.46,Net Banking,No
+ORD-20240102,2024-09-12,CUST-1123,Office Supplies,Paper,South,10,77.63,0.1,698.67,83.09,Credit Card,No
+ORD-20240103,2024-10-25,CUST-1209,Office Supplies,Storage,Central,5,13.62,0.2,54.48,10.84,Cash on Delivery,No
+ORD-20240104,2024-05-11,CUST-1089,Office Supplies,Paper,North,5,50.67,0.0,253.35,35.74,Debit Card,No
+ORD-20240105,2024-05-12,CUST-1040,Office Supplies,Pens,East,1,10.22,0.0,10.22,1.7,UPI,No
+ORD-20240106,2024-06-21,CUST-1169,Office Supplies,Paper,West,3,71.25,0.05,203.06,18.02,Net Banking,No
+ORD-20240107,2024-07-07,CUST-1134,Furniture,Bookcases,East,1,160.72,0.1,144.65,32.7,Credit Card,No
+ORD-20240108,2024-02-16,CUST-1001,Office Supplies,Paper,West,5,5.58,0.05,26.5,3.62,Net Banking,No
+ORD-20240109,2024-06-27,CUST-1235,Furniture,Desks,North,3,320.15,0.0,960.45,163.59,UPI,No
+ORD-20240110,2024-11-07,CUST-1242,Office Supplies,Pens,Central,7,58.21,0.1,366.72,53.06,Net Banking,No
+ORD-20240111,2024-12-04,CUST-1079,Furniture,Chairs,East,1,284.56,0.05,270.33,23.81,Debit Card,No
+ORD-20240112,2024-11-14,CUST-1165,Technology,Laptops,South,1,637.06,0.2,509.65,76.83,Debit Card,No
+ORD-20240113,2024-10-19,CUST-1144,Furniture,Desks,Central,2,137.16,0.0,274.32,50.38,Net Banking,No
+ORD-20240114,2024-11-05,CUST-1070,Office Supplies,Storage,Central,6,69.82,0.05,397.97,85.65,Credit Card,No
+ORD-20240115,2024-11-28,CUST-1023,Technology,Audio,Central,1,581.0,0.1,522.9,140.54,Cash on Delivery,No
+ORD-20240116,2024-06-23,CUST-1026,Furniture,Chairs,East,2,291.85,0.1,525.33,152.49,Credit Card,No
+ORD-20240117,2024-12-22,CUST-1072,Technology,Laptops,West,1,334.91,0.15,284.67,43.75,Net Banking,No
+ORD-20240118,2024-04-07,CUST-1185,Office Supplies,Paper,Central,6,64.19,0.0,385.14,61.2,Debit Card,No
+ORD-20240119,2024-08-05,CUST-1096,Office Supplies,Binders,East,5,73.76,0.15,313.48,28.05,Debit Card,No
+ORD-20240120,2024-03-24,CUST-1087,Office Supplies,Paper,West,7,53.45,0.2,299.32,33.36,Debit Card,No
+ORD-20240121,2024-07-23,CUST-1009,Technology,Smartphones,East,3,138.74,0.0,416.22,99.85,Cash on Delivery,No
+ORD-20240122,2024-06-21,CUST-1156,Furniture,Desks,East,2,130.86,0.15,222.46,52.39,Net Banking,No
+ORD-20240123,2024-06-28,CUST-1196,Technology,Audio,East,2,1160.44,0.05,2204.84,653.56,Net Banking,No
+ORD-20240124,2024-12-28,CUST-1026,Furniture,Desks,Central,2,497.46,0.1,895.43,139.13,Credit Card,No
+ORD-20240125,2024-12-09,CUST-1089,Technology,Audio,North,1,566.72,0.15,481.71,124.2,Net Banking,No
+ORD-20240126,2024-10-04,CUST-1166,Office Supplies,Storage,East,2,22.68,0.1,40.82,3.79,Debit Card,No
+ORD-20240127,2024-04-09,CUST-1055, Furniture ,Tables,South,2,429.8,0.15,730.66,64.46,Cash on Delivery,No
+ORD-20240128,2024-11-04,CUST-1159,Office Supplies,Pens,West,5,13.34,0.05,63.36,10.55,Credit Card,No
+ORD-20240129,2024-08-09,CUST-1106, Furniture ,Chairs,South,2,393.89,0.05,748.39,113.12,Credit Card,No
+ORD-20240130,2024-05-24,CUST-1064,Furniture,Chairs,North,1,573.91,0.15,487.82,77.55,UPI,No
+ORD-20240131,2024-07-31,CUST-1086,Furniture,Desks,South,1,450.45,0.2,360.36,28.9,Net Banking,No
+ORD-20240132,2024-12-10,CUST-1010,Furniture,Desks,East,1,494.44,0.15,420.27,105.89,UPI,No
+ORD-20240133,2024-05-08,CUST-1069,Office Supplies,Pens,North,4,24.0,0.1,86.4,23.25,UPI,No
+ORD-20240134,2024-12-24,CUST-1204,Furniture,Tables,Central,4,541.0,0.1,1947.6,359.2,UPI,No
+ORD-20240135,2024-09-13,CUST-1075,Office Supplies,Pens,East,10,10.92,0.05,103.74,9.17,Net Banking,No
+ORD-20240136,2024-06-17,CUST-1070,Furniture,Desks,North,3,426.27,0.15,1086.99,164.23,Credit Card,No
+ORD-20240137,2024-01-14,CUST-1032,Furniture,Bookcases,North,2,327.33,0.0,654.66,163.47,Debit Card,No
+ORD-20240138,2024-06-21,CUST-1195,Furniture,Bookcases,North,1,254.4,0.2,203.52,31.61,Cash on Delivery,No
+ORD-20240139,2024-07-20,CUST-1099,Furniture,Tables,Central,3,216.06,0.05,615.77,69.45,Credit Card,No
+ORD-20240140,2024-03-08,CUST-1230,Furniture,Tables,West,3,160.16,0.15,408.41,35.54,Credit Card,No
+ORD-20240141,2024-09-04,CUST-1044,Furniture,Bookcases,East,3,437.34,0.1,1180.82,334.51,Cash on Delivery,No
+ORD-20240142,2024-08-02,CUST-1033,Technology,Smartphones,Central,1,322.25,0.1,290.02,73.91,Credit Card,No
+ORD-20240143,2024-06-23,CUST-1119,Furniture,Tables,Central,4,334.39,0.2,1070.05,232.99,UPI,No
+ORD-20240144,2024-07-20,CUST-1039,Office Supplies,Binders,East,3,62.58,0.15,159.58,41.69,Debit Card,No
+ORD-20240145,2024-08-01,CUST-1070,Office Supplies,Binders,South,9,30.95,0.1,250.69,54.16,UPI,No
+ORD-20240146,2024-11-23,CUST-1236,Technology,Smartphones,Central,1,730.58,0.05,694.05,145.18,Credit Card,No
+ORD-20240147,2024-08-28,CUST-1163,Technology,Laptops,North,2,102.28,0.2,163.65,32.99,Net Banking,No
+ORD-20240148,2024-06-25,CUST-1018,Office Supplies,Storage,North,5,53.14,0.15,225.85,36.9,Debit Card,No
+ORD-20240149,2024-05-14,CUST-1249,Furniture,Tables,West,2,154.25,0.1,277.65,82.53,Debit Card,No
+ORD-20240150,2024-04-22,CUST-1242,Office Supplies,Paper,West,8,28.93,0.0,231.44,21.35,Cash on Delivery,No
+ORD-20240151,2024-07-12,CUST-1225,Technology,Audio,East,2,1123.81,0.05,2135.24,402.25,Net Banking,Yes
+ORD-20240152,2024-12-08,CUST-1215,Furniture,Tables,West,2,581.34,0.2,930.14,170.98,UPI,No
+ORD-20240153,2024-08-09,CUST-1143,Technology,Accessories,South,1,204.03,0.1,183.63,29.77,UPI,No
+ORD-20240154,2024-02-19,CUST-1249,Technology,Accessories,North,2,629.89,0.1,1133.8,238.71,Net Banking,No
+ORD-20240155,2024-02-23,CUST-1182,Furniture,Bookcases,East,2,462.78,0.2,740.45,59.55,Net Banking,No
+ORD-20240156,2024-08-18,CUST-1086,Technology,Smartphones,Central,2,427.16,0.05,811.6,214.1,Cash on Delivery,No
+ORD-20240157,2024-04-29,CUST-1203,Office Supplies,Storage,North,1,40.62,0.1,36.56,6.06,Cash on Delivery,No
+ORD-20240158,2024-11-22,CUST-1097,Office Supplies,Binders,South,10,59.11,0.15,502.43,106.79,Debit Card,Yes
+ORD-20240159,2024-07-13,CUST-1198,Office Supplies,Paper,Central,8,19.31,0.1,139.03,16.25,Net Banking,No
+ORD-20240160,2024-05-26,CUST-1080,Office Supplies,Paper,South,9,57.93,0.05,495.3,89.17,Net Banking,No
+ORD-20240161,2024-04-25,CUST-1057,Furniture,Bookcases,East,3,418.49,0.2,1004.38,134.76,UPI,No
+ORD-20240162,2024-02-17,CUST-1146,Office Supplies,Pens,Central,6,28.78,0.2,138.14,18.36,Net Banking,No
+ORD-20240163,2024-12-24,CUST-1113,Furniture,Bookcases,East,2,574.58,0.1,1034.24,91.2,Net Banking,No
+ORD-20240164,2024-01-20,CUST-1171,Office Supplies,Storage,Central,5,74.98,0.05,356.15,44.53,Debit Card,No
+ORD-20240165,2024-12-26,CUST-1040,Technology,Laptops,West,2,525.3,0.0,1050.6,306.61,Net Banking,No
+ORD-20240166,2024-11-26,CUST-1239,Technology,Audio,North,2,419.34,0.0,838.68,201.2,Debit Card,No
+ORD-20240167,2024-04-22,CUST-1224,Technology,Laptops,North,1,1196.75,0.15,1017.24,275.29,Credit Card,No
+ORD-20240168,2024-12-11,CUST-1240,Office Supplies,Paper,South,6,74.63,0.1,403.0,76.81,Cash on Delivery,No
+ORD-20240169,2024-04-24,CUST-1145, Technology ,Laptops,South,2,430.29,0.1,774.52,114.27,Debit Card,No
+ORD-20240170,2024-02-24,CUST-1122,Office Supplies,Pens,East,9,67.02,0.1,542.86,61.07,Debit Card,Yes
+ORD-20240171,2024-09-10,CUST-1092,Furniture,Desks,South,3,290.17,0.1,783.46,56.9,Credit Card,No
+ORD-20240172,2024-03-26,CUST-1056,Furniture,Bookcases,South,3,129.44,0.0,388.32,60.01,Net Banking,No
+ORD-20240173,2024-10-22,CUST-1063,Office Supplies,Storage,Central,9,36.19,0.15,276.85,71.95,Credit Card,No
+ORD-20240174,2024-08-10,CUST-1137,Office Supplies,Storage,South,10,10.86,0.0,108.6,20.23,Debit Card,No
+ORD-20240175,2024-01-22,CUST-1116,Office Supplies,Pens,South,4,13.72,0.2,43.9,7.57,Cash on Delivery,No
+ORD-20240176,2024-08-12,CUST-1018,Office Supplies,Paper,North,5,46.91,0.0,234.55,56.65,Net Banking,No
+ORD-20240177,2024-10-24,CUST-1164,Technology,Laptops,West,1,1124.77,0.15,956.05,236.01,UPI,No
+ORD-20240178,2024-02-21,CUST-1167,Furniture,Tables,East,4,526.99,0.15,1791.77,485.83,Credit Card,No
+ORD-20240179,2024-10-06,CUST-1139,Office Supplies,Pens,West,4,44.66,0.0,178.64,31.53,Cash on Delivery,No
+ORD-20240180,2024-11-10,CUST-1169,Technology,Smartphones,West,1,579.72,0.05,550.73,52.84,Cash on Delivery,No
+ORD-20240181,2024-04-05,CUST-1189,Technology,Smartphones,North,1,286.99,0.0,286.99,77.66,Net Banking,No
+ORD-20240182,2024-10-11,CUST-1147,Office Supplies,Binders,East,1,61.58,0.05,58.5,15.07,Cash on Delivery,No
+ORD-20240183,2024-08-17,CUST-1225,Office Supplies,Storage,South,3,22.77,0.2,54.65,4.59,Net Banking,No
+ORD-20240184,2024-05-26,CUST-1047,Technology,Audio,Central,2,1132.82,0.2,1812.51,189.08,Net Banking,No
+ORD-20240185,2024-08-04,CUST-1135,Technology,Audio,South,1,1036.17,0.15,880.74,257.7,Net Banking,No
+ORD-20240186,2024-04-14,CUST-1096,Technology,Audio,Central,4,793.71,0.1,2857.36,325.2,Cash on Delivery,Yes
+ORD-20240187,2024-04-27,CUST-1244,Technology,Smartphones,North,1,975.35,0.2,780.28,217.4,Debit Card,No
+ORD-20240188,2024-04-02,CUST-1141,Office Supplies,Paper,East,8,61.02,0.05,463.75,74.77,UPI,No
+ORD-20240189,2024-10-07,CUST-1120,Office Supplies,Storage,East,6,28.13,0.2,135.02,34.38,Debit Card,No
+ORD-20240190,2024-10-06,CUST-1106,Furniture,Chairs,East,2,355.01,,710.02,145.08,Debit Card,No
+ORD-20240191,2024-11-15,CUST-1125,Technology,Accessories,West,1,705.26,0.2,564.21,72.89,Net Banking,No
+ORD-20240192,2024-01-23,CUST-1134,Furniture,Desks,North,4,118.38,0.05,449.84,97.89,Credit Card,No
+ORD-20240193,2024-01-04,CUST-1055,Office Supplies,Paper,Central,7,62.33,0.05,414.49,96.43,Net Banking,No
+ORD-20240194,2024-10-07,CUST-1070,Office Supplies,Pens,Central,1,54.45,0.0,54.45,4.02,UPI,Yes
+ORD-20240195,2024-08-28,CUST-1134,Office Supplies,Pens,East,3,65.46,0.0,196.38,24.63,UPI,No
+ORD-20240196,2024-09-22,CUST-1211,Furniture,Chairs,North,4,248.91,0.15,846.29,103.2,Credit Card,No
+ORD-20240197,2024-09-07,CUST-1200,Furniture,Tables,East,1,349.51,0.0,349.51,92.42,Cash on Delivery,No
+ORD-20240198,2024-12-25,CUST-1071,Technology,Laptops,Central,4,314.23,0.2,1005.54,87.58,Cash on Delivery,No
+ORD-20240199,2024-01-30,CUST-1076,Technology,Audio,South,1,68.01,0.05,64.61,10.44,Cash on Delivery,No
+ORD-20240200,2024-06-18,CUST-1059,Furniture,Bookcases,North,2,254.95,0.0,509.9,41.99,UPI,No
+ORD-20240201,2024-03-29,CUST-1091,Office Supplies,Pens,Central,6,77.67,0.0,466.02,80.91,Net Banking,No
+ORD-20240202,2024-02-29,CUST-1097,Office Supplies,Pens,South,10,11.43,0.1,102.87,9.14,Net Banking,No
+ORD-20240203,2024-06-16,CUST-1114,Technology,Laptops,Central,1,55.97,0.1,50.37,4.54,Cash on Delivery,No
+ORD-20240204,2024-04-23,CUST-1105,Technology,Laptops,West,1,153.06,0.2,122.45,19.42,Credit Card,No
+ORD-20240205,2024-02-26,CUST-1016,Office Supplies,Binders,South,3,47.9,0.15,122.15,16.09,Net Banking,No
+ORD-20240206,2024-08-27,CUST-1050,Furniture,Tables,West,3,478.29,0.1,1291.38,237.66,Credit Card,No
+ORD-20240207,2024-09-09,CUST-1249,Technology,Accessories,Central,2,432.05,0.1,777.69,201.74,Debit Card,No
+ORD-20240208,2024-07-09,CUST-1247,Office Supplies,Binders,Central,3,40.93,0.15,104.37,23.99,Debit Card,No
+ORD-20240209,2024-01-11,CUST-1243,Furniture,Tables,West,2,244.41,0.2,391.06,96.42,Debit Card,No
+ORD-20240210,2024-02-29,CUST-1183,Furniture,Chairs,West,4,498.62,0.15,1695.31,217.2,Net Banking,No
+ORD-20240211,2024-01-15,CUST-1202,Office Supplies,Pens,East,9,48.67,0.2,350.42,58.24,Cash on Delivery,No
+ORD-20240212,2024-09-07,CUST-1173,Technology,Laptops,West,2,934.3,0.1,1681.74,335.58,UPI,No
+ORD-20240213,2024-08-11,CUST-1056,Furniture,Chairs,West,3,45.91,0.05,130.84,26.63,UPI,No
+ORD-20240214,2024-02-15,CUST-1212,Office Supplies,Binders,South,1,30.87,0.15,26.24,7.64,UPI,No
+ORD-20240215,2024-01-27,CUST-1076,Furniture,Desks,North,3,331.82,0.15,846.14,147.28,Credit Card,Yes
+ORD-20240216,2024-06-14,CUST-1245,Furniture,Chairs,West,2,419.2,0.05,796.48,116.39,Debit Card,No
+ORD-20240217,2024-08-17,CUST-1109,Office Supplies,Binders,West,7,18.98,,132.86,15.33,Credit Card,No
+ORD-20240218,2024-05-22,CUST-1083,Technology,Audio,South,3,915.17,0.0,2745.51,531.21,Net Banking,No
+ORD-20240219,2024-05-16,CUST-1216,Office Supplies,Pens,West,6,44.58,0.2,213.98,20.6,Cash on Delivery,No
+ORD-20240220,2024-02-15,CUST-1046,Office Supplies,Storage,East,10,73.9,0.0,739.0,92.28,Debit Card,No
+ORD-20240221,2024-12-27,CUST-1044,Furniture,Desks,Central,4,361.89,0.05,1375.18,386.99,Debit Card,No
+ORD-20240222,2024-03-16,CUST-1208,Technology,Smartphones,West,1,411.77,0.0,411.77,74.72,Cash on Delivery,No
+ORD-20240223,2024-10-22,CUST-1056,Furniture,Tables,East,4,423.43,0.15,1439.66,110.99,Credit Card,No
+ORD-20240224,2024-02-13,CUST-1146,Office Supplies,Storage,North,8,17.62,0.2,112.77,22.15,UPI,No
+ORD-20240225,2024-09-10,CUST-1192,Furniture,Chairs,South,4,465.6,0.2,1489.92,356.5,UPI,No
+ORD-20240226,2024-04-02,CUST-1053,Technology,Accessories,Central,3,352.24,0.0,1056.72,262.48,UPI,No
+ORD-20240227,2024-07-25,CUST-1071,Office Supplies,Pens,Central,3,17.45,0.05,49.73,10.0,Cash on Delivery,No
+ORD-20240228,2024-10-18,CUST-1201,Office Supplies,Storage,West,5,26.7,0.2,106.8,9.82,Credit Card,No
+ORD-20240229,2024-11-23,CUST-1173,Office Supplies,Binders,West,3,57.61,0.05,164.19,20.84,Net Banking,No
+ORD-20240230,2024-06-05,CUST-1131,Office Supplies,Storage,East,7,52.09,0.15,309.94,76.51,UPI,No
+ORD-20240231,2024-11-05,CUST-1136,Furniture,Bookcases,West,1,365.9,0.15,311.02,82.58,Debit Card,No
+ORD-20240232,2024-11-02,CUST-1087,Technology,Accessories,North,3,358.82,0.1,968.81,257.76,Credit Card,No
+ORD-20240233,2024-09-24,CUST-1232,Furniture,Chairs,South,2,109.57,0.15,186.27,31.37,UPI,No
+ORD-20240234,2024-06-02,CUST-1160,Furniture,Chairs,East,3,406.57,0.0,1219.71,131.81,Debit Card,No
+ORD-20240235,2024-01-04,CUST-1178,Technology,Laptops,East,1,51.25,0.05,48.69,8.39,Credit Card,No
+ORD-20240236,2024-05-22,CUST-1225,Furniture,Desks,East,2,307.51,0.15,522.77,49.0,Debit Card,No
+ORD-20240237,2024-08-31,CUST-1191,Technology,Smartphones,South,1,128.67,0.2,102.94,24.31,Net Banking,No
+ORD-20240238,2024-06-15,CUST-1080,Furniture,Desks,South,1,88.55,0.05,84.12,13.32,Debit Card,No
+ORD-20240239,2024-11-24,CUST-1168,Technology,Smartphones,East,2,686.41,0.2,1098.26,83.65,Debit Card,No
+ORD-20240240,2024-05-29,CUST-1028,Office Supplies,Binders,South,5,61.09,0.0,305.45,38.2,Net Banking,No
+ORD-20240241,2024-07-31,CUST-1174,Technology,Laptops,South,4,1184.91,0.05,4502.66,751.04,Net Banking,No
+ORD-20240242,2024-07-15,CUST-1073,Technology,Laptops,Central,1,725.47,0.05,689.2,173.36,Net Banking,No
+ORD-20240243,2024-11-09,CUST-1039,Furniture,Chairs,Central,2,398.7,0.1,717.66,202.25,UPI,No
+ORD-20240244,2024-06-25,CUST-1156,Office Supplies,Paper,Central,7,28.26,0.05,187.93,31.94,Credit Card,No
+ORD-20240245,2024-10-31,CUST-1210,Office Supplies,Binders,East,3,13.96,0.0,41.88,7.97,Debit Card,No
+ORD-20240246,2024-04-12,CUST-1182,Office Supplies,Storage,Central,2,59.97,0.0,119.94,22.85,Credit Card,No
+ORD-20240247,2024-08-10,CUST-1172,Office Supplies,Storage,North,10,9.16,0.05,87.02,8.15,Debit Card,No
+ORD-20240248,2024-12-27,CUST-1245,Technology,Laptops,North,1,1037.49,0.0,1037.49,108.44,Cash on Delivery,No
+ORD-20240249,2024-08-09,CUST-1095,Office Supplies,Pens,North,4,21.84,0.15,74.26,19.31,Cash on Delivery,No
+ORD-20240250,2024-04-19,CUST-1198,Technology,Smartphones,East,1,306.66,0.0,306.66,54.27,UPI,No
+ORD-20240251,2024-05-23,CUST-1151,Furniture,Chairs,West,3,246.59,0.2,591.82,74.45,Debit Card,No
+ORD-20240252,2024-12-06,CUST-1002,Office Supplies,Binders,East,7,16.29,0.0,114.03,30.0,Credit Card,No
+ORD-20240253,2024-10-03,CUST-1071,Furniture,Bookcases,North,2,98.21,0.15,166.96,49.97,Credit Card,No
+ORD-20240254,2024-02-21,CUST-1163,Office Supplies,Pens,West,6,57.56,0.15,293.56,27.0,Credit Card,No
+ORD-20240255,2024-09-29,CUST-1212,Technology,Accessories,East,1,811.81,0.1,730.63,185.72,UPI,No
+ORD-20240256,2024-05-01,CUST-1104,Technology,Laptops,North,1,1135.09,0.2,908.07,157.46,Cash on Delivery,No
+ORD-20240257,2024-09-30,CUST-1178,Technology,Accessories,Central,1,404.55,0.0,404.55,56.62,Credit Card,No
+ORD-20240258,2024-11-14,CUST-1044,Furniture,Desks,North,2,91.08,0.1,163.94,22.74,Net Banking,No
+ORD-20240259,2024-03-27,CUST-1033,Office Supplies,Binders,South,2,12.1,0.05,22.99,5.74,Net Banking,No
+ORD-20240260,2024-06-21,CUST-1207,Office Supplies,Paper,South,5,48.67,,243.35,67.55,Credit Card,No
+ORD-20240261,2024-06-02,CUST-1127,Furniture,Chairs,North,4,63.91,0.0,255.64,66.21,Net Banking,No
+ORD-20240262,2024-08-27,CUST-1062,Technology,Audio,East,1,296.92,0.1,267.23,56.45,Net Banking,No
+ORD-20240263,2024-07-23,CUST-1063,Office Supplies,Pens,Central,5,9.57,0.15,40.67,11.12,Credit Card,No
+ORD-20240264,2024-03-10,CUST-1006,Office Supplies,Storage,East,8,40.98,0.1,295.06,47.01,Cash on Delivery,No
+ORD-20240265,2024-03-02,CUST-1025,Furniture,Chairs,South,4,492.85,0.2,1577.12,194.83,Debit Card,No
+ORD-20240266,2024-11-21,CUST-1216,Office Supplies,Paper,South,4,62.3,0.2,199.36,30.22,Debit Card,No
+ORD-20240267,2024-03-14,CUST-1214,Furniture,Bookcases,West,1,551.83,0.1,496.65,99.09,Cash on Delivery,No
+ORD-20240268,2024-12-22,CUST-1157,Furniture,Chairs,South,2,90.54,0.2,144.86,10.16,Debit Card,No
+ORD-20240269,2024-01-29,CUST-1095,Technology,Audio,West,1,118.49,0.05,112.57,30.16,Cash on Delivery,No
+ORD-20240270,2024-03-08,CUST-1181,Furniture,Bookcases,Central,2,116.41,0.15,197.9,43.4,Cash on Delivery,No
+ORD-20240271,2024-08-10,CUST-1100,Technology,Smartphones,Central,2,485.14,0.1,873.25,251.69,Credit Card,No
+ORD-20240272,2024-05-04,CUST-1042,Furniture,Desks,North,1,398.2,0.15,338.47,42.22,UPI,No
+ORD-20240273,2024-05-29,CUST-1112,Furniture,Desks,West,1,179.74,0.1,161.77,11.37,Debit Card,No
+ORD-20240274,2024-10-21,CUST-1175,Furniture,Tables,South,4,236.69,0.0,946.76,192.15,Debit Card,No
+ORD-20240275,2024-10-11,CUST-1019,Technology,Audio,Central,1,73.09,0.0,73.09,11.43,Credit Card,No
+ORD-20240276,2024-05-08,CUST-1052,Office Supplies,Pens,South,7,57.84,0.05,384.64,31.66,Net Banking,No
+ORD-20240277,2024-07-09,CUST-1039,Office Supplies,Storage,North,5,54.54,0.05,259.07,50.89,UPI,Yes
+ORD-20240278,2024-04-23,CUST-1020,Technology,Audio,West,2,997.48,0.15,1695.72,185.33,Credit Card,No
+ORD-20240279,2024-05-28,CUST-1094,Furniture,Tables,South,3,313.89,0.0,941.67,146.27,Net Banking,No
+ORD-20240280,2024-02-03,CUST-1171,Furniture,Tables,East,3,187.5,0.2,450.0,100.58,Cash on Delivery,No
+ORD-20240281,2024-07-03,CUST-1146,Office Supplies,Binders,South,7,46.52,0.2,260.51,70.18,Net Banking,No
+ORD-20240282,2024-03-05,CUST-1248,Furniture,Chairs,South,2,321.18,0.0,642.36,185.18,Debit Card,No
+ORD-20240283,2024-04-10,CUST-1081,Furniture,Chairs,North,4,593.44,0.05,2255.07,590.48,Credit Card,No
+ORD-20240284,2024-06-11,CUST-1028,Furniture,Bookcases,West,4,519.71,0.0,2078.84,395.37,Debit Card,No
+ORD-20240285,2024-12-06,CUST-1105,Office Supplies,Paper,East,10,74.37,0.0,743.7,202.61,Net Banking,No
+ORD-20240286,2024-01-16,CUST-1101,Office Supplies,Pens,East,5,7.81,0.15,33.19,7.62,Debit Card,No
+ORD-20240287,2024-07-09,CUST-1219,Furniture,Bookcases,North,1,542.34,0.1,488.11,65.64,Debit Card,No
+ORD-20240288,2024-06-20,CUST-1054,Office Supplies,Pens,West,6,63.05,0.1,340.47,30.82,Net Banking,No
+ORD-20240289,2024-11-26,CUST-1134,Furniture,Chairs,Central,2,328.55,0.0,657.1,66.5,Credit Card,No
+ORD-20240290,2024-07-15,CUST-1101,Technology,Laptops,North,1,336.91,0.1,303.22,78.66,Credit Card,No
+ORD-20240291,2024-04-10,CUST-1191,Furniture,Tables,North,4,139.45,0.2,446.24,117.21,UPI,Yes
+ORD-20240292,2024-04-14,CUST-1166,Technology,Smartphones,West,2,1031.89,0.05,1960.59,442.84,Cash on Delivery,Yes
+ORD-20240293,2024-11-08,CUST-1241, Office Supplies ,Paper,East,3,40.56,0.05,115.6,14.8,UPI,No
+ORD-20240294,2024-08-14,CUST-1026,Furniture,Bookcases,North,2,297.04,0.15,504.97,107.78,Cash on Delivery,No
+ORD-20240295,2024-11-30,CUST-1070,Furniture,Bookcases,East,1,207.15,0.15,176.08,38.27,UPI,No
+ORD-20240296,2024-09-11,CUST-1127,Office Supplies,Binders,East,10,72.48,0.15,616.08,145.33,UPI,No
+ORD-20240297,2024-10-31,CUST-1121,Furniture,Tables,East,2,452.57,0.1,814.63,157.2,Cash on Delivery,No
+ORD-20240298,2024-09-20,CUST-1230,Technology,Smartphones,East,1,387.85,0.1,349.06,97.7,Credit Card,No
+ORD-20240299,2024-07-01,CUST-1013,Technology,Audio,Central,3,533.54,0.1,1440.56,382.87,Cash on Delivery,No
+ORD-20240300,2024-02-28,CUST-1035,Technology,Accessories,South,1,1072.84,0.15,911.91,246.48,UPI,No
+ORD-20240301,2024-09-03,CUST-1014,Office Supplies,Pens,North,3,15.74,0.0,47.22,5.23,Net Banking,No
+ORD-20240302,2024-06-15,CUST-1247,Technology,Smartphones,West,2,613.01,0.0,1226.02,206.91,Net Banking,Yes
+ORD-20240303,2024-01-02,CUST-1160,Office Supplies,Binders,South,1,59.8,0.1,53.82,3.99,Debit Card,No
+ORD-20240304,2024-04-25,CUST-1242,Furniture,Bookcases,East,4,112.2,0.2,359.04,93.17,Net Banking,No
+ORD-20240305,2024-03-05,CUST-1242,Office Supplies,Storage,West,3,37.52,0.1,101.3,24.57,Credit Card,No
+ORD-20240306,2024-11-03,CUST-1009,Office Supplies,Binders,West,1,20.84,0.2,16.67,3.89,UPI,No
+ORD-20240307,2024-06-10,CUST-1113, Office Supplies ,Paper,West,1,49.54,0.0,49.54,11.33,Credit Card,No
+ORD-20240308,2024-08-29,CUST-1155,Furniture,Desks,South,1,155.08,0.1,139.57,26.47,Net Banking,No
+ORD-20240309,2024-07-22,CUST-1249,Technology,Laptops,South,2,375.11,0.15,637.69,83.21,UPI,No
+ORD-20240310,2024-01-05,CUST-1171,Furniture,Desks,North,4,62.07,0.05,235.87,29.23,Credit Card,No
+ORD-20240311,2024-09-07,CUST-1059,Office Supplies,Pens,West,2,16.19,0.2,25.9,7.2,UPI,No
+ORD-20240312,2024-02-15,CUST-1024,Technology,Laptops,North,3,985.16,0.1,2659.93,446.81,Credit Card,No
+ORD-20240313,2024-05-13,CUST-1046,Office Supplies,Binders,North,8,29.65,0.2,189.76,29.55,Net Banking,No
+ORD-20240314,2024-09-27,CUST-1185,Furniture,Bookcases,North,4,508.0,0.15,1727.2,165.82,Debit Card,No
+ORD-20240315,2024-11-30,CUST-1175,Office Supplies,Pens,South,8,65.17,0.05,495.29,104.31,Net Banking,No
+ORD-20240316,2024-10-15,CUST-1147,Technology,Accessories,Central,1,556.79,,556.79,106.18,Debit Card,No
+ORD-20240317,2024-09-14,CUST-1173,Office Supplies,Storage,West,10,43.93,0.0,439.3,79.44,Debit Card,No
+ORD-20240318,2024-01-30,CUST-1192,Office Supplies,Paper,West,3,5.87,0.2,14.09,3.8,UPI,No
+ORD-20240319,2024-08-10,CUST-1114,Furniture,Chairs,North,4,323.88,0.15,1101.19,189.58,Net Banking,No
+ORD-20240320,2024-02-05,CUST-1202,Technology,Accessories,Central,1,907.02,0.15,770.97,54.0,Cash on Delivery,No
+ORD-20240321,2024-06-25,CUST-1084,Office Supplies,Binders,Central,8,54.09,0.1,389.45,47.23,Cash on Delivery,No
+ORD-20240322,2024-11-18,CUST-1162,Office Supplies,Storage,East,2,58.69,0.0,117.38,17.43,Cash on Delivery,No
+ORD-20240323,2024-02-11,CUST-1065,Office Supplies,Paper,Central,3,8.43,0.15,21.5,5.07,Debit Card,No
+ORD-20240324,2024-11-21,CUST-1172,Furniture,Desks,Central,2,295.95,0.1,532.71,150.82,Credit Card,No
+ORD-20240325,2024-06-17,CUST-1214,Furniture,Tables,Central,2,408.74,,817.48,161.24,Net Banking,No
+ORD-20240326,2024-12-08,CUST-1098,Technology,Smartphones,West,1,890.07,0.15,756.56,108.96,Cash on Delivery,No
+ORD-20240327,2024-09-28,CUST-1226,Technology,Audio,Central,1,507.55,0.1,456.79,75.34,UPI,No
+ORD-20240328,2024-05-14,CUST-1235,Office Supplies,Storage,South,9,58.39,0.05,499.23,68.31,Debit Card,No
+ORD-20240329,2024-06-11,CUST-1172,Office Supplies,Storage,Central,6,58.28,0.2,279.74,62.51,UPI,No
+ORD-20240330,2024-10-18,CUST-1201,Furniture,Chairs,South,1,332.73,0.15,282.82,32.8,UPI,No
+ORD-20240331,2024-12-03,CUST-1172,Technology,Laptops,Central,1,844.18,0.2,675.34,63.19,Debit Card,No
+ORD-20240332,2024-09-23,CUST-1080,Office Supplies,Pens,Central,5,22.82,0.0,114.1,33.09,Credit Card,Yes
+ORD-20240333,2024-10-20,CUST-1150,Furniture,Desks,Central,4,387.51,0.05,1472.54,322.42,Cash on Delivery,No
+ORD-20240334,2024-05-26,CUST-1010,Office Supplies,Binders,West,3,27.06,0.0,81.18,15.28,UPI,No
+ORD-20240335,2024-12-26,CUST-1082,Technology,Smartphones,Central,1,721.58,0.1,649.42,51.43,Credit Card,No
+ORD-20240336,2024-03-26,CUST-1244,Office Supplies,Storage,South,10,41.79,0.2,334.32,47.84,Cash on Delivery,No
+ORD-20240337,2024-05-08,CUST-1084,Office Supplies,Binders,East,9,36.19,0.15,276.85,32.96,UPI,No
+ORD-20240338,2024-08-26,CUST-1235,Office Supplies,Pens,Central,1,79.75,0.0,79.75,22.17,Debit Card,No
+ORD-20240339,2024-07-19,CUST-1210,Office Supplies,Storage,East,2,33.6,0.15,57.12,4.32,Cash on Delivery,No
+ORD-20240340,2024-10-27,CUST-1137,Furniture,Tables,Central,2,64.56,0.1,116.21,12.61,Credit Card,No
+ORD-20240341,2024-10-14,CUST-1198,Technology,Smartphones,West,1,1044.69,0.0,1044.69,284.25,Credit Card,No
+ORD-20240342,2024-01-28,CUST-1147,Technology,Laptops,South,1,578.11,0.0,578.11,73.96,UPI,No
+ORD-20240343,2024-08-28,CUST-1016,Furniture,Tables,Central,1,282.49,0.15,240.12,52.23,Credit Card,No
+ORD-20240344,2024-05-28,CUST-1101,Technology,Audio,North,1,1117.25,0.1,1005.52,284.7,Net Banking,No
+ORD-20240345,2024-12-10,CUST-1234,Technology,Smartphones,East,2,908.77,0.2,1454.03,201.46,Credit Card,No
+ORD-20240346,2024-04-28,CUST-1053,Office Supplies,Binders,East,1,14.24,0.2,11.39,3.28,Debit Card,No
+ORD-20240347,2024-11-06,CUST-1145,Office Supplies,Binders,North,4,17.07,0.2,54.62,6.1,Cash on Delivery,No
+ORD-20240348,2024-05-08,CUST-1091,Office Supplies,Paper,South,2,26.8,0.1,48.24,8.78,Debit Card,No
+ORD-20240349,2024-08-14,CUST-1039,Office Supplies,Paper,Central,6,72.51,0.15,369.8,51.88,Cash on Delivery,No
+ORD-20240350,2024-04-17,CUST-1215,Furniture,Tables,East,3,134.44,0.05,383.15,83.29,Debit Card,No
+ORD-20240351,2024-02-01,CUST-1215,Furniture,Tables,East,3,299.2,0.1,807.84,176.49,Debit Card,No
+ORD-20240352,2024-11-11,CUST-1148,Technology,Audio,Central,2,893.58,0.0,1787.16,384.73,Net Banking,No
+ORD-20240353,2024-03-27,CUST-1228,Technology,Laptops,Central,1,684.33,0.2,547.46,84.38,UPI,No
+ORD-20240354,2024-08-26,CUST-1175,Office Supplies,Paper,South,9,34.76,0.0,312.84,79.93,Cash on Delivery,No
+ORD-20240355,2024-03-25,CUST-1194,Technology,Smartphones,West,1,701.31,0.05,666.24,101.62,Debit Card,No
+ORD-20240356,2024-06-25,CUST-1225,Furniture,Desks,North,2,63.97,0.2,102.35,18.22,Credit Card,No
+ORD-20240357,2024-05-27,CUST-1093,Furniture,Chairs,Central,3,434.09,0.1,1172.04,183.58,Credit Card,No
+ORD-20240358,2024-07-13,CUST-1225,Furniture,Desks,South,3,329.17,0.1,888.76,185.72,Net Banking,No
+ORD-20240359,2024-06-10,CUST-1207,Technology,Audio,East,1,293.24,0.1,263.92,58.6,Credit Card,No
+ORD-20240360,2024-03-03,CUST-1034,Furniture,Tables,Central,2,157.99,,315.98,63.8,Credit Card,No
+ORD-20240361,2024-01-08,CUST-1224,Technology,Laptops,East,4,241.29,0.2,772.13,154.14,Credit Card,No
+ORD-20240362,2024-11-14,CUST-1196,Office Supplies,Pens,South,3,70.05,0.05,199.64,50.46,Cash on Delivery,No
+ORD-20240363,2024-02-21,CUST-1027,Furniture,Desks,North,3,445.54,0.15,1136.13,178.36,Debit Card,No
+ORD-20240364,2024-12-06,CUST-1200,Office Supplies,Pens,Central,10,66.99,0.0,669.9,139.31,Cash on Delivery,No
+ORD-20240365,2024-09-09,CUST-1110,Technology,Accessories,Central,4,808.3,0.2,2586.56,642.04,Net Banking,No
+ORD-20240366,2024-11-21,CUST-1178,Technology,Accessories,Central,3,313.91,0.15,800.47,223.18,Credit Card,No
+ORD-20240367,2024-01-03,CUST-1181,Furniture,Tables,North,1,468.88,0.1,421.99,54.56,Cash on Delivery,No
+ORD-20240368,2024-08-15,CUST-1064,Office Supplies,Paper,East,4,33.13,0.1,119.27,20.04,Cash on Delivery,No
+ORD-20240369,2024-05-23,CUST-1143,Furniture,Bookcases,Central,4,595.41,0.05,2262.56,409.45,Net Banking,No
+ORD-20240370,2024-06-22,CUST-1200,Furniture,Bookcases,South,4,473.55,0.05,1799.49,435.47,Credit Card,No
+ORD-20240371,2024-11-15,CUST-1037,Furniture,Bookcases,West,1,488.48,0.05,464.06,118.34,Cash on Delivery,No
+ORD-20240372,2024-09-11,CUST-1133,Technology,Audio,East,1,305.04,0.0,305.04,49.46,Cash on Delivery,No
+ORD-20240373,2024-07-19,CUST-1178,Technology,Accessories,South,1,554.82,0.2,443.86,92.27,Cash on Delivery,No
+ORD-20240374,2024-09-17,CUST-1101,Technology,Audio,West,1,325.15,0.05,308.89,50.0,Cash on Delivery,No
+ORD-20240375,2024-04-17,CUST-1057,Technology,Laptops,Central,1,1107.05,0.2,885.64,258.21,Debit Card,No
+ORD-20240376,2024-02-15,CUST-1205,Furniture,Chairs,Central,4,186.22,0.2,595.9,82.04,UPI,No
+ORD-20240377,2024-10-28,CUST-1117,Office Supplies,Storage,West,7,57.06,0.2,319.54,47.33,Cash on Delivery,No
+ORD-20240378,2024-05-17,CUST-1132,Furniture,Chairs,Central,4,184.38,0.05,700.64,99.92,Credit Card,No
+ORD-20240379,2024-05-17,CUST-1055,Furniture,Desks,Central,4,200.88,0.1,723.17,129.89,UPI,No
+ORD-20240380,2024-03-19,CUST-1213,Office Supplies,Binders,South,4,42.42,0.05,161.2,18.95,Cash on Delivery,No
+ORD-20240381,2024-01-17,CUST-1217,Technology,Laptops,West,2,1108.22,0.15,1883.97,366.51,UPI,No
+ORD-20240382,2024-11-06,CUST-1108,Furniture,Bookcases,West,3,314.85,0.15,802.87,66.2,Cash on Delivery,Yes
+ORD-20240383,2024-09-24,CUST-1002,Furniture,Tables,North,2,521.82,0.15,887.09,155.96,Debit Card,No
+ORD-20240384,2024-08-26,CUST-1087,Technology,Audio,East,3,465.84,0.05,1327.64,236.86,Debit Card,No
+ORD-20240385,2024-08-11,CUST-1175,Technology,Accessories,South,1,855.82,0.15,727.45,72.86,Credit Card,No
+ORD-20240386,2024-02-22,CUST-1228, Technology ,Accessories,Central,1,1034.76,0.05,983.02,164.11,Cash on Delivery,No
+ORD-20240387,2024-04-08,CUST-1121,Furniture,Bookcases,North,1,180.55,0.15,153.47,18.35,Net Banking,No
+ORD-20240388,2024-08-23,CUST-1050,Furniture,Bookcases,Central,3,241.77,,725.31,195.47,Cash on Delivery,No
+ORD-20240389,2024-06-22,CUST-1227,Office Supplies,Binders,North,5,78.45,0.1,353.02,87.62,Net Banking,No
+ORD-20240390,2024-01-28,CUST-1020,Furniture,Desks,South,3,526.22,0.15,1341.86,355.92,UPI,No
+ORD-20240391,2024-10-17,CUST-1150,Furniture,Bookcases,Central,4,437.84,0.1,1576.22,450.67,Net Banking,No
+ORD-20240392,2024-03-05,CUST-1101,Technology,Laptops,North,1,193.8,0.1,174.42,15.42,Credit Card,No
+ORD-20240393,2024-03-01,CUST-1021,Furniture,Chairs,West,4,54.76,0.2,175.23,22.84,UPI,No
+ORD-20240394,2024-05-18,CUST-1220,Office Supplies,Storage,East,3,38.24,0.05,108.98,8.51,Net Banking,No
+ORD-20240395,2024-09-03,CUST-1224,Office Supplies,Storage,Central,3,46.14,0.2,110.74,23.82,Net Banking,No
+ORD-20240396,2024-06-09,CUST-1066,Office Supplies,Storage,South,8,73.17,0.2,468.29,65.94,UPI,Yes
+ORD-20240397,2024-07-04,CUST-1076,Office Supplies,Binders,North,8,30.79,,246.32,70.89,Net Banking,No
+ORD-20240398,2024-04-07,CUST-1041,Office Supplies,Binders,West,9,64.76,0.1,524.56,89.46,Net Banking,No
+ORD-20240399,2024-10-15,CUST-1136,Technology,Accessories,East,1,769.12,0.2,615.3,83.36,Net Banking,No
+ORD-20240400,2024-03-13,CUST-1082,Technology,Smartphones,North,1,207.12,0.15,176.05,37.54,Debit Card,No
+ORD-20240401,2024-03-31,CUST-1023,Office Supplies,Paper,South,2,18.95,0.1,34.11,8.09,Credit Card,No
+ORD-20240402,2024-11-23,CUST-1192,Furniture,Tables,South,4,214.48,0.1,772.13,112.7,Credit Card,No
+ORD-20240403,2024-01-05,CUST-1031,Furniture,Chairs,South,2,344.19,0.05,653.96,103.17,Net Banking,No
+ORD-20240404,2024-03-21,CUST-1121,Furniture,Desks,West,1,453.07,0.05,430.42,81.72,UPI,No
+ORD-20240405,2024-12-10,CUST-1013,Technology,Laptops,South,1,906.43,0.0,906.43,104.88,Credit Card,No
+ORD-20240406,2024-01-17,CUST-1148,Furniture,Bookcases,West,3,48.44,0.2,116.26,8.38,Cash on Delivery,No
+ORD-20240407,2024-01-24,CUST-1015,Technology,Smartphones,East,1,231.35,0.2,185.08,45.29,Debit Card,No
+ORD-20240408,2024-06-19,CUST-1187,Technology,Smartphones,South,1,611.02,0.2,488.82,124.78,Credit Card,No
+ORD-20240409,2024-07-09,CUST-1048,Furniture,Desks,Central,1,180.39,0.15,153.33,29.87,Debit Card,No
+ORD-20240410,2024-07-29,CUST-1093,Furniture,Tables,West,2,194.18,0.0,388.36,100.38,Credit Card,No
+ORD-20240411,2024-10-07,CUST-1016,Office Supplies,Pens,Central,1,60.02,0.2,48.02,6.0,Net Banking,No
+ORD-20240412,2024-02-07,CUST-1133,Office Supplies,Pens,North,3,62.43,0.2,149.83,21.59,Credit Card,No
+ORD-20240413,2024-05-30,CUST-1168,Technology,Smartphones,West,1,1054.52,0.15,896.34,195.05,Cash on Delivery,No
+ORD-20240414,2024-09-11,CUST-1125, Office Supplies ,Storage,North,4,8.68,0.2,27.78,7.83,Net Banking,No
+ORD-20240415,2024-08-27,CUST-1068,Technology,Audio,Central,4,691.72,0.15,2351.85,196.17,Credit Card,No
+ORD-20240416,2024-07-23,CUST-1168,Furniture,Chairs,South,1,568.98,0.0,568.98,64.62,Cash on Delivery,No
+ORD-20240417,2024-12-08,CUST-1026,Technology,Accessories,South,2,908.02,0.2,1452.83,323.99,Debit Card,No
+ORD-20240418,2024-05-06,CUST-1216,Office Supplies,Storage,East,9,54.31,0.2,391.03,55.72,Net Banking,No
+ORD-20240419,2024-06-24,CUST-1114,Furniture,Bookcases,West,2,380.71,0.15,647.21,83.13,Credit Card,No
+ORD-20240420,2024-01-09,CUST-1197,Furniture,Chairs,East,3,329.86,0.0,989.58,264.04,Cash on Delivery,No
+ORD-20240421,2024-04-07,CUST-1059,Office Supplies,Binders,East,8,12.07,0.1,86.9,23.86,UPI,No
+ORD-20240422,2024-08-11,CUST-1209,Furniture,Desks,North,3,451.19,0.15,1150.53,263.02,Cash on Delivery,No
+ORD-20240423,2024-12-03,CUST-1030,Technology,Accessories,South,1,140.25,0.1,126.22,20.93,Cash on Delivery,No
+ORD-20240424,2024-09-27,CUST-1056,Office Supplies,Pens,South,9,9.06,0.0,81.54,11.84,Credit Card,No
+ORD-20240425,2024-05-10,CUST-1021,Furniture,Tables,West,1,461.59,0.05,438.51,45.62,Cash on Delivery,No
+ORD-20240426,2024-07-05,CUST-1143,Office Supplies,Pens,South,7,24.69,0.2,138.26,33.91,Net Banking,No
+ORD-20240427,2024-09-22,CUST-1236,Office Supplies,Binders,Central,9,47.09,0.05,402.62,68.01,Credit Card,No
+ORD-20240428,2024-03-06,CUST-1089,Furniture,Tables,Central,2,244.55,0.1,440.19,108.74,Net Banking,No
+ORD-20240429,2024-02-03,CUST-1028,Furniture,Chairs,North,2,557.56,0.05,1059.36,251.65,Debit Card,No
+ORD-20240430,2024-10-14,CUST-1137,Technology,Audio,South,2,65.79,0.0,131.58,19.25,Debit Card,No
+ORD-20240431,2024-04-09,CUST-1043,Furniture,Tables,North,2,388.9,0.0,777.8,148.69,UPI,No
+ORD-20240432,2024-09-13,CUST-1092,Office Supplies,Storage,North,1,8.98,0.0,8.98,2.39,Credit Card,No
+ORD-20240433,2024-12-02,CUST-1152,Office Supplies,Pens,Central,7,22.34,0.2,125.1,17.83,Credit Card,No
+ORD-20240434,2024-06-01,CUST-1190,Office Supplies,Pens,South,1,47.05,0.0,47.05,6.9,Credit Card,No
+ORD-20240435,2024-05-30,CUST-1227,Furniture,Bookcases,North,2,390.13,0.2,624.21,80.69,Cash on Delivery,No
+ORD-20240436,2024-08-25,CUST-1223,Technology,Smartphones,South,1,443.05,0.05,420.9,122.46,Net Banking,No
+ORD-20240437,2024-08-13,CUST-1138,Technology,Accessories,South,4,1166.12,0.1,4198.03,923.86,Debit Card,No
+ORD-20240438,2024-10-06,CUST-1030,Office Supplies,Binders,South,3,37.25,0.2,89.4,17.72,UPI,No
+ORD-20240439,2024-11-15,CUST-1228,Technology,Laptops,East,3,930.25,0.15,2372.14,572.85,Debit Card,No
+ORD-20240440,2024-08-19,CUST-1059,Technology,Smartphones,South,2,262.46,0.2,419.94,88.54,Credit Card,No
+ORD-20240441,2024-07-09,CUST-1121,Office Supplies,Pens,South,10,15.06,0.15,128.01,34.05,Debit Card,No
+ORD-20240442,2024-03-19,CUST-1193,Technology,Accessories,South,1,929.22,0.1,836.3,187.67,Credit Card,No
+ORD-20240443,2024-11-16,CUST-1097,Furniture,Tables,East,4,425.2,0.05,1615.76,339.03,Net Banking,No
+ORD-20240444,2024-07-20,CUST-1137,Office Supplies,Paper,West,8,44.05,0.15,299.54,89.58,Credit Card,No
+ORD-20240445,2024-03-05,CUST-1108,Office Supplies,Paper,East,8,19.24,0.15,130.83,17.76,Cash on Delivery,No
+ORD-20240446,2024-12-30,CUST-1228,Office Supplies,Binders,Central,8,39.77,0.0,318.16,79.26,Debit Card,No
+ORD-20240447,2024-02-05,CUST-1064,Furniture,Tables,East,4,53.95,0.2,172.64,47.13,Debit Card,No
+ORD-20240448,2024-07-17,CUST-1156,Technology,Laptops,South,1,181.29,0.1,163.16,38.7,Net Banking,No
+ORD-20240449,2024-01-20,CUST-1107,Technology,Smartphones,East,1,1099.09,0.05,1044.14,257.8,UPI,No
+ORD-20240450,2024-01-05,CUST-1117, Furniture ,Bookcases,West,1,390.81,0.05,371.27,91.35,Net Banking,No
+ORD-20240451,2024-01-03,CUST-1062,Technology,Accessories,Central,1,323.56,0.15,275.03,57.28,UPI,No
+ORD-20240452,2024-09-16,CUST-1147,Office Supplies,Binders,Central,3,8.67,0.0,26.01,6.93,UPI,No
+ORD-20240453,2024-08-19,CUST-1146,Technology,Laptops,Central,25,175.22,0.05,4161.47,953.18,Debit Card,No
+ORD-20240454,2024-10-21,CUST-1109,Office Supplies,Storage,Central,2,74.86,0.1,134.75,34.85,Credit Card,No
+ORD-20240455,2024-01-23,CUST-1027,Technology,Laptops,Central,1,848.81,0.2,679.05,80.18,Cash on Delivery,No
+ORD-20240456,2024-02-20,CUST-1157,Furniture,Bookcases,Central,3,279.15,0.1,753.7,114.1,Net Banking,No
+ORD-20240457,2024-02-15,CUST-1006,Office Supplies,Pens,West,3,41.94,0.2,100.66,11.53,Credit Card,No
+ORD-20240458,2024-09-24,CUST-1072,Technology,Accessories,East,1,526.15,0.2,420.92,91.48,Credit Card,No
+ORD-20240459,2024-01-12,CUST-1213,Office Supplies,Storage,South,2,62.53,0.1,112.55,23.82,Debit Card,No
+ORD-20240460,2024-07-27,CUST-1229,Furniture,Tables,East,1,553.05,0.05,525.4,144.58,Net Banking,No
+ORD-20240461,2024-03-21,CUST-1147,Furniture,Chairs,East,3,507.66,0.2,1218.38,235.46,UPI,No
+ORD-20240462,2024-05-31,CUST-1047,Technology,Audio,Central,1,1016.85,0.15,864.32,174.01,Credit Card,No
+ORD-20240463,2024-11-18,CUST-1243,Furniture,Bookcases,East,3,437.51,0.15,1115.65,173.44,Debit Card,No
+ORD-20240464,2024-07-06,CUST-1231,Technology,Laptops,Central,1,480.35,0.05,456.33,34.56,Debit Card,No
+ORD-20240465,2024-02-21,CUST-1052,Furniture,Bookcases,North,2,474.3,0.0,948.6,214.05,Net Banking,No
+ORD-20240466,2024-02-10,CUST-1133,Office Supplies,Paper,East,1,5.31,0.2,4.25,1.17,Credit Card,No
+ORD-20240467,2024-02-15,CUST-1069,Furniture,Desks,South,2,219.69,0.1,395.44,67.8,Debit Card,No
+ORD-20240468,2024-08-10,CUST-1062,Technology,Laptops,South,1,287.56,0.1,258.8,65.97,Credit Card,No
+ORD-20240469,2024-02-03,CUST-1109,Furniture,Tables,West,1,68.41,0.15,58.15,9.2,Debit Card,No
+ORD-20240470,2024-07-26,CUST-1020,Office Supplies,Pens,West,5,51.22,0.1,230.49,51.7,Cash on Delivery,No
+ORD-20240471,2024-12-13,CUST-1157,Office Supplies,Pens,East,5,12.29,0.15,52.23,5.38,UPI,No
+ORD-20240472,2024-07-04,CUST-1118,Office Supplies,Storage,South,6,64.16,0.15,327.22,31.4,UPI,No
+ORD-20240473,2024-07-25,CUST-1118,Office Supplies,Binders,West,7,43.1,0.0,301.7,76.11,Cash on Delivery,No
+ORD-20240474,2024-06-16,CUST-1200,Office Supplies,Binders,West,8,46.1,0.15,313.48,71.99,Cash on Delivery,No
+ORD-20240475,2024-05-06,CUST-1142,Office Supplies,Binders,North,2,17.98,0.2,28.77,5.96,Net Banking,No
+ORD-20240476,2024-11-13,CUST-1035,Furniture,Chairs,Central,4,375.03,0.1,1350.11,122.62,Credit Card,No
+ORD-20240477,2024-12-06,CUST-1081,Office Supplies,Binders,East,5,38.97,0.15,165.62,19.43,Cash on Delivery,No
+ORD-20240478,2024-07-17,CUST-1103,Office Supplies,Storage,South,7,73.89,0.1,465.51,98.06,UPI,No
+ORD-20240479,2024-06-16,CUST-1179,Office Supplies,Paper,Central,9,5.06,0.1,40.99,3.16,Net Banking,No
+ORD-20240480,2024-08-03,CUST-1098,Office Supplies,Pens,East,7,35.45,0.2,198.52,20.25,Net Banking,No
+ORD-20240481,2024-02-22,CUST-1021,Office Supplies,Binders,South,2,15.07,0.0,30.14,6.67,Net Banking,No
+ORD-20240482,2024-03-28,CUST-1047,Office Supplies,Pens,West,8,51.74,0.2,331.14,52.48,Cash on Delivery,Yes
+ORD-20240483,2024-01-15,CUST-1145,Furniture,Desks,West,3,438.79,0.15,1118.91,86.94,UPI,No
+ORD-20240484,2024-04-05,CUST-1120,Furniture,Chairs,North,3,119.57,0.15,304.9,64.13,Cash on Delivery,No
+ORD-20240485,2024-05-08,CUST-1107,Furniture,Chairs,East,1,546.01,0.15,464.11,93.76,UPI,No
+ORD-20240486,2024-09-11,CUST-1074,Technology,Audio,Central,1,886.02,0.0,886.02,178.76,Credit Card,No
+ORD-20240487,2024-04-09,CUST-1003,Technology,Smartphones,North,3,631.44,0.1,1704.89,227.26,Cash on Delivery,No
+ORD-20240488,2024-11-06,CUST-1135,Office Supplies,Binders,North,6,54.44,0.05,310.31,56.33,UPI,No
+ORD-20240489,2024-09-04,CUST-1042,Technology,Smartphones,South,2,1013.26,0.15,1722.54,294.97,Cash on Delivery,No
+ORD-20240490,2024-10-16,CUST-1242,Furniture,Chairs,Central,1,399.67,0.0,399.67,55.68,Debit Card,No
+ORD-20240491,2024-06-23,CUST-1097, Office Supplies ,Pens,East,3,40.59,0.2,97.42,27.6,Cash on Delivery,No
+ORD-20240492,2024-04-14,CUST-1068,Technology,Laptops,North,2,1105.37,0.15,1879.13,249.35,UPI,No
+ORD-20240493,2024-03-10,CUST-1080,Furniture,Tables,Central,2,472.96,0.2,756.74,170.93,Credit Card,No
+ORD-20240494,2024-01-14,CUST-1006,Technology,Laptops,Central,1,522.94,0.15,444.5,56.87,Credit Card,No
+ORD-20240495,2024-10-23,CUST-1230,Office Supplies,Binders,Central,2,76.29,0.0,152.58,23.87,Debit Card,No
+ORD-20240496,2024-06-14,CUST-1177,Office Supplies,Binders,East,8,24.0,0.0,192.0,25.65,UPI,No
+ORD-20240497,2024-03-10,CUST-1112,Technology,Audio,North,1,943.67,0.1,849.3,218.22,Net Banking,No
+ORD-20240498,2024-02-11,CUST-1233,Technology,Accessories,West,1,255.21,0.05,242.45,51.21,UPI,No
+ORD-20240499,2024-01-01,CUST-1238,Technology,Laptops,North,1,707.05,,707.05,155.66,Net Banking,No
+ORD-20240500,2024-06-18,CUST-1103,Office Supplies,Storage,North,10,72.85,0.0,728.5,133.21,Cash on Delivery,No
+ORD-20240501,2024-09-08,CUST-1023,Furniture,Tables,East,3,107.87,0.1,291.25,62.74,Cash on Delivery,No
+ORD-20240502,2024-03-15,CUST-1076,Furniture,Chairs,West,3,511.06,0.05,1456.52,230.65,Credit Card,No
+ORD-20240503,2024-08-18,CUST-1061,Furniture,Tables,West,4,87.52,0.05,332.58,78.34,Net Banking,No
+ORD-20240504,2024-01-17,CUST-1103,Office Supplies,Storage,North,8,42.48,0.0,339.84,85.36,Debit Card,No
+ORD-20240505,2024-10-12,CUST-1036,Office Supplies,Pens,West,9,75.51,0.05,645.61,55.89,Credit Card,No
+ORD-20240506,2024-11-04,CUST-1024,Office Supplies,Paper,West,3,23.2,0.0,69.6,9.79,Cash on Delivery,No
+ORD-20240507,2024-11-08,CUST-1051,Office Supplies,Paper,West,2,66.34,0.0,132.68,16.02,UPI,No
+ORD-20240508,2024-10-23,CUST-1011,Office Supplies,Pens,Central,10,29.32,0.2,234.56,59.21,Debit Card,No
+ORD-20240509,2024-01-16,CUST-1034,Technology,Audio,North,1,212.42,0.1,191.18,54.09,Cash on Delivery,No
+ORD-20240510,2024-12-10,CUST-1072,Technology,Laptops,West,1,1061.57,0.0,1061.57,233.44,Net Banking,No
+ORD-20240511,2024-08-19,CUST-1046,Technology,Smartphones,West,1,785.8,0.15,667.93,153.01,Cash on Delivery,No
+ORD-20240512,2024-02-07,CUST-1158,Office Supplies,Storage,East,1,31.09,0.2,24.87,4.77,Cash on Delivery,No
+ORD-20240513,2024-07-03,CUST-1127,Furniture,Desks,South,2,194.8,0.0,389.6,114.06,Debit Card,No
+ORD-20240514,2024-06-24,CUST-1011,Technology,Laptops,North,1,791.59,0.15,672.85,184.84,Credit Card,No
+ORD-20240515,2024-08-13,CUST-1083,Technology,Smartphones,West,1,953.32,0.0,953.32,164.27,Debit Card,No
+ORD-20240516,2024-05-25,CUST-1228,Furniture,Desks,South,3,476.23,0.05,1357.26,366.56,Credit Card,No
+ORD-20240517,2024-02-22,CUST-1117,Furniture,Chairs,South,2,538.67,0.05,1023.47,162.82,UPI,No
+ORD-20240518,2024-06-11,CUST-1043,Technology,Audio,East,2,196.29,0.0,392.58,69.52,Debit Card,No
+ORD-20240519,2024-06-08,CUST-1219,Office Supplies,Binders,Central,10,64.22,0.05,610.09,74.94,Net Banking,No
+ORD-20240520,2024-08-13,CUST-1056,Technology,Accessories,Central,1,1012.54,0.15,860.66,125.04,Debit Card,No
+ORD-20240521,2024-06-02,CUST-1122,Technology,Accessories,North,1,1177.21,0.15,1000.63,168.02,Net Banking,No
+ORD-20240522,2024-02-05,CUST-1004,Technology,Laptops,West,1,847.13,0.05,804.77,176.21,UPI,No
+ORD-20240523,2024-05-23,CUST-1160,Furniture,Chairs,West,4,586.8,0.05,2229.84,561.18,Credit Card,No
+ORD-20240524,2024-08-25,CUST-1138,Technology,Accessories,Central,1,1077.45,0.0,1077.45,248.41,Debit Card,No
+ORD-20240525,2024-08-28,CUST-1010,Technology,Audio,East,1,896.12,0.1,806.51,124.27,UPI,No
+ORD-20240526,2024-07-04,CUST-1188,Office Supplies,Paper,Central,4,47.06,0.05,178.83,17.19,Debit Card,No
+ORD-20240527,2024-07-07,CUST-1128,Technology,Audio,Central,1,455.62,0.15,387.28,57.86,Credit Card,No
+ORD-20240528,2024-05-31,CUST-1229,Office Supplies,Storage,South,6,38.9,0.0,233.4,21.02,UPI,No
+ORD-20240529,2024-08-31,CUST-1005,Technology,Laptops,East,1,239.48,0.05,227.51,43.17,Net Banking,No
+ORD-20240530,2024-01-09,CUST-1223,Office Supplies,Binders,South,7,40.54,0.15,241.21,27.37,Cash on Delivery,No
+ORD-20240531,2024-06-21,CUST-1117,Furniture,Bookcases,East,3,407.23,0.15,1038.44,273.77,Cash on Delivery,No
+ORD-20240532,2024-02-27,CUST-1090,Furniture,Desks,East,2,481.99,0.15,819.38,216.7,Net Banking,No
+ORD-20240533,2024-09-15,CUST-1203,Office Supplies,Binders,South,5,58.39,0.05,277.35,63.61,Debit Card,No
+ORD-20240534,2024-05-03,CUST-1088,Technology,Audio,South,1,710.7,0.1,639.63,49.88,UPI,No
+ORD-20240535,2024-03-01,CUST-1001,Technology,Audio,Central,1,189.71,0.15,161.25,45.7,Cash on Delivery,No
+ORD-20240536,2024-12-24,CUST-1113,Office Supplies,Storage,East,5,40.54,0.2,162.16,38.52,Credit Card,No
+ORD-20240537,2024-02-05,CUST-1083,Technology,Smartphones,North,1,829.71,0.0,829.71,143.19,Cash on Delivery,No
+ORD-20240538,2024-09-17,CUST-1245,Office Supplies,Binders,North,5,63.6,,318.0,54.84,Cash on Delivery,No
+ORD-20240539,2024-05-29,CUST-1095,Furniture,Bookcases,North,1,377.78,0.1,340.0,57.24,UPI,No
+ORD-20240540,2024-11-08,CUST-1113,Furniture,Tables,East,1,529.61,0.05,503.13,150.08,Debit Card,No
+ORD-20240541,2024-05-10,CUST-1016,Furniture,Tables,Central,1,118.16,0.05,112.25,30.25,Net Banking,No
+ORD-20240542,2024-05-28,CUST-1074,Furniture,Bookcases,Central,4,272.13,0.2,870.82,98.21,Net Banking,No
+ORD-20240543,2024-09-05,CUST-1213, Furniture ,Bookcases,West,4,316.7,,1266.8,165.21,Credit Card,No
+ORD-20240544,2024-01-26,CUST-1153,Furniture,Tables,East,2,140.45,0.0,280.9,83.9,Cash on Delivery,No
+ORD-20240545,2024-04-10,CUST-1041,Furniture,Bookcases,Central,4,391.68,0.0,1566.72,115.99,Credit Card,No
+ORD-20240546,2024-01-19,CUST-1074,Furniture,Desks,East,1,240.14,0.1,216.13,62.61,Cash on Delivery,No
+ORD-20240547,2024-05-02,CUST-1211,Technology,Smartphones,East,1,931.41,0.0,931.41,134.31,UPI,No
+ORD-20240548,2024-05-24,CUST-1199, Office Supplies ,Storage,West,10,12.19,0.1,109.71,20.75,Net Banking,No
+ORD-20240549,2024-07-23,CUST-1216,Technology,Laptops,Central,1,300.56,0.05,285.53,65.28,Cash on Delivery,No
+ORD-20240550,2024-05-20,CUST-1035,Technology,Accessories,West,1,579.57,0.05,550.59,78.0,Cash on Delivery,No
+ORD-20240551,2024-03-28,CUST-1078,Furniture,Desks,South,1,437.54,0.0,437.54,44.95,Debit Card,No
+ORD-20240552,2024-03-17,CUST-1027,Technology,Accessories,North,2,844.44,,1688.88,285.74,Cash on Delivery,No
+ORD-20240553,2024-02-18,CUST-1235, Furniture ,Chairs,Central,1,548.78,0.0,548.78,50.6,Debit Card,No
+ORD-20240554,2024-05-15,CUST-1090,Technology,Smartphones,South,1,821.19,0.05,780.13,224.85,Cash on Delivery,No
+ORD-20240555,2024-10-04,CUST-1049,Office Supplies,Binders,East,2,42.87,0.0,85.74,16.43,Debit Card,No
+ORD-20240556,2024-09-28,CUST-1150,Office Supplies,Paper,South,2,78.02,0.05,148.24,26.56,Net Banking,No
+ORD-20240557,2024-05-02,CUST-1031,Technology,Smartphones,West,5,1009.95,0.15,4292.29,411.86,Credit Card,No
+ORD-20240558,2024-08-21,CUST-1188,Furniture,Bookcases,East,1,434.65,0.0,434.65,58.78,Net Banking,No
+ORD-20240559,2024-12-30,CUST-1173,Furniture,Bookcases,East,4,591.58,0.05,2248.0,572.25,Debit Card,Yes
+ORD-20240560,2024-06-02,CUST-1102,Office Supplies,Pens,Central,7,55.41,0.15,329.69,32.12,Credit Card,No
+ORD-20240561,2024-11-21,CUST-1108,Technology,Laptops,West,1,468.27,0.05,444.86,43.7,UPI,No
+ORD-20240562,2024-07-07,CUST-1130,Office Supplies,Storage,East,7,61.72,0.1,388.84,63.39,Debit Card,No
+ORD-20240563,2024-07-12,CUST-1173,Technology,Laptops,North,1,338.29,,338.29,88.28,Debit Card,No
+ORD-20240564,2024-10-25,CUST-1126,Office Supplies,Storage,West,10,16.46,0.2,131.68,31.98,Debit Card,No
+ORD-20240565,2024-06-16,CUST-1225,Furniture,Tables,North,3,322.69,0.2,774.46,59.84,Net Banking,No
+ORD-20240566,2024-10-01,CUST-1042,Furniture,Tables,West,1,297.41,0.05,282.54,39.47,Net Banking,No
+ORD-20240567,2024-08-10,CUST-1120,Office Supplies,Pens,West,2,41.56,0.2,66.5,15.14,Cash on Delivery,No
+ORD-20240568,2024-04-20,CUST-1082,Office Supplies,Paper,North,8,34.35,0.2,219.84,33.23,Credit Card,No
+ORD-20240569,2024-06-15,CUST-1088,Technology,Audio,East,2,451.21,0.0,902.42,142.16,Net Banking,No
+ORD-20240570,2024-02-14,CUST-1086,Office Supplies,Binders,South,5,23.57,0.2,94.28,25.44,Credit Card,No
+ORD-20240571,2024-08-16,CUST-1005,Technology,Accessories,East,1,806.43,0.2,645.14,148.43,Net Banking,No
+ORD-20240572,2024-05-11,CUST-1042,Furniture,Chairs,Central,1,492.66,0.05,468.03,115.1,UPI,No
+ORD-20240573,2024-08-10,CUST-1102,Furniture,Desks,South,1,318.29,0.2,254.63,35.24,Cash on Delivery,No
+ORD-20240574,2024-11-05,CUST-1019,Technology,Laptops,East,1,730.64,0.2,584.51,69.11,Cash on Delivery,No
+ORD-20240575,2024-03-11,CUST-1225,Furniture,Bookcases,North,4,152.04,0.1,547.34,134.42,Cash on Delivery,No
+ORD-20240576,2024-10-25,CUST-1232,Office Supplies,Pens,West,8,20.97,0.1,150.98,31.9,Cash on Delivery,No
+ORD-20240577,2024-06-08,CUST-1081,Technology,Smartphones,North,1,468.92,0.05,445.47,117.67,Debit Card,No
+ORD-20240578,2024-01-11,CUST-1062,Furniture,Bookcases,East,3,401.78,0.2,964.27,100.76,Net Banking,No
+ORD-20240579,2024-11-08,CUST-1071,Furniture,Tables,Central,1,402.28,0.05,382.17,49.46,Debit Card,No
+ORD-20240580,2024-06-07,CUST-1229,Technology,Accessories,East,1,949.57,0.0,949.57,80.36,Credit Card,No
+ORD-20240581,2024-10-28,CUST-1238,Office Supplies,Binders,Central,10,22.7,0.2,181.6,47.34,UPI,No
+ORD-20240582,2024-10-17,CUST-1190,Technology,Smartphones,South,2,739.79,0.1,1331.62,212.64,Net Banking,No
+ORD-20240583,2024-05-25,CUST-1179,Technology,Smartphones,North,1,296.22,0.15,251.79,46.02,UPI,No
+ORD-20240584,2024-09-07,CUST-1247,Furniture,Desks,Central,2,579.46,0.1,1043.03,146.94,Credit Card,No
+ORD-20240585,2024-05-20,CUST-1231,Office Supplies,Paper,North,4,56.8,0.1,204.48,59.39,Cash on Delivery,No
+ORD-20240586,2024-04-25,CUST-1053,Furniture,Tables,South,4,44.41,0.1,159.88,39.02,Net Banking,No
+ORD-20240587,2024-06-09,CUST-1237,Office Supplies,Pens,East,5,64.2,0.0,321.0,57.25,Net Banking,No
+ORD-20240588,2024-05-06,CUST-1116,Technology,Smartphones,North,1,853.25,0.1,767.92,150.49,Credit Card,No
+ORD-20240589,2024-02-13,CUST-1040,Technology,Accessories,South,1,959.67,0.15,815.72,165.13,Cash on Delivery,No
+ORD-20240590,2024-03-08,CUST-1175,Office Supplies,Binders,Central,7,68.52,0.1,431.68,43.47,UPI,No
+ORD-20240591,2024-01-09,CUST-1236,Technology,Laptops,Central,1,526.67,0.15,447.67,54.45,Cash on Delivery,No
+ORD-20240592,2024-02-27,CUST-1022,Technology,Accessories,East,2,278.01,0.05,528.22,109.92,Debit Card,No
+ORD-20240593,2024-03-19,CUST-1048,Technology,Laptops,East,1,876.37,0.15,744.91,90.6,UPI,No
+ORD-20240594,2024-03-14,CUST-1107,Furniture,Desks,South,2,281.53,0.2,450.45,106.82,Net Banking,No
+ORD-20240595,2024-06-26,CUST-1021,Technology,Audio,North,1,1172.55,0.15,996.67,226.62,Net Banking,No
+ORD-20240596,2024-01-23,CUST-1013,Furniture,Tables,East,4,424.64,0.15,1443.78,132.7,Debit Card,No
+ORD-20240597,2024-12-12,CUST-1143,Furniture,Chairs,North,4,43.0,0.1,154.8,15.54,Cash on Delivery,No
+ORD-20240598,2024-04-11,CUST-1029,Technology,Accessories,East,3,1119.88,0.05,3191.66,541.22,Credit Card,No
+ORD-20240599,2024-12-25,CUST-1067,Furniture,Bookcases,Central,4,458.78,0.1,1651.61,430.75,UPI,No
+ORD-20240600,2024-06-19,CUST-1013,Technology,Audio,South,1,897.4,0.05,852.53,184.51,Debit Card,No
+ORD-20240601,2024-01-16,CUST-1113,Technology,Laptops,East,1,590.78,0.15,502.16,142.24,Cash on Delivery,No
+ORD-20240602,2024-11-20,CUST-1043,Furniture,Chairs,Central,2,513.67,0.0,1027.34,139.05,UPI,No
+ORD-20240603,2024-04-05,CUST-1196,Office Supplies,Binders,West,1,48.77,0.2,39.02,10.99,Credit Card,No
+ORD-20240604,2024-05-05,CUST-1039,Technology,Audio,North,2,833.51,0.15,1416.97,133.76,Credit Card,No
+ORD-20240605,2024-08-29,CUST-1243,Office Supplies,Pens,West,5,39.05,0.2,156.2,12.51,UPI,No
+ORD-20240606,2024-08-21,CUST-1097,Office Supplies,Binders,North,1,20.85,0.1,18.76,1.62,Net Banking,No
+ORD-20240607,2024-09-11,CUST-1039,Technology,Accessories,North,3,152.57,0.05,434.82,95.16,UPI,No
+ORD-20240608,2024-07-09,CUST-1114,Furniture,Bookcases,West,2,546.09,0.1,982.96,184.71,Net Banking,No
+ORD-20240609,2024-01-16,CUST-1131,Office Supplies,Pens,East,7,11.77,0.1,74.15,12.46,Net Banking,No
+ORD-20240610,2024-11-07,CUST-1122,Office Supplies,Binders,East,9,74.8,0.2,538.56,47.51,Debit Card,No
+ORD-20240611,2024-01-18,CUST-1131,Office Supplies,Storage,North,9,68.12,0.15,521.12,45.65,Cash on Delivery,No
+ORD-20240612,2024-01-07,CUST-1029,Technology,Accessories,West,1,809.98,0.1,728.98,179.9,Debit Card,No
+ORD-20240613,2024-08-30,CUST-1206,Furniture,Chairs,East,3,86.64,0.1,233.93,52.44,UPI,No
+ORD-20240614,2024-01-07,CUST-1001,Technology,Smartphones,West,2,262.85,0.2,420.56,71.4,Credit Card,Yes
+ORD-20240615,2024-08-27,CUST-1092,Office Supplies,Pens,West,7,39.51,0.2,221.26,56.87,UPI,No
+ORD-20240616,2024-09-09,CUST-1061,Technology,Laptops,West,3,269.42,0.05,767.85,168.3,Cash on Delivery,No
+ORD-20240617,2024-06-21,CUST-1246,Furniture,Tables,West,4,122.97,0.0,491.88,118.01,Net Banking,Yes
+ORD-20240618,2024-06-16,CUST-1106,Furniture,Desks,West,4,152.75,0.0,611.0,161.89,Cash on Delivery,No
+ORD-20240619,2024-12-17,CUST-1209,Office Supplies,Storage,West,7,7.78,0.15,46.29,13.2,Debit Card,No
+ORD-20240620,2024-07-02,CUST-1029,Office Supplies,Paper,West,6,36.65,0.2,175.92,29.19,Cash on Delivery,No
+ORD-20240621,2024-03-31,CUST-1129,Furniture,Tables,South,1,430.61,0.05,409.08,60.99,Cash on Delivery,No
+ORD-20240622,2024-10-12,CUST-1092,Furniture,Tables,West,3,113.45,0.15,289.3,65.04,Debit Card,No
+ORD-20240623,2024-06-10,CUST-1241,Furniture,Chairs,West,2,413.55,0.05,785.74,73.24,UPI,No
+ORD-20240624,2024-12-13,CUST-1128,Office Supplies,Paper,North,6,79.94,0.1,431.68,112.42,Credit Card,No
+ORD-20240625,2024-10-26,CUST-1224,Technology,Smartphones,Central,1,188.79,0.1,169.91,41.96,UPI,No
+ORD-20240626,2024-10-30,CUST-1156,Office Supplies,Paper,Central,8,57.98,0.15,394.26,115.98,Credit Card,No
+ORD-20240627,2024-06-20,CUST-1195,Technology,Laptops,Central,1,242.1,0.05,229.99,31.55,Net Banking,No
+ORD-20240628,2024-10-25,CUST-1196,Technology,Smartphones,North,1,794.16,0.05,754.45,221.07,Debit Card,No
+ORD-20240629,2024-09-01,CUST-1170,Furniture,Bookcases,South,2,200.58,0.0,401.16,66.37,Debit Card,No
+ORD-20240630,2024-11-27,CUST-1132,Office Supplies,Pens,East,3,64.04,0.15,163.3,28.66,Credit Card,No
+ORD-20240631,2024-12-24,CUST-1164,Technology,Laptops,South,1,147.49,0.05,140.12,11.0,Cash on Delivery,No
+ORD-20240632,2024-11-17,CUST-1071,Office Supplies,Storage,Central,9,36.45,0.1,295.25,44.04,Cash on Delivery,No
+ORD-20240633,2024-05-14,CUST-1227,Office Supplies,Pens,West,4,38.46,0.2,123.07,21.13,Debit Card,No
+ORD-20240634,2024-07-17,CUST-1141,Technology,Laptops,East,1,668.05,0.05,634.65,75.62,Cash on Delivery,No
+ORD-20240635,2024-06-13,CUST-1129,Office Supplies,Binders,North,9,6.76,0.2,48.67,6.81,Credit Card,No
+ORD-20240636,2024-04-01,CUST-1206,Furniture,Bookcases,Central,1,109.34,0.15,92.94,16.19,Cash on Delivery,No
+ORD-20240637,2024-04-06,CUST-1026,Office Supplies,Binders,East,5,31.28,0.2,125.12,23.71,Cash on Delivery,No
+ORD-20240638,2024-07-03,CUST-1054,Furniture,Tables,West,4,94.87,0.15,322.56,88.5,Credit Card,No
+ORD-20240639,2024-06-19,CUST-1176,Office Supplies,Pens,West,9,49.12,0.15,375.77,81.31,Net Banking,No
+ORD-20240640,2024-07-02,CUST-1008,Technology,Smartphones,South,1,607.48,0.2,485.98,57.79,Cash on Delivery,No
+ORD-20240641,2024-05-25,CUST-1077,Technology,Accessories,East,1,176.89,0.1,159.2,24.75,Net Banking,Yes
+ORD-20240642,2024-07-08,CUST-1000,Technology,Smartphones,North,1,951.36,0.1,856.22,221.25,Cash on Delivery,No
+ORD-20240643,2024-10-06,CUST-1213,Technology,Accessories,Central,1,603.35,0.15,512.85,91.96,Debit Card,No
+ORD-20240644,2024-09-15,CUST-1159,Office Supplies,Pens,West,8,62.13,0.05,472.19,119.92,Net Banking,No
+ORD-20240645,2024-08-10,CUST-1161,Furniture,Bookcases,East,4,342.96,0.1,1234.66,287.25,Cash on Delivery,No
+ORD-20240646,2024-03-14,CUST-1192,Office Supplies,Paper,West,10,19.43,0.2,155.44,31.27,Cash on Delivery,No
+ORD-20240647,2024-06-21,CUST-1021,Technology,Smartphones,Central,1,1156.73,0.05,1098.89,301.27,Cash on Delivery,No
+ORD-20240648,2024-05-03,CUST-1097,Office Supplies,Paper,East,1,41.86,0.1,37.67,10.08,Credit Card,No
+ORD-20240649,2024-01-23,CUST-1157,Technology,Smartphones,East,1,378.15,0.0,378.15,85.49,Debit Card,Yes
+ORD-20240650,2024-12-15,CUST-1030,Technology,Audio,North,1,498.43,0.15,423.67,121.41,Debit Card,No
+ORD-20240651,2024-08-02,CUST-1104,Office Supplies,Binders,North,9,41.97,0.15,321.07,45.98,Net Banking,Yes
+ORD-20240652,2024-10-23,CUST-1142,Office Supplies,Binders,South,1,73.53,0.1,66.18,6.18,UPI,No
+ORD-20240653,2024-07-27,CUST-1243,Furniture,Chairs,West,2,513.92,0.05,976.45,243.98,Cash on Delivery,No
+ORD-20240654,2024-08-20,CUST-1064,Technology,Accessories,West,2,1155.28,,2310.56,417.99,UPI,No
+ORD-20240655,2024-11-18,CUST-1035,Technology,Audio,Central,2,102.31,0.2,163.7,37.76,UPI,No
+ORD-20240656,2024-09-14,CUST-1082,Technology,Audio,East,4,1066.52,0.1,3839.47,509.85,Debit Card,No
+ORD-20240657,2024-03-08,CUST-1105, Office Supplies ,Storage,Central,3,6.19,0.0,18.57,1.34,Net Banking,No
+ORD-20240658,2024-09-18,CUST-1031,Office Supplies,Paper,East,2,64.05,0.2,102.48,23.0,Net Banking,No
+ORD-20240659,2024-03-27,CUST-1190,Furniture,Tables,North,1,139.22,0.0,139.22,23.98,UPI,No
+ORD-20240660,2024-05-20,CUST-1009,Office Supplies,Storage,East,10,19.36,0.1,174.24,51.48,Net Banking,No
+ORD-20240661,2024-08-02,CUST-1049,Office Supplies,Binders,Central,7,5.54,0.0,38.78,7.12,Cash on Delivery,No
+ORD-20240662,2024-04-16,CUST-1049,Technology,Smartphones,North,1,907.87,0.2,726.3,172.6,Cash on Delivery,No
+ORD-20240663,2024-06-07,CUST-1070,Office Supplies,Pens,North,7,5.15,0.0,36.05,9.52,Cash on Delivery,No
+ORD-20240664,2024-01-03,CUST-1100,Furniture,Chairs,South,2,534.93,0.0,1069.86,185.34,UPI,No
+ORD-20240665,2024-05-07,CUST-1079,Office Supplies,Paper,North,4,79.27,0.15,269.52,31.07,Credit Card,Yes
+ORD-20240666,2024-11-19,CUST-1013,Furniture,Chairs,East,3,371.82,0.1,1003.91,291.66,Cash on Delivery,No
+ORD-20240667,2024-05-26,CUST-1080,Technology,Accessories,North,2,928.71,0.2,1485.94,417.32,Debit Card,No
+ORD-20240668,2024-11-26,CUST-1097,Furniture,Chairs,West,4,208.82,0.0,835.28,68.5,Credit Card,No
+ORD-20240669,2024-08-28,CUST-1025,Furniture,Desks,East,1,524.17,0.15,445.54,121.36,Credit Card,No
+ORD-20240670,2024-12-17,CUST-1146,Furniture,Desks,South,1,100.48,0.2,80.38,21.17,Cash on Delivery,No
+ORD-20240671,2024-05-01,CUST-1149,Furniture,Tables,West,4,445.79,0.05,1694.0,142.15,Cash on Delivery,No
+ORD-20240672,2024-01-04,CUST-1132,Furniture,Bookcases,Central,2,366.85,0.05,697.01,95.45,Debit Card,No
+ORD-20240673,2024-03-14,CUST-1170,Office Supplies,Paper,West,4,36.65,0.05,139.27,11.94,Net Banking,No
+ORD-20240674,2024-01-17,CUST-1126,Furniture,Bookcases,South,4,385.02,0.1,1386.07,348.62,Credit Card,No
+ORD-20240675,2024-11-09,CUST-1189,Office Supplies,Binders,West,4,39.99,0.05,151.96,39.11,Debit Card,No
+ORD-20240676,2024-08-15,CUST-1233,Technology,Audio,East,1,61.38,0.2,49.1,5.63,Credit Card,No
+ORD-20240677,2024-03-10,CUST-1050,Technology,Smartphones,North,1,376.72,0.1,339.05,66.97,Debit Card,No
+ORD-20240678,2024-05-23,CUST-1207,Technology,Laptops,East,1,1006.16,0.0,1006.16,176.0,Debit Card,No
+ORD-20240679,2024-03-15,CUST-1136,Office Supplies,Pens,West,2,70.88,0.0,141.76,35.84,UPI,No
+ORD-20240680,2024-09-01,CUST-1203,Furniture,Desks,East,2,555.77,0.2,889.23,112.8,Debit Card,No
+ORD-20240681,2024-05-30,CUST-1192,Office Supplies,Pens,Central,2,20.69,0.15,35.17,3.82,UPI,No
+ORD-20240682,2024-04-14,CUST-1148,Furniture,Desks,West,3,220.22,0.2,528.53,97.14,Cash on Delivery,No
+ORD-20240683,2024-08-09,CUST-1040,Technology,Smartphones,East,1,1079.12,0.05,1025.16,281.31,UPI,No
+ORD-20240684,2024-06-14,CUST-1115,Technology,Laptops,West,1,389.31,0.05,369.84,78.72,Net Banking,No
+ORD-20240685,2024-12-16,CUST-1021,Furniture,Bookcases,East,1,192.89,0.05,183.25,16.03,Cash on Delivery,No
+ORD-20240686,2024-05-09,CUST-1050,Office Supplies,Paper,East,4,63.94,0.0,255.76,50.02,UPI,No
+ORD-20240687,2024-12-20,CUST-1066,Office Supplies,Storage,North,10,19.3,0.05,183.35,44.03,UPI,No
+ORD-20240688,2024-12-02,CUST-1101,Furniture,Tables,South,1,569.66,0.15,484.21,139.86,Debit Card,No
+ORD-20240689,2024-11-03,CUST-1021,Technology,Accessories,East,1,318.78,0.2,255.02,44.91,Debit Card,No
+ORD-20240690,2024-04-28,CUST-1241,Office Supplies,Pens,North,8,20.72,0.2,132.61,35.93,Net Banking,No
+ORD-20240691,2024-08-15,CUST-1005,Furniture,Bookcases,Central,4,166.27,0.15,565.32,78.53,Credit Card,No
+ORD-20240692,2024-05-31,CUST-1016,Technology,Audio,Central,2,703.42,0.2,1125.47,177.49,Net Banking,No
+ORD-20240693,2024-01-13,CUST-1211,Technology,Audio,Central,1,704.94,0.1,634.45,125.09,Net Banking,Yes
+ORD-20240694,2024-01-23,CUST-1094,Technology,Laptops,Central,1,1098.05,0.05,1043.15,89.81,Credit Card,No
+ORD-20240695,2024-12-16,CUST-1221,Furniture,Tables,South,1,127.94,0.05,121.54,10.43,Debit Card,No
+ORD-20240696,2024-07-14,CUST-1183,Furniture,Tables,West,4,498.02,0.05,1892.48,388.19,UPI,No
+ORD-20240697,2024-06-27,CUST-1118,Technology,Accessories,Central,1,123.57,0.05,117.39,31.96,Credit Card,No
+ORD-20240698,2024-04-06,CUST-1045,Furniture,Tables,Central,3,234.2,0.15,597.21,65.86,Net Banking,No
+ORD-20240699,2024-03-02,CUST-1070,Office Supplies,Binders,Central,2,57.39,0.15,97.56,26.7,UPI,No
+ORD-20240700,2024-07-14,CUST-1196,Technology,Smartphones,East,1,1095.05,0.2,876.04,213.53,Net Banking,No
+ORD-20240701,2024-05-28,CUST-1087,Furniture,Desks,West,4,323.4,0.0,1293.6,313.62,Debit Card,No
+ORD-20240702,2024-02-02,CUST-1140,Technology,Audio,South,4,181.89,0.1,654.8,115.32,Net Banking,No
+ORD-20240703,2024-05-31,CUST-1043,Furniture,Desks,North,1,135.53,0.2,108.42,20.92,Credit Card,No
+ORD-20240704,2024-01-19,CUST-1214,Technology,Accessories,Central,1,461.8,0.0,461.8,79.28,Credit Card,No
+ORD-20240705,2024-05-25,CUST-1232,Furniture,Tables,South,1,69.35,0.0,69.35,19.67,Debit Card,No
+ORD-20240706,2024-02-07,CUST-1204,Furniture,Chairs,South,3,594.0,0.05,1692.9,491.81,Debit Card,No
+ORD-20240707,2024-06-02,CUST-1240,Office Supplies,Paper,West,6,66.17,0.2,317.62,90.49,Credit Card,No
+ORD-20240708,2024-09-12,CUST-1208,Technology,Audio,East,1,421.87,,421.87,50.89,Cash on Delivery,No
+ORD-20240709,2024-12-24,CUST-1217,Technology,Smartphones,Central,2,522.76,0.15,888.69,171.8,Debit Card,No
+ORD-20240710,2024-05-03,CUST-1217,Technology,Audio,West,2,1178.63,0.05,2239.4,612.06,Credit Card,No
+ORD-20240711,2024-08-27,CUST-1194,Office Supplies,Pens,North,4,33.68,0.2,107.78,13.31,UPI,No
+ORD-20240712,2024-03-20,CUST-1164,Furniture,Desks,North,1,387.07,0.05,367.72,38.57,Debit Card,No
+ORD-20240713,2024-07-21,CUST-1202,Office Supplies,Pens,West,6,60.44,0.05,344.51,84.38,UPI,No
+ORD-20240714,2024-09-23,CUST-1178,Technology,Audio,South,1,444.14,0.0,444.14,56.46,Cash on Delivery,No
+ORD-20240715,2024-09-03,CUST-1036,Office Supplies,Storage,South,1,18.77,0.0,18.77,2.14,Debit Card,No
+ORD-20240716,2024-04-05,CUST-1108,Office Supplies,Binders,South,2,22.72,0.15,38.62,9.11,Cash on Delivery,No
+ORD-20240717,2024-05-19,CUST-1101,Furniture,Tables,West,2,581.93,0.1,1047.47,302.44,Debit Card,No
+ORD-20240718,2024-12-18,CUST-1235,Furniture,Tables,East,4,465.78,0.0,1863.12,166.09,Cash on Delivery,No
+ORD-20240719,2024-01-28,CUST-1085,Office Supplies,Binders,South,8,24.3,0.1,174.96,36.63,Net Banking,No
+ORD-20240720,2024-10-15,CUST-1095,Technology,Laptops,West,1,64.76,0.1,58.28,16.68,Net Banking,No
+ORD-20240721,2024-06-18,CUST-1245,Office Supplies,Paper,East,1,35.66,0.0,35.66,4.09,UPI,No
+ORD-20240722,2024-11-11,CUST-1092,Furniture,Bookcases,North,4,430.02,0.15,1462.07,113.95,Debit Card,No
+ORD-20240723,2024-05-29,CUST-1101,Furniture,Desks,Central,2,182.4,0.0,364.8,85.24,Credit Card,No
+ORD-20240724,2024-08-15,CUST-1078,Technology,Accessories,West,1,240.7,0.1,216.63,59.34,Credit Card,No
+ORD-20240725,2024-03-06,CUST-1208,Office Supplies,Storage,West,5,66.07,0.05,313.83,44.21,Credit Card,No
+ORD-20240726,2024-03-17,CUST-1124,Office Supplies,Pens,South,5,44.37,0.15,188.57,43.74,Cash on Delivery,No
+ORD-20240727,2024-12-04,CUST-1104,Furniture,Desks,West,1,143.96,0.05,136.76,40.49,Cash on Delivery,No
+ORD-20240728,2024-04-01,CUST-1122,Office Supplies,Binders,West,2,10.99,0.15,18.68,1.44,Credit Card,Yes
+ORD-20240729,2024-07-20,CUST-1246,Furniture,Chairs,East,1,412.58,0.0,412.58,64.53,Net Banking,No
+ORD-20240730,2024-05-26,CUST-1156,Furniture,Tables,North,3,228.47,0.1,616.87,137.54,UPI,No
+ORD-20240731,2024-09-28,CUST-1192,Technology,Laptops,South,2,575.46,,1150.92,221.03,UPI,No
+ORD-20240732,2024-01-07,CUST-1162,Office Supplies,Pens,East,4,43.62,0.0,174.48,44.82,Credit Card,No
+ORD-20240733,2024-05-15,CUST-1109,Office Supplies,Storage,West,4,55.84,0.2,178.69,45.14,Credit Card,No
+ORD-20240734,2024-08-01,CUST-1223,Furniture,Desks,West,1,438.69,0.05,416.76,108.96,Debit Card,No
+ORD-20240735,2024-02-10,CUST-1111,Technology,Accessories,North,1,812.04,0.05,771.44,178.19,Debit Card,No
+ORD-20240736,2024-09-15,CUST-1034,Furniture,Tables,Central,2,469.13,0.1,844.43,189.35,Net Banking,No
+ORD-20240737,2024-10-15,CUST-1188,Office Supplies,Storage,West,10,70.4,0.2,563.2,157.32,Cash on Delivery,No
+ORD-20240738,2024-12-29,CUST-1048,Furniture,Desks,North,1,165.19,0.1,148.67,35.73,Cash on Delivery,No
+ORD-20240739,2024-06-13,CUST-1081,Furniture,Tables,East,1,363.07,0.1,326.76,86.54,Debit Card,No
+ORD-20240740,2024-04-25,CUST-1214,Office Supplies,Binders,South,1,12.99,0.2,10.39,2.68,Net Banking,No
+ORD-20240741,2024-02-17,CUST-1070,Technology,Audio,Central,2,217.75,0.0,435.5,129.68,Net Banking,No
+ORD-20240742,2024-03-22,CUST-1217,Technology,Accessories,South,5,385.22,0.0,1926.1,501.58,Credit Card,No
+ORD-20240743,2024-09-20,CUST-1121,Technology,Accessories,East,1,886.5,0.05,842.17,124.31,Net Banking,No
+ORD-20240744,2024-08-13,CUST-1221,Office Supplies,Storage,North,4,26.18,0.2,83.78,20.36,UPI,No
+ORD-20240745,2024-09-09,CUST-1002,Technology,Smartphones,East,1,558.17,0.05,530.26,60.98,Cash on Delivery,No
+ORD-20240746,2024-03-10,CUST-1241,Technology,Accessories,North,1,1142.96,0.05,1085.81,319.29,Credit Card,No
+ORD-20240747,2024-04-27,CUST-1176,Office Supplies,Storage,Central,3,49.5,0.15,126.23,20.35,Debit Card,No
+ORD-20240748,2024-02-15,CUST-1021,Furniture,Chairs,North,4,475.53,0.1,1711.91,124.4,Net Banking,No
+ORD-20240749,2024-08-18,CUST-1046,Office Supplies,Binders,West,10,6.73,0.2,53.84,4.94,Net Banking,No
+ORD-20240750,2024-07-27,CUST-1047,Office Supplies,Pens,West,3,27.38,0.0,82.14,22.04,Credit Card,No
+ORD-20240751,2024-10-19,CUST-1053,Office Supplies,Pens,North,10,9.79,0.2,78.32,7.72,Debit Card,No
+ORD-20240752,2024-03-03,CUST-1022,Office Supplies,Binders,Central,8,5.4,0.1,38.88,4.57,UPI,No
+ORD-20240753,2024-09-12,CUST-1000,Technology,Laptops,South,1,1176.92,0.1,1059.23,312.19,UPI,No
+ORD-20240754,2024-05-16,CUST-1155,Office Supplies,Storage,Central,8,54.44,0.05,413.74,78.7,Cash on Delivery,No
+ORD-20240755,2024-08-02,CUST-1055,Technology,Laptops,Central,1,322.67,0.1,290.4,29.29,UPI,No
+ORD-20240756,2024-02-02,CUST-1241,Office Supplies,Pens,East,5,10.58,0.1,47.61,7.71,Net Banking,No
+ORD-20240757,2024-07-17,CUST-1154,Technology,Smartphones,South,2,131.14,0.05,249.17,54.57,Net Banking,No
+ORD-20240758,2024-06-06,CUST-1016,Furniture,Tables,East,2,252.21,0.0,504.42,114.66,Credit Card,No
+ORD-20240759,2024-05-27,CUST-1243,Furniture,Bookcases,North,2,121.94,,243.88,71.41,Credit Card,No
+ORD-20240760,2024-08-02,CUST-1069,Office Supplies,Storage,Central,8,49.16,0.0,393.28,105.81,Credit Card,No
+ORD-20240761,2024-08-02,CUST-1152,Technology,Audio,West,1,1138.49,0.1,1024.64,257.61,Net Banking,No
+ORD-20240762,2024-12-22,CUST-1185,Furniture,Chairs,East,2,424.53,0.05,806.61,106.07,Debit Card,No
+ORD-20240763,2024-10-06,CUST-1225,Furniture,Tables,South,3,142.54,0.15,363.48,61.2,UPI,No
+ORD-20240764,2024-02-06,CUST-1042,Technology,Audio,Central,1,517.49,0.0,517.49,64.79,Credit Card,No
+ORD-20240765,2024-07-12,CUST-1131,Furniture,Tables,Central,1,492.67,0.15,418.77,42.45,Credit Card,No
+ORD-20240766,2024-10-13,CUST-1169,Office Supplies,Binders,Central,1,73.32,0.15,62.32,7.86,Cash on Delivery,No
+ORD-20240767,2024-01-20,CUST-1108,Furniture,Desks,West,2,417.73,0.05,793.69,149.33,Net Banking,No
+ORD-20240768,2024-07-06,CUST-1075,Technology,Audio,East,1,1101.15,0.2,880.92,120.43,Debit Card,Yes
+ORD-20240769,2024-08-27,CUST-1217,Office Supplies,Pens,West,5,21.31,0.2,85.24,15.05,Credit Card,No
+ORD-20240770,2024-05-17,CUST-1002,Office Supplies,Pens,North,6,29.64,,177.84,20.06,Net Banking,No
+ORD-20240771,2024-06-02,CUST-1095,Technology,Smartphones,East,4,522.33,0.0,2089.32,254.9,UPI,No
+ORD-20240772,2024-05-19,CUST-1226,Technology,Audio,South,1,175.0,0.15,148.75,25.26,Credit Card,No
+ORD-20240773,2024-09-15,CUST-1068,Technology,Smartphones,North,2,503.73,0.0,1007.46,181.58,Net Banking,No
+ORD-20240774,2024-02-21,CUST-1028,Furniture,Desks,North,4,221.94,0.2,710.21,184.58,Credit Card,No
+ORD-20240775,2024-10-13,CUST-1002,Furniture,Chairs,West,2,469.74,0.0,939.48,276.75,Net Banking,No
+ORD-20240776,2024-10-24,CUST-1029,Furniture,Chairs,East,2,466.1,0.2,745.76,94.99,Debit Card,No
+ORD-20240777,2024-09-01,CUST-1162,Furniture,Desks,South,1,305.38,0.2,244.3,65.14,Debit Card,No
+ORD-20240778,2024-01-20,CUST-1097,Furniture,Chairs,West,2,193.36,0.05,367.38,33.4,Cash on Delivery,No
+ORD-20240779,2024-02-12,CUST-1068,Office Supplies,Binders,East,7,21.63,0.15,128.7,10.54,UPI,No
+ORD-20240780,2024-03-23,CUST-1073,Office Supplies,Pens,West,1,23.52,0.05,22.34,5.39,UPI,No
+ORD-20240781,2024-09-22,CUST-1141,Technology,Accessories,South,4,262.57,0.1,945.25,211.6,UPI,No
+ORD-20240782,2024-09-01,CUST-1190,Furniture,Bookcases,Central,3,173.42,0.05,494.25,46.69,Credit Card,No
+ORD-20240783,2024-10-08,CUST-1121,Office Supplies,Binders,South,8,19.47,0.0,155.76,23.19,Cash on Delivery,No
+ORD-20240784,2024-08-05,CUST-1249,Technology,Smartphones,East,1,270.46,0.1,243.41,64.41,UPI,No
+ORD-20240785,2024-01-09,CUST-1042,Office Supplies,Paper,Central,2,73.31,0.15,124.63,23.17,UPI,No
+ORD-20240786,2024-12-03,CUST-1131,Technology,Audio,North,1,102.26,0.05,97.15,22.1,Debit Card,No
+ORD-20240787,2024-08-10,CUST-1055,Office Supplies,Pens,Central,7,47.19,0.15,280.78,19.89,Credit Card,No
+ORD-20240788,2024-08-02,CUST-1030,Office Supplies,Pens,South,9,42.79,0.1,346.6,80.72,Debit Card,No
+ORD-20240789,2024-09-06,CUST-1063,Technology,Audio,South,1,94.95,0.1,85.45,21.52,Cash on Delivery,No
+ORD-20240790,2024-10-07,CUST-1034,Office Supplies,Storage,West,6,52.45,0.1,283.23,55.61,Cash on Delivery,No
+ORD-20240791,2024-12-03,CUST-1199,Technology,Laptops,Central,1,997.52,0.1,897.77,173.81,Credit Card,No
+ORD-20240792,2024-04-14,CUST-1052,Office Supplies,Pens,Central,5,75.92,0.2,303.68,36.67,Net Banking,No
+ORD-20240793,2024-03-09,CUST-1048,Technology,Accessories,Central,4,473.94,0.0,1895.76,488.32,Net Banking,No
+ORD-20240794,2024-02-25,CUST-1018,Technology,Audio,West,1,74.2,0.05,70.49,7.98,Debit Card,No
+ORD-20240795,2024-05-26,CUST-1098,Office Supplies,Pens,North,9,12.52,0.05,107.05,22.35,Credit Card,No
+ORD-20240796,2024-01-04,CUST-1245,Office Supplies,Paper,North,2,14.91,0.1,26.84,1.96,Cash on Delivery,No
+ORD-20240797,2024-07-04,CUST-1039,Furniture,Chairs,South,4,153.3,0.2,490.56,69.02,Credit Card,No
+ORD-20240798,2024-06-10,CUST-1036,Furniture,Chairs,North,1,51.88,0.0,51.88,14.21,Debit Card,Yes
+ORD-20240799,2024-10-04,CUST-1210,Furniture,Tables,North,3,122.53,0.05,349.21,79.6,Net Banking,No
+ORD-20240800,2024-12-25,CUST-1235,Technology,Smartphones,North,5,167.0,0.1,751.5,114.91,Credit Card,No
+ORD-20240801,2024-11-13,CUST-1073,Technology,Accessories,East,1,660.05,0.15,561.04,78.19,Credit Card,No
+ORD-20240802,2024-02-26,CUST-1081,Furniture,Bookcases,South,1,562.41,0.0,562.41,139.98,Net Banking,No
+ORD-20240803,2024-10-25,CUST-1098,Furniture,Chairs,East,4,103.37,0.1,372.13,36.96,UPI,No
+ORD-20240804,2024-06-11,CUST-1140,Furniture,Tables,West,3,376.98,0.05,1074.39,135.97,Cash on Delivery,No
+ORD-20240805,2024-03-26,CUST-1179,Office Supplies,Binders,North,10,33.85,0.15,287.73,73.83,Debit Card,No
+ORD-20240806,2024-11-25,CUST-1217,Technology,Laptops,South,1,466.76,0.05,443.42,66.67,UPI,No
+ORD-20240807,2024-02-25,CUST-1096,Office Supplies,Pens,North,4,23.19,0.0,92.76,21.34,Net Banking,No
+ORD-20240808,2024-05-21,CUST-1036,Office Supplies,Paper,North,2,54.71,0.15,93.01,7.16,Debit Card,No
+ORD-20240809,2024-04-26,CUST-1120,Office Supplies,Pens,West,3,16.23,0.15,41.39,9.55,UPI,No
+ORD-20240810,2024-07-14,CUST-1041,Office Supplies,Paper,North,3,26.51,0.0,79.53,19.31,Net Banking,No
+ORD-20240811,2024-03-01,CUST-1069,Office Supplies,Pens,North,5,46.56,0.2,186.24,31.18,Cash on Delivery,No
+ORD-20240812,2024-11-22,CUST-1019,Technology,Smartphones,West,1,510.46,0.15,433.89,86.19,Net Banking,No
+ORD-20240813,2024-02-12,CUST-1026,Office Supplies,Pens,North,3,67.04,0.0,201.12,23.09,UPI,No
+ORD-20240814,2024-12-19,CUST-1079,Furniture,Chairs,South,2,174.14,0.2,278.62,20.21,Cash on Delivery,No
+ORD-20240815,2024-01-19,CUST-1080,Technology,Smartphones,North,5,359.54,0.2,1438.16,260.7,UPI,Yes
+ORD-20240816,2024-09-29,CUST-1172,Furniture,Bookcases,North,2,576.89,0.1,1038.4,305.27,UPI,No
+ORD-20240817,2024-11-26,CUST-1009,Office Supplies,Paper,East,3,42.66,0.0,127.98,26.22,Debit Card,No
+ORD-20240818,2024-10-25,CUST-1183,Furniture,Chairs,South,1,535.71,0.05,508.92,112.2,Cash on Delivery,No
+ORD-20240819,2024-01-16,CUST-1228,Office Supplies,Storage,West,3,38.56,0.1,104.11,29.8,Debit Card,No
+ORD-20240820,2024-04-30,CUST-1140, Office Supplies ,Paper,North,10,76.85,0.15,653.23,160.86,Net Banking,No
+ORD-20240821,2024-03-10,CUST-1181,Furniture,Desks,West,2,563.07,0.0,1126.14,101.94,UPI,No
+ORD-20240822,2024-04-21,CUST-1102,Furniture,Tables,West,2,404.16,0.0,808.32,124.16,Cash on Delivery,No
+ORD-20240823,2024-04-12,CUST-1224,Technology,Accessories,North,3,471.74,0.1,1273.7,237.38,Cash on Delivery,No
+ORD-20240824,2024-06-04,CUST-1218,Technology,Smartphones,North,1,854.71,0.05,811.97,86.38,Debit Card,No
+ORD-20240825,2024-10-11,CUST-1027,Furniture,Chairs,West,4,235.41,0.2,753.31,67.6,Net Banking,No
+ORD-20240826,2024-01-15,CUST-1139,Furniture,Chairs,South,4,217.68,0.05,827.18,110.86,Net Banking,No
+ORD-20240827,2024-07-02,CUST-1054,Technology,Audio,North,5,703.44,0.15,2989.62,752.18,Debit Card,No
+ORD-20240828,2024-12-05,CUST-1182,Office Supplies,Pens,West,3,25.24,0.0,75.72,6.72,Net Banking,No
+ORD-20240829,2024-04-25,CUST-1042,Office Supplies,Storage,South,1,18.81,0.0,18.81,5.48,UPI,No
+ORD-20240830,2024-01-04,CUST-1143,Furniture,Tables,Central,2,339.88,0.15,577.8,92.16,Debit Card,No
+ORD-20240831,2024-12-01,CUST-1081,Office Supplies,Binders,North,6,29.28,0.0,175.68,18.26,Net Banking,No
+ORD-20240832,2024-10-16,CUST-1048,Office Supplies,Paper,West,3,79.12,0.15,201.76,15.82,Cash on Delivery,No
+ORD-20240833,2024-11-12,CUST-1093,Office Supplies,Pens,North,4,21.21,0.05,80.6,5.91,UPI,No
+ORD-20240834,2024-07-22,CUST-1249,Office Supplies,Paper,East,8,57.45,0.15,390.66,76.09,Credit Card,No
+ORD-20240835,2024-09-21,CUST-1111,Furniture,Tables,East,2,248.95,0.2,398.32,88.31,Cash on Delivery,No
+ORD-20240836,2024-10-18,CUST-1159,Technology,Laptops,Central,1,976.83,0.0,976.83,179.91,Credit Card,No
+ORD-20240837,2024-03-16,CUST-1219,Office Supplies,Paper,West,7,55.08,0.05,366.28,57.74,Credit Card,No
+ORD-20240838,2024-04-13,CUST-1225,Furniture,Tables,East,4,548.48,0.0,2193.92,409.69,UPI,No
+ORD-20240839,2024-11-13,CUST-1132,Furniture,Desks,Central,4,42.33,,169.32,26.43,UPI,No
+ORD-20240840,2024-12-27,CUST-1147,Office Supplies,Pens,West,7,23.14,0.05,153.88,12.6,Debit Card,No
+ORD-20240841,2024-02-19,CUST-1129,Furniture,Desks,North,3,265.75,0.2,637.8,148.8,Cash on Delivery,No
+ORD-20240842,2024-09-01,CUST-1197,Office Supplies,Storage,Central,3,67.8,0.1,183.06,31.23,Debit Card,Yes
+ORD-20240843,2024-03-13,CUST-1061,Office Supplies,Paper,South,1,47.88,0.05,45.49,11.32,UPI,No
+ORD-20240844,2024-08-12,CUST-1221,Technology,Accessories,North,2,935.95,0.1,1684.71,126.9,Credit Card,No
+ORD-20240845,2024-05-20,CUST-1233,Office Supplies,Paper,South,5,13.03,0.1,58.63,10.77,Net Banking,No
+ORD-20240846,2024-09-03,CUST-1232,Technology,Accessories,West,5,134.61,0.0,673.05,184.84,Debit Card,No
+ORD-20240847,2024-08-26,CUST-1153,Technology,Smartphones,Central,2,808.62,0.0,1617.24,242.2,Credit Card,No
+ORD-20240848,2024-02-29,CUST-1055,Office Supplies,Storage,East,4,74.49,,297.96,55.93,Credit Card,No
+ORD-20240849,2024-05-15,CUST-1181,Technology,Audio,Central,1,209.35,0.05,198.88,57.52,UPI,No
+ORD-20240850,2024-10-05,CUST-1071,Furniture,Tables,West,4,327.09,0.05,1242.94,328.87,Credit Card,No
+ORD-20240851,2024-04-15,CUST-1208,Office Supplies,Storage,East,4,17.42,0.15,59.23,12.27,Cash on Delivery,No
+ORD-20240852,2024-12-11,CUST-1008,Furniture,Tables,Central,3,151.84,0.1,409.97,71.07,UPI,No
+ORD-20240853,2024-04-05,CUST-1018,Furniture,Bookcases,South,1,263.05,0.05,249.9,28.18,UPI,No
+ORD-20240854,2024-03-31,CUST-1143,Furniture,Chairs,North,1,45.39,0.1,40.85,5.88,Net Banking,No
+ORD-20240855,2024-08-10,CUST-1228,Technology,Smartphones,West,1,168.36,0.2,134.69,30.23,Net Banking,No
+ORD-20240856,2024-06-24,CUST-1043,Furniture,Desks,Central,4,150.39,0.15,511.33,49.82,UPI,No
+ORD-20240857,2024-11-22,CUST-1247,Technology,Laptops,West,2,377.79,0.2,604.46,81.85,Credit Card,No
+ORD-20240858,2024-04-26,CUST-1070,Office Supplies,Paper,East,1,30.3,0.0,30.3,5.01,UPI,No
+ORD-20240859,2024-09-05,CUST-1247,Office Supplies,Storage,North,1,42.04,0.15,35.73,6.56,UPI,No
+ORD-20240860,2024-06-18,CUST-1057,Technology,Laptops,South,3,307.62,0.05,876.72,200.02,Credit Card,No
+ORD-20240861,2024-04-28,CUST-1019,Furniture,Chairs,East,1,563.1,0.1,506.79,41.07,UPI,No
+ORD-20240862,2024-10-19,CUST-1149,Furniture,Bookcases,West,2,431.25,0.2,690.0,185.08,Net Banking,No
+ORD-20240863,2024-04-12,CUST-1196,Office Supplies,Binders,East,8,48.34,0.1,348.05,42.44,Credit Card,No
+ORD-20240864,2024-11-13,CUST-1098, Technology ,Smartphones,South,1,849.21,0.15,721.83,86.41,Net Banking,No
+ORD-20240865,2024-02-20,CUST-1056,Technology,Audio,East,1,924.56,0.15,785.88,74.11,Net Banking,No
+ORD-20240866,2024-12-03,CUST-1147,Office Supplies,Binders,North,4,63.5,0.0,254.0,35.72,Debit Card,No
+ORD-20240867,2024-05-16,CUST-1067,Technology,Laptops,North,3,326.65,0.05,930.95,178.84,Cash on Delivery,No
+ORD-20240868,2024-01-20,CUST-1166,Furniture,Desks,West,4,124.35,0.2,397.92,61.7,Net Banking,No
+ORD-20240869,2024-09-08,CUST-1063,Technology,Accessories,North,1,253.14,0.2,202.51,45.9,Debit Card,No
+ORD-20240870,2024-06-01,CUST-1100,Technology,Audio,North,1,324.58,0.1,292.12,68.54,Debit Card,No
+ORD-20240871,2024-10-12,CUST-1000,Office Supplies,Storage,North,3,42.14,0.05,120.1,24.88,Debit Card,No
+ORD-20240872,2024-12-15,CUST-1116,Office Supplies,Pens,South,4,60.43,0.05,229.63,25.97,Credit Card,No
+ORD-20240873,2024-05-16,CUST-1248,Furniture,Bookcases,West,3,51.66,0.0,154.98,11.2,Cash on Delivery,Yes
+ORD-20240874,2024-07-14,CUST-1042,Technology,Accessories,South,3,175.79,0.2,421.9,51.69,Credit Card,No
+ORD-20240875,2024-01-06,CUST-1211,Office Supplies,Storage,East,6,38.95,0.2,186.96,28.75,UPI,No
+ORD-20240876,2024-02-25,CUST-1091,Office Supplies,Pens,West,9,13.46,0.0,121.14,14.62,Credit Card,No
+ORD-20240877,2024-04-16,CUST-1224,Office Supplies,Pens,Central,2,31.96,0.05,60.72,5.76,Net Banking,No
+ORD-20240878,2024-04-30,CUST-1048,Office Supplies,Binders,North,6,24.9,0.1,134.46,40.15,Cash on Delivery,No
+ORD-20240879,2024-01-04,CUST-1127,Furniture,Chairs,South,4,282.74,0.2,904.77,123.35,Net Banking,No
+ORD-20240880,2024-06-25,CUST-1010,Office Supplies,Storage,South,3,51.78,0.1,139.81,19.26,UPI,No
+ORD-20240881,2024-05-16,CUST-1224, Technology ,Laptops,East,1,611.62,0.1,550.46,70.37,Cash on Delivery,No
+ORD-20240882,2024-02-01,CUST-1074,Office Supplies,Binders,South,5,76.53,0.05,363.52,74.38,Credit Card,No
+ORD-20240883,2024-12-23,CUST-1077,Furniture,Desks,Central,4,494.56,0.15,1681.5,463.08,UPI,No
+ORD-20240884,2024-04-28,CUST-1021,Furniture,Bookcases,East,2,490.45,0.05,931.85,107.99,Cash on Delivery,No
+ORD-20240885,2024-12-29,CUST-1175,Furniture,Desks,East,4,250.54,0.0,1002.16,142.36,Net Banking,No
+ORD-20240886,2024-02-04,CUST-1193,Furniture,Tables,South,4,578.41,0.0,2313.64,569.98,Cash on Delivery,No
+ORD-20240887,2024-02-18,CUST-1103,Technology,Audio,North,1,196.37,0.2,157.1,41.53,Net Banking,No
+ORD-20240888,2024-08-18,CUST-1024,Office Supplies,Pens,East,2,67.94,0.0,135.88,12.86,Cash on Delivery,No
+ORD-20240889,2024-02-22,CUST-1057,Furniture,Chairs,South,1,108.01,0.05,102.61,30.01,UPI,No
+ORD-20240890,2024-02-17,CUST-1133, Office Supplies ,Paper,North,10,65.42,0.05,621.49,129.81,Debit Card,No
+ORD-20240891,2024-03-12,CUST-1209,Furniture,Chairs,South,4,506.33,0.15,1721.52,280.69,Cash on Delivery,No
+ORD-20240892,2024-11-13,CUST-1190,Office Supplies,Pens,South,10,69.45,0.0,694.5,78.14,Debit Card,No
+ORD-20240893,2024-09-16,CUST-1070,Office Supplies,Binders,West,5,40.71,0.1,183.19,33.59,Net Banking,No
+ORD-20240894,2024-08-13,CUST-1077,Technology,Accessories,North,1,529.43,0.0,529.43,84.48,Cash on Delivery,No
+ORD-20240895,2024-11-30,CUST-1128,Furniture,Desks,South,4,302.03,,1208.12,223.68,UPI,No
+ORD-20240896,2024-10-04,CUST-1219,Office Supplies,Pens,South,3,43.48,0.05,123.92,18.34,UPI,No
+ORD-20240897,2024-08-11,CUST-1181,Office Supplies,Storage,Central,2,74.26,0.15,126.24,27.97,Cash on Delivery,No
+ORD-20240898,2024-01-12,CUST-1218,Office Supplies,Storage,South,10,49.16,0.1,442.44,37.85,Debit Card,No
+ORD-20240899,2024-04-01,CUST-1026,Technology,Accessories,South,1,1124.37,0.05,1068.15,254.76,Net Banking,No
+ORD-20240900,2024-05-25,CUST-1155,Furniture,Chairs,North,3,74.68,0.0,224.04,38.43,Debit Card,No
+ORD-20240901,2024-04-21,CUST-1057,Office Supplies,Pens,South,10,33.32,0.2,266.56,45.48,Debit Card,No
+ORD-20240902,2024-05-19,CUST-1198,Office Supplies,Binders,West,1,11.45,0.0,11.45,3.15,Cash on Delivery,No
+ORD-20240903,2024-07-02,CUST-1128,Technology,Audio,East,2,263.1,0.2,420.96,84.69,UPI,No
+ORD-20240904,2024-02-19,CUST-1200,Office Supplies,Binders,Central,8,65.12,0.15,442.82,88.96,UPI,No
+ORD-20240905,2024-04-07,CUST-1099,Furniture,Desks,East,3,68.83,0.0,206.49,58.26,Credit Card,No
+ORD-20240906,2024-01-22,CUST-1139,Technology,Audio,North,1,135.99,0.2,108.79,17.6,Cash on Delivery,No
+ORD-20240907,2024-03-20,CUST-1140,Furniture,Chairs,East,4,58.07,0.1,209.05,17.49,Credit Card,No
+ORD-20240908,2024-08-02,CUST-1122,Technology,Laptops,South,1,447.72,0.15,380.56,33.69,UPI,No
+ORD-20240909,2024-03-29,CUST-1005,Technology,Laptops,North,1,621.09,0.1,558.98,148.39,Credit Card,No
+ORD-20240910,2024-02-18,CUST-1110,Technology,Accessories,West,2,834.23,0.2,1334.77,209.24,Cash on Delivery,No
+ORD-20240911,2024-03-31,CUST-1023,Furniture,Chairs,Central,3,542.4,0.1,1464.48,122.02,Credit Card,No
+ORD-20240912,2024-03-11,CUST-1072,Office Supplies,Paper,North,1,79.32,0.05,75.35,7.47,UPI,No
+ORD-20240913,2024-01-30,CUST-1064,Office Supplies,Binders,Central,3,79.86,0.2,191.66,42.36,Debit Card,No
+ORD-20240914,2024-04-23,CUST-1222,Office Supplies,Storage,South,4,72.32,0.15,245.89,61.34,Cash on Delivery,No
+ORD-20240915,2024-11-22,CUST-1249,Furniture,Chairs,Central,4,70.24,0.2,224.77,62.88,Debit Card,No
+ORD-20240916,2024-06-25,CUST-1243,Office Supplies,Binders,North,3,14.21,0.0,42.63,9.36,Credit Card,No
+ORD-20240917,2024-01-08,CUST-1220,Technology,Audio,West,1,369.66,0.0,369.66,58.52,Net Banking,No
+ORD-20240918,2024-05-15,CUST-1239,Technology,Smartphones,North,2,486.23,0.2,777.97,151.36,Cash on Delivery,No
+ORD-20240919,2024-06-15,CUST-1200,Furniture,Bookcases,North,2,493.74,0.0,987.48,167.71,Credit Card,No
+ORD-20240920,2024-04-11,CUST-1041,Office Supplies,Storage,West,9,69.39,0.15,530.83,131.05,Net Banking,No
+ORD-20240921,2024-05-11,CUST-1146,Technology,Smartphones,West,1,1093.87,0.1,984.48,191.82,Credit Card,No
+ORD-20240922,2024-11-25,CUST-1045,Furniture,Bookcases,West,1,409.17,0.0,409.17,107.32,Net Banking,Yes
+ORD-20240923,2024-04-17,CUST-1229,Technology,Accessories,Central,1,92.55,0.2,74.04,21.17,Cash on Delivery,No
+ORD-20240924,2024-03-08,CUST-1037,Technology,Accessories,Central,2,256.77,0.1,462.19,56.53,Credit Card,No
+ORD-20240925,2024-01-24,CUST-1243,Office Supplies,Paper,East,9,18.82,0.15,143.97,33.83,UPI,Yes
+ORD-20240926,2024-04-02,CUST-1052,Furniture,Chairs,East,3,376.32,0.0,1128.96,211.72,Cash on Delivery,No
+ORD-20240927,2024-05-10,CUST-1249,Office Supplies,Pens,West,7,10.35,0.1,65.2,16.38,UPI,No
+ORD-20240928,2024-08-24,CUST-1054,Furniture,Chairs,East,1,129.78,0.1,116.8,8.86,Cash on Delivery,No
+ORD-20240929,2024-09-09,CUST-1020,Office Supplies,Storage,North,7,75.5,0.2,422.8,66.65,Debit Card,No
+ORD-20240930,2024-07-21,CUST-1112,Office Supplies,Pens,East,2,45.42,0.2,72.67,16.1,UPI,No
+ORD-20240931,2024-05-02,CUST-1191,Office Supplies,Storage,North,6,73.33,0.05,417.98,51.46,Debit Card,No
+ORD-20240932,2024-06-11,CUST-1058,Furniture,Bookcases,Central,1,84.63,0.1,76.17,13.2,Debit Card,No
+ORD-20240933,2024-02-01,CUST-1104,Technology,Accessories,West,2,825.22,0.2,1320.35,187.73,Cash on Delivery,No
+ORD-20240934,2024-04-12,CUST-1195, Office Supplies ,Pens,Central,4,52.45,0.05,199.31,19.49,Net Banking,No
+ORD-20240935,2024-12-22,CUST-1099,Technology,Laptops,West,1,1008.94,0.05,958.49,258.2,UPI,No
+ORD-20240936,2024-08-27,CUST-1027,Office Supplies,Binders,North,2,58.4,0.1,105.12,21.66,Credit Card,No
+ORD-20240937,2024-03-12,CUST-1185,Furniture,Tables,Central,4,549.98,0.15,1869.93,188.79,Cash on Delivery,No
+ORD-20240938,2024-10-27,CUST-1024,Technology,Audio,South,1,824.99,0.1,742.49,152.4,UPI,No
+ORD-20240939,2024-12-08,CUST-1187,Technology,Accessories,South,1,378.05,0.05,359.15,103.21,Net Banking,No
+ORD-20240940,2024-12-09,CUST-1043,Office Supplies,Storage,East,5,12.46,0.05,59.18,10.12,UPI,No
+ORD-20240941,2024-08-20,CUST-1231,Technology,Smartphones,North,1,816.4,0.05,775.58,84.41,Cash on Delivery,No
+ORD-20240942,2024-10-11,CUST-1113,Technology,Laptops,Central,3,611.62,0.1,1651.37,332.53,Debit Card,No
+ORD-20240943,2024-02-23,CUST-1071,Furniture,Chairs,North,1,441.1,0.15,374.93,33.74,UPI,No
+ORD-20240944,2024-07-18,CUST-1172,Office Supplies,Binders,North,6,59.55,0.05,339.43,72.99,UPI,No
+ORD-20240945,2024-12-06,CUST-1160,Technology,Accessories,North,2,165.5,0.2,264.8,58.8,Credit Card,No
+ORD-20240946,2024-10-11,CUST-1127,Office Supplies,Pens,East,4,70.41,0.05,267.56,68.81,Debit Card,No
+ORD-20240947,2024-09-24,CUST-1067,Technology,Smartphones,Central,1,53.68,0.2,42.94,3.39,Net Banking,No
+ORD-20240948,2024-09-16,CUST-1124,Technology,Audio,West,2,606.87,0.05,1153.05,312.78,Net Banking,No
+ORD-20240949,2024-06-11,CUST-1248,Office Supplies,Pens,West,4,27.16,0.0,108.64,26.69,UPI,No
+ORD-20240950,2024-12-08,CUST-1123,Furniture,Chairs,West,3,138.67,0.0,416.01,41.37,Cash on Delivery,No
+ORD-20240951,2024-05-03,CUST-1105,Technology,Laptops,West,1,384.57,0.15,326.88,42.55,Net Banking,No
+ORD-20240952,2024-03-26,CUST-1146,Furniture,Chairs,South,2,190.26,0.1,342.47,59.23,Cash on Delivery,No
+ORD-20240953,2024-10-07,CUST-1005,Office Supplies,Paper,West,10,76.09,0.2,608.72,45.4,Credit Card,No
+ORD-20240954,2024-03-01,CUST-1214,Furniture,Bookcases,Central,1,469.43,0.0,469.43,54.29,Net Banking,No
+ORD-20240955,2024-01-06,CUST-1009,Technology,Audio,North,4,971.48,0.1,3497.33,444.87,Cash on Delivery,No
+ORD-20240956,2024-01-14,CUST-1069,Furniture,Tables,North,3,63.68,,191.04,43.61,Net Banking,No
+ORD-20240957,2024-01-06,CUST-1190,Technology,Audio,Central,1,1041.28,0.2,833.02,137.9,Cash on Delivery,No
+ORD-20240958,2024-04-27,CUST-1070,Technology,Accessories,West,2,273.43,0.1,492.17,118.61,Debit Card,No
+ORD-20240959,2024-04-20,CUST-1232,Office Supplies,Pens,Central,7,33.24,0.0,232.68,31.2,Cash on Delivery,No
+ORD-20240960,2024-01-10,CUST-1101,Technology,Accessories,South,5,886.69,0.2,3546.76,719.68,Net Banking,No
+ORD-20240961,2024-03-06,CUST-1053,Office Supplies,Paper,West,6,53.21,0.05,303.3,27.89,Cash on Delivery,No
+ORD-20240962,2024-06-08,CUST-1079,Technology,Accessories,East,1,758.96,0.2,607.17,111.41,Debit Card,Yes
+ORD-20240963,2024-05-01,CUST-1245,Office Supplies,Pens,South,5,70.36,0.05,334.21,65.33,UPI,No
+ORD-20240964,2024-10-17,CUST-1031,Furniture,Chairs,South,4,555.89,0.0,2223.56,238.55,Debit Card,No
+ORD-20240965,2024-06-04,CUST-1002,Technology,Laptops,East,1,1068.33,0.2,854.66,167.37,Credit Card,No
+ORD-20240966,2024-03-20,CUST-1205,Furniture,Bookcases,Central,3,332.59,0.2,798.22,151.94,UPI,No
+ORD-20240967,2024-05-03,CUST-1106,Furniture,Tables,South,3,299.21,0.05,852.75,152.63,Debit Card,No
+ORD-20240968,2024-07-01,CUST-1152,Technology,Audio,South,1,856.68,0.0,856.68,72.01,Credit Card,No
+ORD-20240969,2024-08-14,CUST-1186,Office Supplies,Binders,East,1,30.87,0.05,29.33,7.91,UPI,No
+ORD-20240970,2024-03-10,CUST-1067,Furniture,Bookcases,Central,2,354.22,0.0,708.44,84.86,Credit Card,No
+ORD-20240971,2024-09-16,CUST-1232,Office Supplies,Pens,West,10,29.76,0.2,238.08,64.38,Debit Card,No
+ORD-20240972,2024-01-31,CUST-1229,Technology,Smartphones,North,3,155.04,0.05,441.86,30.96,Debit Card,No
+ORD-20240973,2024-05-26,CUST-1198,Furniture,Tables,West,3,412.31,0.1,1113.24,221.35,Net Banking,No
+ORD-20240974,2024-10-03,CUST-1036,Office Supplies,Storage,West,10,44.8,0.05,425.6,111.39,Cash on Delivery,No
+ORD-20240975,2024-11-28,CUST-1119,Office Supplies,Storage,East,9,56.4,0.15,431.46,116.15,Net Banking,No
+ORD-20240976,2024-08-15,CUST-1079,Office Supplies,Binders,East,3,33.68,0.0,101.04,11.6,Credit Card,No
+ORD-20240977,2024-09-30,CUST-1064,Furniture,Chairs,East,1,379.79,0.1,341.81,102.21,Credit Card,No
+ORD-20240978,2024-07-30,CUST-1206,Technology,Accessories,North,2,1196.82,0.15,2034.59,445.45,Credit Card,No
+ORD-20240979,2024-06-21,CUST-1163,Office Supplies,Binders,North,3,57.92,0.05,165.07,16.09,UPI,No
+ORD-20240980,2024-12-15,CUST-1081,Office Supplies,Storage,South,4,78.76,0.2,252.03,56.6,Cash on Delivery,No
+ORD-20240981,2024-11-16,CUST-1194,Furniture,Chairs,Central,4,566.71,0.15,1926.81,163.66,Debit Card,No
+ORD-20240982,2024-11-23,CUST-1214,Technology,Smartphones,North,1,559.91,0.05,531.91,114.96,UPI,No
+ORD-20240983,2024-03-11,CUST-1186,Furniture,Chairs,North,1,231.21,0.2,184.97,52.0,Debit Card,No
+ORD-20240984,2024-04-05,CUST-1078,Office Supplies,Paper,South,1,62.5,0.05,59.38,16.14,Debit Card,No
+ORD-20240985,2024-12-09,CUST-1051,Furniture,Bookcases,South,2,139.68,0.2,223.49,25.32,UPI,No
+ORD-20240986,2024-11-18,CUST-1161,Furniture,Bookcases,South,3,91.75,0.2,220.2,41.9,Credit Card,No
+ORD-20240987,2024-09-21,CUST-1203,Office Supplies,Pens,East,10,16.68,0.05,158.46,34.64,Debit Card,No
+ORD-20240988,2024-07-19,CUST-1168,Office Supplies,Storage,South,4,11.81,0.1,42.52,11.99,Net Banking,No
+ORD-20240989,2024-05-19,CUST-1222,Office Supplies,Storage,North,7,32.92,0.2,184.35,17.34,Debit Card,No
+ORD-20240990,2024-03-13,CUST-1192,Furniture,Bookcases,North,1,402.81,0.05,382.67,67.88,Net Banking,No
+ORD-20240991,2024-09-20,CUST-1102,Furniture,Tables,East,4,449.33,0.05,1707.45,252.21,Credit Card,No
+ORD-20240992,2024-12-24,CUST-1076,Technology,Laptops,Central,2,534.13,0.2,854.61,160.5,Cash on Delivery,No
+ORD-20240993,2024-11-07,CUST-1088,Office Supplies,Binders,West,6,14.74,0.0,88.44,21.77,Net Banking,No
+ORD-20240994,2024-02-05,CUST-1185,Technology,Smartphones,South,1,280.47,0.1,252.42,29.47,Debit Card,No
+ORD-20240995,2024-12-20,CUST-1120,Furniture,Chairs,West,3,307.31,0.0,921.93,212.71,Net Banking,No
+ORD-20240996,2024-09-19,CUST-1186,Technology,Accessories,West,2,197.78,0.05,375.78,50.78,Cash on Delivery,No
+ORD-20240997,2024-04-01,CUST-1094,Technology,Audio,East,2,611.56,,1223.12,135.74,UPI,No
+ORD-20240998,2024-02-06,CUST-1086,Technology,Accessories,West,2,1101.77,0.05,2093.36,291.91,Debit Card,No
+ORD-20240999,2024-06-03,CUST-1174,Furniture,Bookcases,Central,4,256.62,0.0,1026.48,114.24,Credit Card,No
+ORD-20241000,2024-08-11,CUST-1129, Technology ,Audio,West,1,838.98,0.15,713.13,102.25,Net Banking,Yes
+ORD-20241001,2024-11-09,CUST-1205,Office Supplies,Pens,West,1,36.68,0.1,33.01,3.19,Cash on Delivery,No
+ORD-20241002,2024-05-28,CUST-1222,Furniture,Bookcases,North,3,512.73,0.0,1538.19,295.78,Debit Card,Yes
+ORD-20241003,2024-12-03,CUST-1125,Office Supplies,Storage,West,10,19.82,0.15,168.47,13.34,UPI,No
+ORD-20241004,2024-04-23,CUST-1091,Office Supplies,Storage,West,6,23.92,0.1,129.17,16.98,Credit Card,No
+ORD-20241005,2024-07-26,CUST-1024,Furniture,Chairs,South,3,373.64,0.0,1120.92,123.64,Debit Card,No
+ORD-20241006,2024-10-11,CUST-1210,Furniture,Bookcases,Central,4,233.42,0.2,746.94,195.72,Cash on Delivery,No
+ORD-20241007,2024-12-26,CUST-1163,Technology,Audio,East,1,478.71,0.0,478.71,42.18,Net Banking,No
+ORD-20241008,2024-03-15,CUST-1146,Technology,Audio,East,2,879.83,0.0,1759.66,170.3,UPI,No
+ORD-20241009,2024-04-16,CUST-1191,Office Supplies,Binders,South,1,57.07,0.1,51.36,14.65,UPI,No
+ORD-20241010,2024-09-12,CUST-1033,Technology,Accessories,East,2,1096.21,,2192.42,547.82,UPI,No
+ORD-20241011,2024-10-09,CUST-1182,Office Supplies,Storage,Central,4,12.29,0.0,49.16,10.35,Net Banking,No
+ORD-20241012,2024-06-21,CUST-1038,Office Supplies,Storage,West,8,45.61,,364.88,54.61,Net Banking,No
+ORD-20241013,2024-09-02,CUST-1124,Office Supplies,Binders,Central,5,55.47,0.15,235.75,68.97,UPI,No
+ORD-20241014,2024-03-05,CUST-1159,Office Supplies,Storage,East,6,27.8,0.15,141.78,30.3,Cash on Delivery,No
+ORD-20241015,2024-11-25,CUST-1031,Technology,Audio,North,1,689.91,0.05,655.41,102.92,Net Banking,No
+ORD-20241016,2024-12-15,CUST-1153,Technology,Audio,East,1,255.42,0.15,217.11,26.07,UPI,No
+ORD-20241017,2024-07-11,CUST-1193,Office Supplies,Paper,West,6,54.82,0.2,263.14,70.41,UPI,No
+ORD-20241018,2024-06-29,CUST-1167,Furniture,Desks,South,2,557.39,0.15,947.56,139.13,Credit Card,No
+ORD-20241019,2024-08-28,CUST-1128,Office Supplies,Pens,North,7,78.07,0.05,519.17,52.89,Cash on Delivery,No
+ORD-20241020,2024-05-23,CUST-1005,Furniture,Chairs,Central,2,222.01,0.05,421.82,38.35,Net Banking,No
+ORD-20241021,2024-05-05,CUST-1033,Technology,Smartphones,East,2,576.43,0.05,1095.22,308.76,Credit Card,No
+ORD-20241022,2024-07-13,CUST-1164,Technology,Accessories,North,2,578.07,0.15,982.72,288.67,Cash on Delivery,No
+ORD-20241023,2024-07-20,CUST-1120,Technology,Smartphones,West,5,581.54,0.0,2907.7,475.29,Credit Card,No
+ORD-20241024,2024-06-03,CUST-1212,Furniture,Chairs,North,1,440.85,0.15,374.72,51.48,UPI,No
+ORD-20241025,2024-10-19,CUST-1202,Office Supplies,Pens,North,2,37.14,0.0,74.28,19.3,Debit Card,No
+ORD-20241026,2024-01-29,CUST-1117,Office Supplies,Storage,West,4,15.65,0.15,53.21,11.58,Debit Card,No
+ORD-20241027,2024-10-22,CUST-1035,Furniture,Bookcases,South,3,425.95,0.15,1086.17,224.53,Cash on Delivery,No
+ORD-20241028,2024-07-03,CUST-1182,Technology,Audio,West,2,698.07,0.1,1256.53,271.15,UPI,No
+ORD-20241029,2024-08-14,CUST-1077,Office Supplies,Binders,South,5,15.99,0.15,67.96,18.06,Cash on Delivery,Yes
+ORD-20241030,2024-07-22,CUST-1095,Furniture,Tables,West,2,307.11,0.1,552.8,102.41,Net Banking,No
+ORD-20241031,2024-03-21,CUST-1057,Office Supplies,Pens,South,7,18.15,0.0,127.05,15.46,UPI,No
+ORD-20241032,2024-11-22,CUST-1191,Office Supplies,Paper,Central,6,53.75,0.15,274.12,76.33,Debit Card,No
+ORD-20241033,2024-11-24,CUST-1189,Furniture,Chairs,Central,1,263.16,0.1,236.84,68.96,Credit Card,No
+ORD-20241034,2024-11-29,CUST-1062,Technology,Accessories,South,1,701.71,0.1,631.54,180.21,Net Banking,No
+ORD-20241035,2024-02-21,CUST-1133,Office Supplies,Storage,East,2,46.4,0.05,88.16,24.54,Credit Card,No
+ORD-20241036,2024-02-15,CUST-1113,Technology,Accessories,North,1,583.91,0.0,583.91,67.25,Net Banking,No
+ORD-20241037,2024-10-06,CUST-1226,Office Supplies,Binders,West,5,49.87,,249.35,69.36,Debit Card,No
+ORD-20241038,2024-07-16,CUST-1123,Office Supplies,Pens,Central,5,79.42,0.15,337.54,37.33,UPI,No
+ORD-20241039,2024-06-19,CUST-1028,Furniture,Bookcases,South,2,525.67,0.1,946.21,133.44,Net Banking,Yes
+ORD-20241040,2024-11-30,CUST-1113,Office Supplies,Pens,East,3,42.18,0.0,126.54,11.61,Cash on Delivery,No
+ORD-20241041,2024-09-22,CUST-1076,Technology,Laptops,Central,1,927.28,0.2,741.82,132.44,Debit Card,No
+ORD-20241042,2024-07-19,CUST-1121,Technology,Audio,Central,2,229.85,0.05,436.72,46.35,Net Banking,No
+ORD-20241043,2024-11-18,CUST-1190,Furniture,Desks,East,4,562.39,0.1,2024.6,480.12,Net Banking,No
+ORD-20241044,2024-02-24,CUST-1249,Office Supplies,Pens,West,1,62.2,0.15,52.87,11.55,UPI,Yes
+ORD-20241045,2024-05-28,CUST-1083,Office Supplies,Binders,Central,5,20.65,0.1,92.92,15.64,Cash on Delivery,No
+ORD-20241046,2024-08-18,CUST-1120,Technology,Accessories,North,1,1034.86,0.05,983.12,281.71,Net Banking,No
+ORD-20241047,2024-04-17,CUST-1137,Office Supplies,Pens,East,10,23.74,0.2,189.92,41.23,Net Banking,No
+ORD-20241048,2024-12-05,CUST-1038,Technology,Accessories,Central,2,204.43,0.1,367.97,95.52,UPI,No
+ORD-20241049,2024-11-13,CUST-1074,Office Supplies,Paper,North,6,37.87,0.2,181.78,36.0,Debit Card,No
+ORD-20241050,2024-03-29,CUST-1117,Technology,Audio,East,1,1150.78,0.15,978.16,140.75,UPI,No
+ORD-20241051,2024-07-07,CUST-1204,Office Supplies,Storage,North,1,24.15,0.05,22.94,3.7,Cash on Delivery,No
+ORD-20241052,2024-07-28,CUST-1125,Office Supplies,Storage,East,7,6.22,0.0,43.54,6.32,Cash on Delivery,No
+ORD-20241053,2024-02-04,CUST-1146,Technology,Laptops,West,5,700.1,0.0,3500.5,926.4,Cash on Delivery,No
+ORD-20241054,2024-02-29,CUST-1166,Technology,Laptops,East,1,932.18,0.1,838.96,250.6,Credit Card,No
+ORD-20241055,2024-05-31,CUST-1004,Office Supplies,Storage,North,7,39.05,0.0,273.35,58.35,Debit Card,No
+ORD-20241056,2024-11-15,CUST-1147,Technology,Audio,East,1,1033.91,0.1,930.52,108.01,Cash on Delivery,No
+ORD-20241057,2024-07-28,CUST-1089,Technology,Smartphones,North,1,404.75,0.2,323.8,80.72,UPI,No
+ORD-20241058,2024-01-11,CUST-1035,Technology,Smartphones,West,1,281.96,0.1,253.76,62.84,Credit Card,No
+ORD-20241059,2024-10-26,CUST-1097,Furniture,Chairs,Central,2,288.61,0.15,490.64,56.76,Credit Card,No
+ORD-20241060,2024-06-10,CUST-1048,Technology,Laptops,South,1,237.32,0.15,201.72,60.3,Credit Card,No
+ORD-20241061,2024-11-29,CUST-1025,Furniture,Tables,East,1,182.96,,182.96,30.48,UPI,No
+ORD-20241062,2024-05-31,CUST-1224,Technology,Accessories,West,2,1137.83,0.05,2161.88,471.34,Credit Card,No
+ORD-20241063,2024-09-26,CUST-1120,Furniture,Bookcases,North,2,65.41,0.05,124.28,13.15,Credit Card,No
+ORD-20241064,2024-02-28,CUST-1189,Technology,Audio,South,1,477.46,0.05,453.59,85.85,UPI,No
+ORD-20241065,2024-05-04,CUST-1007,Technology,Smartphones,North,1,84.48,0.15,71.81,9.41,UPI,Yes
+ORD-20241066,2024-07-22,CUST-1043,Furniture,Chairs,South,2,451.57,0.15,767.67,159.41,Credit Card,Yes
+ORD-20241067,2024-06-20,CUST-1034,Technology,Laptops,Central,1,532.87,0.15,452.94,125.27,Credit Card,No
+ORD-20241068,2024-11-18,CUST-1218,Furniture,Bookcases,Central,3,111.79,0.2,268.3,49.19,Debit Card,No
+ORD-20241069,2024-04-19,CUST-1227,Office Supplies,Binders,Central,3,65.41,0.05,186.42,43.8,Credit Card,No
+ORD-20241070,2024-07-19,CUST-1147,Furniture,Desks,East,3,448.82,0.1,1211.81,249.49,Debit Card,No
+ORD-20241071,2024-01-06,CUST-1036,Furniture,Desks,North,1,364.45,0.15,309.78,91.48,Debit Card,No
+ORD-20241072,2024-06-06,CUST-1115,Furniture,Chairs,South,4,360.37,0.1,1297.33,380.48,Net Banking,No
+ORD-20241073,2024-04-09,CUST-1087,Office Supplies,Pens,West,5,13.84,0.2,55.36,15.24,Cash on Delivery,No
+ORD-20241074,2024-02-06,CUST-1058,Technology,Audio,West,1,927.76,0.1,834.98,162.79,Credit Card,No
+ORD-20241075,2024-12-02,CUST-1248,Office Supplies,Storage,Central,6,14.47,0.1,78.14,22.36,Debit Card,No
+ORD-20241076,2024-10-29,CUST-1038,Office Supplies,Binders,Central,4,15.63,0.0,62.52,11.93,Cash on Delivery,No
+ORD-20241077,2024-09-03,CUST-1219,Office Supplies,Storage,Central,9,45.46,0.05,388.68,42.01,Debit Card,No
+ORD-20241078,2024-06-04,CUST-1075,Office Supplies,Binders,West,10,45.56,0.15,387.26,112.53,Cash on Delivery,No
+ORD-20241079,2024-03-22,CUST-1236,Furniture,Tables,Central,3,220.28,0.0,660.84,147.81,Cash on Delivery,No
+ORD-20241080,2024-04-04,CUST-1100,Technology,Accessories,South,1,211.35,0.05,200.78,57.97,Net Banking,No
+ORD-20241081,2024-08-15,CUST-1241,Technology,Smartphones,South,1,1009.48,0.1,908.53,215.3,Debit Card,No
+ORD-20241082,2024-08-20,CUST-1120,Office Supplies,Storage,South,1,62.04,0.0,62.04,15.35,Net Banking,No
+ORD-20241083,2024-11-21,CUST-1228,Technology,Accessories,East,3,226.73,0.1,612.17,48.62,Credit Card,No
+ORD-20241084,2024-08-22,CUST-1245,Furniture,Desks,Central,4,530.7,0.1,1910.52,572.1,UPI,No
+ORD-20241085,2024-11-23,CUST-1185,Office Supplies,Pens,East,7,67.75,0.15,403.11,99.6,UPI,No
+ORD-20241086,2024-04-04,CUST-1149,Furniture,Tables,West,3,413.51,0.1,1116.48,285.12,Debit Card,No
+ORD-20241087,2024-12-04,CUST-1236,Office Supplies,Storage,West,8,12.8,0.2,81.92,17.16,Credit Card,No
+ORD-20241088,2024-06-12,CUST-1208,Office Supplies,Paper,West,2,48.17,0.05,91.52,25.43,Credit Card,No
+ORD-20241089,2024-09-16,CUST-1232,Furniture,Tables,North,1,361.07,0.15,306.91,76.38,Debit Card,No
+ORD-20241090,2024-11-13,CUST-1174,Technology,Audio,East,4,163.62,0.0,654.48,83.98,UPI,No
+ORD-20241091,2024-03-03,CUST-1053,Technology,Audio,Central,1,562.91,0.15,478.47,118.08,Cash on Delivery,No
+ORD-20241092,2024-10-14,CUST-1206,Office Supplies,Pens,South,3,61.5,0.15,156.82,33.21,UPI,No
+ORD-20241093,2024-11-28,CUST-1181,Technology,Laptops,West,1,785.37,0.15,667.56,77.77,UPI,No
+ORD-20241094,2024-07-15,CUST-1179,Furniture,Bookcases,Central,2,462.67,,925.34,130.86,UPI,No
+ORD-20241095,2024-09-14,CUST-1103,Office Supplies,Binders,East,2,34.85,0.05,66.21,18.56,Debit Card,No
+ORD-20241096,2024-11-06,CUST-1075,Office Supplies,Storage,Central,7,34.76,0.0,243.32,66.08,Cash on Delivery,No
+ORD-20241097,2024-07-11,CUST-1057,Furniture,Desks,South,1,287.82,0.05,273.43,36.36,Debit Card,No
+ORD-20241098,2024-06-19,CUST-1106,Furniture,Desks,Central,3,121.41,0.05,346.02,62.68,Cash on Delivery,No
+ORD-20241099,2024-10-17,CUST-1066,Technology,Accessories,East,1,263.97,0.15,224.37,66.23,UPI,No
+ORD-20241100,2024-09-29,CUST-1063,Furniture,Desks,Central,3,219.29,0.0,657.87,176.17,Cash on Delivery,No
+ORD-20241101,2024-08-03,CUST-1210,Office Supplies,Pens,South,2,45.15,0.2,72.24,16.72,Net Banking,No
+ORD-20241102,2024-06-23,CUST-1143,Technology,Accessories,North,1,761.63,0.15,647.39,48.61,UPI,No
+ORD-20241103,2024-12-14,CUST-1186,Office Supplies,Binders,North,6,9.78,0.0,58.68,7.51,Cash on Delivery,No
+ORD-20241104,2024-03-31,CUST-1145,Office Supplies,Binders,Central,4,78.97,0.15,268.5,37.61,Net Banking,No
+ORD-20241105,2024-01-28,CUST-1157,Office Supplies,Storage,North,10,69.71,0.0,697.1,67.99,Cash on Delivery,No
+ORD-20241106,2024-10-09,CUST-1030,Technology,Smartphones,East,2,336.12,0.05,638.63,181.13,Credit Card,No
+ORD-20241107,2024-05-17,CUST-1045,Furniture,Tables,West,4,490.75,0.15,1668.55,153.59,UPI,No
+ORD-20241108,2024-01-08,CUST-1225,Technology,Audio,Central,1,511.64,0.0,511.64,97.46,Credit Card,No
+ORD-20241109,2024-11-06,CUST-1231,Technology,Audio,Central,1,159.81,,159.81,22.44,Cash on Delivery,No
+ORD-20241110,2024-09-22,CUST-1233,Technology,Smartphones,South,2,266.75,0.05,506.82,46.78,Cash on Delivery,No
+ORD-20241111,2024-08-29,CUST-1009,Technology,Accessories,Central,3,862.32,0.05,2457.61,423.63,Credit Card,No
+ORD-20241112,2024-08-22,CUST-1039,Furniture,Bookcases,Central,2,100.35,0.2,160.56,29.62,UPI,No
+ORD-20241113,2024-11-13,CUST-1125,Office Supplies,Pens,South,2,63.8,0.2,102.08,10.47,Net Banking,No
+ORD-20241114,2024-05-04,CUST-1233,Technology,Accessories,Central,4,982.54,0.2,3144.13,699.91,Cash on Delivery,No
+ORD-20241115,2024-08-31,CUST-1109,Office Supplies,Pens,West,4,61.77,0.1,222.37,25.69,Net Banking,No
+ORD-20241116,2024-11-01,CUST-1197,Furniture,Chairs,East,3,315.09,0.2,756.22,139.49,Credit Card,No
+ORD-20241117,2024-05-01,CUST-1189,Technology,Smartphones,North,1,1138.8,0.2,911.04,100.1,Cash on Delivery,Yes
+ORD-20241118,2024-05-24,CUST-1174,Furniture,Tables,North,1,145.41,0.15,123.6,13.72,Debit Card,No
+ORD-20241119,2024-01-18,CUST-1236,Technology,Smartphones,West,1,869.27,0.05,825.81,174.24,Debit Card,No
+ORD-20241120,2024-05-24,CUST-1234,Technology,Audio,West,1,55.45,0.1,49.9,12.98,Credit Card,No
+ORD-20241121,2024-04-30,CUST-1052,Office Supplies,Binders,East,5,51.63,0.15,219.43,60.89,Net Banking,No
+ORD-20241122,2024-01-17,CUST-1178, Furniture ,Tables,West,2,251.19,0.15,427.02,97.91,Debit Card,No
+ORD-20241123,2024-10-14,CUST-1065,Technology,Laptops,West,1,783.24,0.15,665.75,72.23,UPI,No
+ORD-20241124,2024-08-03,CUST-1216,Furniture,Bookcases,West,1,100.76,0.15,85.65,24.71,Debit Card,No
+ORD-20241125,2024-11-09,CUST-1017,Technology,Accessories,South,1,600.64,0.0,600.64,147.39,Net Banking,No
+ORD-20241126,2024-05-03,CUST-1011,Furniture,Desks,Central,1,287.53,0.2,230.02,27.23,Credit Card,No
+ORD-20241127,2024-02-29,CUST-1242,Furniture,Bookcases,East,3,556.23,0.15,1418.39,226.94,Cash on Delivery,No
+ORD-20241128,2024-07-24,CUST-1073,Technology,Smartphones,Central,2,436.27,0.0,872.54,110.4,Debit Card,No
+ORD-20241129,2024-10-08,CUST-1238, Furniture ,Chairs,East,1,102.36,0.15,87.01,20.51,UPI,Yes
+ORD-20241130,2024-03-28,CUST-1195,Technology,Smartphones,North,1,56.79,0.0,56.79,5.54,Cash on Delivery,No
+ORD-20241131,2024-04-02,CUST-1174,Technology,Accessories,West,2,1127.79,0.1,2030.02,567.1,Cash on Delivery,No
+ORD-20241132,2024-09-04,CUST-1187,Office Supplies,Pens,South,3,40.93,0.15,104.37,10.77,Net Banking,No
+ORD-20241133,2024-07-29,CUST-1218,Technology,Audio,South,1,901.01,0.1,810.91,189.31,Net Banking,No
+ORD-20241134,2024-05-30,CUST-1118,Office Supplies,Storage,East,7,20.61,0.15,122.63,21.34,UPI,No
+ORD-20241135,2024-12-05,CUST-1186,Furniture,Desks,Central,2,445.05,0.05,845.59,97.04,UPI,No
+ORD-20241136,2024-06-24,CUST-1076,Office Supplies,Pens,Central,5,33.11,0.05,157.27,30.64,Net Banking,No
+ORD-20241137,2024-01-10,CUST-1177,Technology,Audio,South,1,684.45,0.15,581.78,166.93,Net Banking,No
+ORD-20241138,2024-02-28,CUST-1105,Technology,Audio,East,2,1181.18,0.05,2244.24,570.47,Net Banking,No
+ORD-20241139,2024-08-31,CUST-1224,Office Supplies,Binders,North,8,62.2,0.1,447.84,86.0,Credit Card,No
+ORD-20241140,2024-05-18,CUST-1051,Technology,Laptops,South,3,59.97,0.0,179.91,51.14,Debit Card,No
+ORD-20241141,2024-02-09,CUST-1205,Technology,Audio,Central,1,766.72,0.15,651.71,89.05,Debit Card,No
+ORD-20241142,2024-09-28,CUST-1071,Technology,Smartphones,South,1,527.46,0.2,421.97,90.55,Credit Card,No
+ORD-20241143,2024-08-15,CUST-1176,Technology,Accessories,East,1,161.63,0.15,137.39,33.86,Net Banking,No
+ORD-20241144,2024-05-23,CUST-1017,Technology,Accessories,South,5,1078.09,0.2,4312.36,386.18,Debit Card,No
+ORD-20241145,2024-11-01,CUST-1021,Office Supplies,Pens,East,2,73.76,0.05,140.14,32.74,Cash on Delivery,No
+ORD-20241146,2024-07-21,CUST-1231,Furniture,Chairs,North,4,388.24,0.05,1475.31,277.49,Net Banking,No
+ORD-20241147,2024-10-18,CUST-1194,Technology,Laptops,West,2,796.82,0.1,1434.28,113.75,Credit Card,No
+ORD-20241148,2024-12-17,CUST-1120, Technology ,Smartphones,West,4,1052.85,0.0,4211.4,663.52,Net Banking,Yes
+ORD-20241149,2024-06-07,CUST-1181,Office Supplies,Storage,East,6,57.26,0.1,309.2,77.41,Debit Card,No
+ORD-20241150,2024-02-02,CUST-1206,Office Supplies,Storage,East,8,46.43,0.1,334.3,94.04,Cash on Delivery,No
+ORD-20241151,2024-04-02,CUST-1199,Technology,Smartphones,North,1,977.16,0.0,977.16,196.94,Credit Card,Yes
+ORD-20241152,2024-09-02,CUST-1223,Technology,Audio,East,2,1050.68,0.05,1996.29,584.7,Credit Card,No
+ORD-20241153,2024-06-17,CUST-1202,Technology,Smartphones,South,2,279.45,0.0,558.9,50.9,Debit Card,No
+ORD-20241154,2024-10-01,CUST-1047,Technology,Accessories,West,1,418.47,0.15,355.7,65.42,UPI,No
+ORD-20241155,2024-12-07,CUST-1138,Office Supplies,Paper,Central,9,38.19,0.0,343.71,44.87,Debit Card,No
+ORD-20241156,2024-08-21,CUST-1105,Office Supplies,Paper,Central,6,19.11,0.05,108.93,22.46,UPI,No
+ORD-20241157,2024-07-10,CUST-1088,Furniture,Bookcases,North,1,451.85,0.1,406.66,34.23,Cash on Delivery,No
+ORD-20241158,2024-10-26,CUST-1234,Furniture,Chairs,East,4,417.46,0.0,1669.84,239.17,Cash on Delivery,No
+ORD-20241159,2024-10-23,CUST-1125,Technology,Audio,East,1,886.22,0.1,797.6,147.5,Cash on Delivery,No
+ORD-20241160,2024-11-05,CUST-1216,Technology,Smartphones,West,1,725.31,0.1,652.78,94.39,Net Banking,No
+ORD-20241161,2024-05-28,CUST-1222,Furniture,Tables,South,4,125.5,0.15,426.7,107.23,Net Banking,No
+ORD-20241162,2024-05-11,CUST-1050,Furniture,Desks,North,2,124.58,0.05,236.7,24.73,Net Banking,No
+ORD-20241163,2024-03-03,CUST-1124,Furniture,Bookcases,North,4,167.53,0.2,536.1,154.34,UPI,No
+ORD-20241164,2024-06-10,CUST-1125,Technology,Audio,North,2,861.93,0.05,1637.67,417.33,UPI,No
+ORD-20241165,2024-10-08,CUST-1095,Furniture,Bookcases,South,4,423.07,0.2,1353.82,182.54,UPI,No
+ORD-20241166,2024-12-19,CUST-1223,Furniture,Chairs,East,3,49.92,0.15,127.3,29.06,Net Banking,No
+ORD-20241167,2024-08-10,CUST-1248,Office Supplies,Storage,South,6,48.29,0.05,275.25,68.75,Cash on Delivery,No
+ORD-20241168,2024-08-30,CUST-1082,Technology,Accessories,North,3,697.79,0.1,1884.03,456.96,Cash on Delivery,No
+ORD-20241169,2024-11-25,CUST-1199,Office Supplies,Storage,North,7,10.02,0.05,66.63,6.86,Net Banking,No
+ORD-20241170,2024-07-07,CUST-1080,Office Supplies,Paper,Central,10,29.54,0.15,251.09,72.82,Cash on Delivery,No
+ORD-20241171,2024-03-16,CUST-1134,Office Supplies,Binders,Central,10,76.83,0.2,614.64,147.0,UPI,No
+ORD-20241172,2024-09-10,CUST-1164,Furniture,Tables,West,1,432.36,0.1,389.12,29.5,Credit Card,No
+ORD-20241173,2024-06-26,CUST-1070,Technology,Accessories,South,1,769.77,0.2,615.82,175.81,Cash on Delivery,No
+ORD-20241174,2024-05-02,CUST-1212,Technology,Smartphones,West,1,421.22,0.0,421.22,65.22,Cash on Delivery,Yes
+ORD-20241175,2024-08-07,CUST-1193,Furniture,Bookcases,Central,3,261.5,0.2,627.6,84.77,Credit Card,No
+ORD-20241176,2024-04-01,CUST-1023,Technology,Smartphones,East,4,621.18,0.05,2360.48,675.64,UPI,No
+ORD-20241177,2024-06-02,CUST-1177,Furniture,Bookcases,South,4,460.48,0.15,1565.63,340.71,Cash on Delivery,No
+ORD-20241178,2024-01-10,CUST-1013,Technology,Accessories,South,2,232.92,0.1,419.26,95.26,Net Banking,No
+ORD-20241179,2024-09-17,CUST-1101,Technology,Smartphones,North,5,1142.46,0.05,5426.68,1323.41,Cash on Delivery,No
+ORD-20241180,2024-03-30,CUST-1149,Furniture,Chairs,West,4,415.0,0.2,1328.0,103.96,Credit Card,No
+ORD-20241181,2024-10-16,CUST-1159,Technology,Audio,East,3,635.52,0.15,1620.58,454.57,UPI,No
+ORD-20241182,2024-06-01,CUST-1030,Office Supplies,Pens,East,4,16.99,0.2,54.37,15.03,Net Banking,Yes
+ORD-20241183,2024-03-20,CUST-1051,Office Supplies,Pens,Central,2,20.34,0.0,40.68,11.58,UPI,No
+ORD-20241184,2024-12-11,CUST-1226,Office Supplies,Binders,East,5,71.5,0.1,321.75,39.53,Debit Card,No
+ORD-20241185,2024-05-07,CUST-1117,Furniture,Chairs,West,2,161.2,0.1,290.16,46.24,Cash on Delivery,No
+ORD-20241186,2024-01-13,CUST-1158,Furniture,Tables,North,3,354.06,0.05,1009.07,70.7,Credit Card,No
+ORD-20241187,2024-06-13,CUST-1189,Technology,Audio,East,2,561.82,0.05,1067.46,233.27,Credit Card,No
+ORD-20241188,2024-12-10,CUST-1204,Office Supplies,Paper,South,1,27.31,0.0,27.31,7.75,Credit Card,No
+ORD-20241189,2024-12-03,CUST-1226,Office Supplies,Paper,Central,8,71.02,,568.16,70.45,Cash on Delivery,No
+ORD-20241190,2024-07-12,CUST-1110,Technology,Accessories,West,2,122.78,0.05,233.28,17.93,Net Banking,No
+ORD-20241191,2024-04-13,CUST-1006,Technology,Laptops,East,5,805.1,0.1,3622.95,422.51,Debit Card,No
+ORD-20241192,2024-07-08,CUST-1202,Furniture,Chairs,South,1,597.67,0.2,478.14,138.18,Credit Card,No
+ORD-20241193,2024-07-29,CUST-1037,Technology,Audio,East,1,574.7,0.05,545.96,129.41,UPI,No
+ORD-20241194,2024-09-19,CUST-1138,Office Supplies,Pens,West,6,32.91,0.1,177.71,48.79,UPI,No
+ORD-20241195,2024-09-21,CUST-1042,Technology,Audio,North,1,1067.49,0.1,960.74,186.4,UPI,No
+ORD-20241196,2024-11-03,CUST-1052,Office Supplies,Binders,West,9,49.91,0.05,426.73,125.78,Credit Card,No
+ORD-20241197,2024-03-29,CUST-1175,Technology,Laptops,East,1,647.5,0.1,582.75,62.87,Net Banking,No
+ORD-20241198,2024-10-18,CUST-1104,Office Supplies,Storage,North,7,46.13,0.2,258.33,52.37,Debit Card,No
+ORD-20241199,2024-07-11,CUST-1036,Furniture,Desks,North,2,507.24,0.0,1014.48,257.66,UPI,No
+ORD-20241200,2024-03-13,CUST-1211,Furniture,Bookcases,North,1,502.13,,502.13,49.13,Credit Card,No
+ORD-20241201,2024-03-21,CUST-1077,Technology,Accessories,West,2,1136.61,0.0,2273.22,361.86,Cash on Delivery,No
+ORD-20241202,2024-11-30,CUST-1204,Furniture,Chairs,West,1,420.31,0.15,357.26,82.58,Cash on Delivery,No
+ORD-20241203,2024-02-03,CUST-1121,Furniture,Bookcases,East,4,571.51,0.0,2286.04,559.12,Cash on Delivery,No
+ORD-20241204,2024-08-02,CUST-1198,Technology,Laptops,West,2,572.89,0.05,1088.49,157.03,Debit Card,No
+ORD-20241205,2024-06-28,CUST-1070,Technology,Laptops,Central,1,836.4,0.0,836.4,155.13,Net Banking,No
+ORD-20241206,2024-03-04,CUST-1010,Office Supplies,Paper,East,2,23.99,0.2,38.38,5.28,Cash on Delivery,No
+ORD-20241207,2024-11-09,CUST-1167, Technology ,Smartphones,South,1,1163.85,0.15,989.27,245.75,Net Banking,No
+ORD-20241208,2024-12-20,CUST-1029,Technology,Smartphones,North,2,441.08,0.15,749.84,173.35,Debit Card,No
+ORD-20241209,2024-09-03,CUST-1139,Office Supplies,Paper,North,6,37.86,,227.16,52.15,Net Banking,No
+ORD-20241210,2024-05-18,CUST-1121,Furniture,Tables,West,4,352.08,0.0,1408.32,405.87,Cash on Delivery,No
+ORD-20241211,2024-05-24,CUST-1142,Technology,Laptops,East,1,77.73,0.05,73.84,22.09,Net Banking,No
+ORD-20241212,2024-10-16,CUST-1179,Office Supplies,Binders,West,2,48.66,0.2,77.86,10.83,Credit Card,No
+ORD-20241213,2024-05-04,CUST-1235,Office Supplies,Paper,South,5,13.46,0.2,53.84,13.82,Net Banking,No
+ORD-20241214,2024-11-08,CUST-1018,Technology,Accessories,South,1,600.02,0.05,570.02,110.88,Debit Card,No
+ORD-20241215,2024-11-22,CUST-1160,Technology,Laptops,East,5,599.34,0.0,2996.7,729.05,Debit Card,No
+ORD-20241216,2024-12-27,CUST-1095,Furniture,Chairs,West,1,461.33,0.1,415.2,93.2,Net Banking,No
+ORD-20241217,2024-03-02,CUST-1061,Technology,Smartphones,Central,4,601.27,0.2,1924.06,468.99,Cash on Delivery,No
+ORD-20241218,2024-09-06,CUST-1010,Technology,Accessories,East,1,739.8,0.2,591.84,61.24,UPI,No
+ORD-20241219,2024-10-21,CUST-1223,Furniture,Bookcases,Central,3,209.96,0.1,566.89,103.28,Cash on Delivery,No
+ORD-20241220,2024-01-25,CUST-1064,Office Supplies,Binders,East,2,40.2,0.15,68.34,14.47,UPI,No
+ORD-20241221,2024-11-16,CUST-1085,Office Supplies,Binders,Central,6,28.48,0.05,162.34,22.8,Net Banking,No
+ORD-20241222,2024-04-24,CUST-1048,Office Supplies,Pens,East,4,55.23,0.2,176.74,43.67,Cash on Delivery,No
+ORD-20241223,2024-11-18,CUST-1086,Technology,Accessories,South,1,719.01,0.1,647.11,162.87,Net Banking,No
+ORD-20241224,2024-02-18,CUST-1247,Furniture,Tables,West,4,441.54,0.2,1412.93,122.32,Cash on Delivery,No
+ORD-20241225,2024-04-17,CUST-1130,Technology,Laptops,Central,4,267.27,0.15,908.72,185.58,Net Banking,No
+ORD-20241226,2024-03-11,CUST-1031,Technology,Accessories,East,1,772.33,0.0,772.33,75.28,Credit Card,No
+ORD-20241227,2024-03-20,CUST-1010,Technology,Audio,Central,1,173.58,0.05,164.9,37.59,Credit Card,Yes
+ORD-20241228,2024-12-26,CUST-1141,Furniture,Bookcases,East,2,199.15,0.05,378.38,91.91,Debit Card,No
+ORD-20241229,2024-02-05,CUST-1146,Office Supplies,Storage,Central,3,62.18,0.15,158.56,45.91,UPI,No
+ORD-20241230,2024-03-26,CUST-1071,Technology,Laptops,North,1,333.12,0.05,316.46,34.78,Credit Card,No
+ORD-20241231,2024-10-03,CUST-1113,Furniture,Tables,West,4,364.6,0.15,1239.64,110.15,Debit Card,No
+ORD-20241232,2024-07-22,CUST-1087,Furniture,Tables,East,3,52.89,0.05,150.74,37.93,Credit Card,No
+ORD-20241233,2024-09-28,CUST-1174,Office Supplies,Pens,West,10,67.87,0.05,644.76,134.25,Debit Card,No
+ORD-20241234,2024-12-06,CUST-1120,Technology,Smartphones,North,1,411.34,0.05,390.77,61.46,Cash on Delivery,No
+ORD-20241235,2024-06-18,CUST-1185,Office Supplies,Paper,West,1,38.92,0.15,33.08,2.47,Net Banking,No
+ORD-20241236,2024-09-07,CUST-1132,Furniture,Bookcases,Central,3,167.99,0.1,453.57,120.8,Cash on Delivery,No
+ORD-20241237,2024-08-02,CUST-1012,Technology,Accessories,East,2,469.26,0.0,938.52,198.55,Credit Card,No
+ORD-20241238,2024-05-01,CUST-1042,Furniture,Tables,Central,2,123.46,0.15,209.88,25.75,Credit Card,No
+ORD-20241239,2024-03-06,CUST-1060,Technology,Laptops,North,2,708.5,0.05,1346.15,225.28,Debit Card,No
+ORD-20241240,2024-05-23,CUST-1185,Technology,Laptops,South,1,938.76,0.05,891.82,175.95,Debit Card,No
+ORD-20241241,2024-07-14,CUST-1229,Technology,Smartphones,North,1,954.94,0.05,907.19,67.83,Net Banking,No
+ORD-20241242,2024-04-05,CUST-1116,Technology,Accessories,South,1,229.3,0.2,183.44,24.62,Credit Card,No
+ORD-20241243,2024-10-19,CUST-1101,Technology,Laptops,Central,1,127.14,0.0,127.14,23.23,Cash on Delivery,No
+ORD-20241244,2024-06-06,CUST-1192,Office Supplies,Pens,East,9,77.16,0.1,625.0,164.16,Cash on Delivery,No
+ORD-20241245,2024-08-22,CUST-1231,Technology,Accessories,West,1,195.18,0.0,195.18,27.06,Net Banking,No
+ORD-20241246,2024-06-23,CUST-1221,Furniture,Chairs,Central,2,216.15,0.0,432.3,104.87,Debit Card,No
+ORD-20241247,2024-10-03,CUST-1119,Furniture,Tables,East,1,176.92,0.05,168.07,27.2,Debit Card,No
+ORD-20241248,2024-05-30,CUST-1227,Furniture,Chairs,West,2,177.4,0.0,354.8,62.79,Credit Card,No
+ORD-20241249,2024-03-05,CUST-1002,Furniture,Tables,North,4,62.69,0.0,250.76,70.73,Debit Card,No
+ORD-20241250,2024-05-09,CUST-1204,Office Supplies,Storage,Central,9,9.49,0.05,81.14,14.05,Net Banking,No
+ORD-20241251,2024-09-15,CUST-1199,Furniture,Bookcases,Central,1,246.06,0.15,209.15,39.36,Cash on Delivery,No
+ORD-20241252,2024-08-27,CUST-1098,Technology,Accessories,East,2,429.67,0.1,773.41,89.06,Net Banking,No
+ORD-20241253,2024-02-28,CUST-1109,Technology,Audio,Central,1,63.93,0.15,54.34,14.13,Cash on Delivery,No
+ORD-20241254,2024-06-30,CUST-1234,Technology,Laptops,South,1,1189.68,0.0,1189.68,101.36,Net Banking,No
+ORD-20241255,2024-04-10,CUST-1147,Office Supplies,Pens,Central,6,65.88,0.2,316.22,56.24,Cash on Delivery,No
+ORD-20241256,2024-07-20,CUST-1174,Office Supplies,Storage,East,6,52.36,0.2,251.33,59.01,Cash on Delivery,No
+ORD-20241257,2024-10-08,CUST-1103,Technology,Smartphones,North,1,987.17,0.1,888.45,164.13,Cash on Delivery,No
+ORD-20241258,2024-12-25,CUST-1025,Furniture,Chairs,Central,2,501.48,0.05,952.81,265.06,Cash on Delivery,No
+ORD-20241259,2024-12-26,CUST-1169,Office Supplies,Pens,North,6,36.45,0.1,196.83,35.56,UPI,No
+ORD-20241260,2024-02-15,CUST-1078,Technology,Accessories,South,1,516.81,0.15,439.29,125.48,Net Banking,No
+ORD-20241261,2024-03-05,CUST-1086,Furniture,Tables,South,4,369.52,0.15,1256.37,264.38,Cash on Delivery,No
+ORD-20241262,2024-12-28,CUST-1248,Furniture,Chairs,South,1,96.37,0.0,96.37,26.62,Credit Card,Yes
+ORD-20241263,2024-09-15,CUST-1146,Technology,Laptops,North,5,203.51,0.1,915.8,211.55,Credit Card,No
+ORD-20241264,2024-03-06,CUST-1229,Furniture,Bookcases,West,1,95.98,0.0,95.98,10.96,Net Banking,No
+ORD-20241265,2024-08-23,CUST-1218,Office Supplies,Storage,East,9,51.16,0.0,460.44,39.11,Debit Card,No
+ORD-20241266,2024-09-26,CUST-1121,Office Supplies,Paper,West,4,42.23,0.1,152.03,33.9,UPI,No
+ORD-20241267,2024-04-30,CUST-1170,Furniture,Bookcases,East,4,405.95,0.15,1380.23,409.18,Debit Card,No
+ORD-20241268,2024-10-07,CUST-1018,Technology,Smartphones,East,1,92.32,0.0,92.32,9.14,UPI,No
+ORD-20241269,2024-08-02,CUST-1186,Office Supplies,Binders,Central,7,58.9,0.15,350.46,100.51,UPI,No
+ORD-20241270,2024-11-27,CUST-1205,Technology,Accessories,East,1,804.61,0.15,683.92,52.81,Net Banking,No
+ORD-20241271,2024-10-01,CUST-1108,Furniture,Tables,East,4,408.66,0.1,1471.18,355.16,Cash on Delivery,No
+ORD-20241272,2024-02-27,CUST-1010,Technology,Laptops,South,1,1049.55,0.1,944.6,280.85,Debit Card,No
+ORD-20241273,2024-05-13,CUST-1204, Furniture ,Bookcases,Central,2,548.09,0.15,931.75,142.53,UPI,No
+ORD-20241274,2024-10-13,CUST-1190,Technology,Accessories,Central,5,937.3,0.05,4452.17,986.12,UPI,No
+ORD-20241275,2024-10-20,CUST-1116,Office Supplies,Binders,North,1,37.62,0.15,31.98,4.37,UPI,No
+ORD-20241276,2024-05-02,CUST-1213,Furniture,Chairs,Central,4,305.73,0.15,1039.48,127.98,Debit Card,No
+ORD-20241277,2024-11-15,CUST-1115,Furniture,Chairs,South,3,497.37,0.15,1268.29,100.61,Net Banking,Yes
+ORD-20241278,2024-10-11,CUST-1203, Technology ,Laptops,East,1,972.75,0.2,778.2,209.93,Cash on Delivery,No
+ORD-20241279,2024-10-08,CUST-1084,Furniture,Desks,South,3,339.09,0.0,1017.27,162.23,Cash on Delivery,No
+ORD-20241280,2024-04-10,CUST-1043,Technology,Accessories,East,2,141.63,,283.26,68.65,UPI,No
+ORD-20241281,2024-09-25,CUST-1140,Furniture,Desks,North,3,448.33,0.0,1344.99,402.84,Credit Card,No
+ORD-20241282,2024-02-17,CUST-1128,Technology,Laptops,Central,1,1146.62,0.1,1031.96,179.35,Net Banking,No
+ORD-20241283,2024-04-07,CUST-1185,Furniture,Bookcases,North,3,479.88,0.0,1439.64,163.46,Cash on Delivery,No
+ORD-20241284,2024-12-25,CUST-1193,Technology,Laptops,East,1,236.64,0.2,189.31,34.09,Credit Card,No
+ORD-20241285,2024-08-15,CUST-1191,Furniture,Tables,North,4,98.0,0.05,372.4,67.47,Debit Card,No
+ORD-20241286,2024-08-09,CUST-1090,Furniture,Tables,North,3,256.87,0.05,732.08,82.91,UPI,No
+ORD-20241287,2024-10-24,CUST-1029,Furniture,Chairs,Central,4,582.97,0.0,2331.88,442.4,Debit Card,No
+ORD-20241288,2024-01-16,CUST-1219,Office Supplies,Storage,North,1,13.98,0.1,12.58,2.11,Credit Card,No
+ORD-20241289,2024-07-25,CUST-1093,Office Supplies,Binders,North,7,57.19,0.05,380.31,112.46,Net Banking,No
+ORD-20241290,2024-07-22,CUST-1154,Furniture,Tables,Central,3,52.73,0.1,142.37,14.47,Credit Card,No
+ORD-20241291,2024-03-30,CUST-1012,Technology,Audio,East,1,933.2,0.0,933.2,237.11,UPI,No
+ORD-20241292,2024-09-12,CUST-1076,Office Supplies,Paper,North,9,65.87,0.2,474.26,132.06,Net Banking,No
+ORD-20241293,2024-08-16,CUST-1001,Technology,Audio,North,1,1106.66,0.1,995.99,85.47,Net Banking,No
+ORD-20241294,2024-02-01,CUST-1085,Furniture,Tables,South,3,343.5,0.05,978.97,247.33,Debit Card,No
+ORD-20241295,2024-11-15,CUST-1221,Office Supplies,Paper,Central,1,52.31,0.15,44.46,4.84,Debit Card,No
+ORD-20241296,2024-08-26,CUST-1170,Technology,Audio,West,2,713.19,0.05,1355.06,228.78,Debit Card,No
+ORD-20241297,2024-02-18,CUST-1180,Furniture,Bookcases,West,4,116.28,0.2,372.1,99.32,UPI,No
+ORD-20241298,2024-03-12,CUST-1208,Furniture,Chairs,Central,4,587.58,0.2,1880.26,187.06,Credit Card,No
+ORD-20241299,2024-02-21,CUST-1247,Technology,Smartphones,South,1,867.73,0.05,824.34,187.4,UPI,No
+ORD-20241300,2024-02-27,CUST-1185,Office Supplies,Paper,North,2,53.89,0.0,107.78,18.63,UPI,No
+ORD-20241301,2024-05-31,CUST-1090,Furniture,Tables,South,3,409.33,0.15,1043.79,108.1,Debit Card,No
+ORD-20241302,2024-01-24,CUST-1191,Furniture,Tables,West,1,67.4,0.15,57.29,15.72,Cash on Delivery,No
+ORD-20241303,2024-11-01,CUST-1195,Furniture,Chairs,Central,2,533.53,0.1,960.35,70.27,Credit Card,No
+ORD-20241304,2024-05-31,CUST-1069,Furniture,Bookcases,South,4,400.78,0.05,1522.96,273.63,Net Banking,No
+ORD-20241305,2024-12-28,CUST-1037,Technology,Laptops,North,2,948.16,0.15,1611.87,301.79,UPI,No
+ORD-20241306,2024-08-08,CUST-1245,Office Supplies,Storage,North,5,56.74,0.2,226.96,16.95,Debit Card,No
+ORD-20241307,2024-05-07,CUST-1196, Furniture ,Desks,Central,2,464.33,0.15,789.36,229.3,Net Banking,No
+ORD-20241308,2024-04-15,CUST-1150,Technology,Accessories,South,1,272.43,0.1,245.19,56.41,Net Banking,No
+ORD-20241309,2024-05-10,CUST-1091,Office Supplies,Storage,West,8,12.21,0.2,78.14,6.29,Debit Card,No
+ORD-20241310,2024-12-02,CUST-1011,Furniture,Desks,South,1,281.26,0.0,281.26,34.65,Net Banking,No
+ORD-20241311,2024-05-24,CUST-1024,Office Supplies,Paper,North,9,12.7,0.15,97.16,11.6,UPI,Yes
+ORD-20241312,2024-12-24,CUST-1060,Office Supplies,Pens,Central,5,14.02,0.2,56.08,5.13,Credit Card,No
+ORD-20241313,2024-12-25,CUST-1215,Furniture,Desks,West,3,64.74,0.2,155.38,36.92,Debit Card,No
+ORD-20241314,2024-05-18,CUST-1192,Furniture,Chairs,West,2,89.68,0.2,143.49,21.56,Cash on Delivery,No
+ORD-20241315,2024-01-18,CUST-1187,Technology,Laptops,South,1,1177.81,0.1,1060.03,131.31,Debit Card,No
+ORD-20241316,2024-12-20,CUST-1185,Technology,Smartphones,South,1,389.25,0.15,330.86,32.13,UPI,No
+ORD-20241317,2024-07-26,CUST-1044, Furniture ,Tables,West,1,126.2,0.05,119.89,18.72,Credit Card,No
+ORD-20241318,2024-07-21,CUST-1182,Technology,Smartphones,Central,1,134.19,0.15,114.06,14.97,Cash on Delivery,No
+ORD-20241319,2024-06-14,CUST-1044,Office Supplies,Storage,Central,3,71.48,0.2,171.55,49.63,Net Banking,No
+ORD-20241320,2024-12-26,CUST-1023,Furniture,Desks,Central,1,558.68,0.05,530.75,102.52,Credit Card,No
+ORD-20241321,2024-10-03,CUST-1188,Technology,Laptops,South,2,314.2,0.0,628.4,137.88,Credit Card,No
+ORD-20241322,2024-04-03,CUST-1137,Office Supplies,Binders,Central,4,64.92,0.0,259.68,71.0,Credit Card,No
+ORD-20241323,2024-11-26,CUST-1214,Office Supplies,Paper,South,6,24.47,0.2,117.46,19.78,Debit Card,No
+ORD-20241324,2024-10-22,CUST-1082,Technology,Laptops,West,2,645.65,0.0,1291.3,114.2,Debit Card,No
+ORD-20241325,2024-10-07,CUST-1007,Furniture,Chairs,North,1,58.54,0.0,58.54,15.72,UPI,No
+ORD-20241326,2024-07-28,CUST-1165,Office Supplies,Paper,East,4,11.2,0.15,38.08,9.53,Credit Card,No
+ORD-20241327,2024-09-07,CUST-1074,Office Supplies,Paper,East,6,58.94,0.1,318.28,89.21,UPI,No
+ORD-20241328,2024-01-30,CUST-1038,Office Supplies,Binders,South,10,50.03,0.2,400.24,111.81,UPI,No
+ORD-20241329,2024-09-14,CUST-1066,Technology,Audio,South,1,486.36,0.15,413.41,33.58,Net Banking,No
+ORD-20241330,2024-06-09,CUST-1038,Furniture,Chairs,East,3,242.42,0.2,581.81,57.18,Cash on Delivery,No
+ORD-20241331,2024-01-17,CUST-1141,Furniture,Bookcases,North,3,410.34,0.1,1107.92,173.2,Net Banking,No
+ORD-20241332,2024-10-26,CUST-1159,Technology,Smartphones,Central,3,521.71,0.2,1252.1,375.27,Debit Card,No
+ORD-20241333,2024-12-21,CUST-1135,Technology,Audio,North,4,972.29,0.15,3305.79,908.26,UPI,No
+ORD-20241334,2024-10-05,CUST-1195,Furniture,Desks,South,4,346.59,0.15,1178.41,135.03,Cash on Delivery,No
+ORD-20241335,2024-03-07,CUST-1133,Furniture,Bookcases,Central,1,175.65,0.05,166.87,23.01,UPI,No
+ORD-20241336,2024-03-24,CUST-1026,Technology,Laptops,East,1,329.12,0.05,312.66,59.88,UPI,No
+ORD-20241337,2024-04-22,CUST-1221,Technology,Accessories,North,5,385.37,0.15,1637.82,255.41,Debit Card,No
+ORD-20241338,2024-09-16,CUST-1021,Technology,Audio,West,2,440.92,0.1,793.66,188.67,Net Banking,No
+ORD-20241339,2024-07-13,CUST-1132,Furniture,Bookcases,South,1,327.27,0.05,310.91,61.53,UPI,No
+ORD-20241340,2024-11-27,CUST-1074,Technology,Accessories,South,2,751.61,0.1,1352.9,112.6,Debit Card,No
+ORD-20241341,2024-03-27,CUST-1206,Technology,Audio,South,1,273.48,0.2,218.78,35.18,Credit Card,No
+ORD-20241342,2024-02-05,CUST-1161,Office Supplies,Pens,South,2,44.47,0.2,71.15,8.93,Net Banking,No
+ORD-20241343,2024-12-22,CUST-1192,Furniture,Bookcases,Central,1,599.69,0.15,509.74,147.79,Cash on Delivery,No
+ORD-20241344,2024-12-19,CUST-1047,Furniture,Tables,South,4,93.37,0.2,298.78,21.49,Credit Card,No
+ORD-20241345,2024-04-04,CUST-1176,Technology,Laptops,West,1,434.78,0.2,347.82,98.29,UPI,No
+ORD-20241346,2024-01-02,CUST-1225,Office Supplies,Pens,Central,5,24.79,0.2,99.16,16.42,Debit Card,No
+ORD-20241347,2024-07-23,CUST-1163,Office Supplies,Storage,Central,1,15.04,0.0,15.04,1.48,UPI,No
+ORD-20241348,2024-06-07,CUST-1049,Furniture,Desks,South,4,169.56,0.1,610.42,148.94,Debit Card,No
+ORD-20241349,2024-12-28,CUST-1009,Office Supplies,Binders,East,8,10.51,0.1,75.67,6.9,Debit Card,No
+ORD-20241350,2024-11-03,CUST-1190,Furniture,Chairs,North,1,504.57,0.1,454.11,76.56,Cash on Delivery,No
+ORD-20241351,2024-12-09,CUST-1052,Technology,Smartphones,East,3,540.49,0.0,1621.47,134.16,Net Banking,No
+ORD-20241352,2024-10-16,CUST-1054,Office Supplies,Paper,North,1,66.36,0.15,56.41,8.11,Debit Card,No
+ORD-20241353,2024-08-31,CUST-1216,Furniture,Bookcases,West,4,239.25,0.2,765.6,72.75,Net Banking,No
+ORD-20241354,2024-04-28,CUST-1229,Office Supplies,Binders,Central,9,51.59,0.1,417.88,40.38,Credit Card,No
+ORD-20241355,2024-07-24,CUST-1034,Furniture,Desks,West,2,231.86,0.15,394.16,94.37,Credit Card,No
+ORD-20241356,2024-01-08,CUST-1155,Office Supplies,Storage,North,2,51.09,0.0,102.18,23.39,Cash on Delivery,No
+ORD-20241357,2024-04-09,CUST-1149, Office Supplies ,Paper,South,5,65.25,0.2,261.0,78.02,Net Banking,No
+ORD-20241358,2024-09-06,CUST-1154,Office Supplies,Pens,Central,10,62.5,0.15,531.25,138.64,Net Banking,No
+ORD-20241359,2024-05-08,CUST-1144,Office Supplies,Storage,North,6,15.89,0.2,76.27,9.69,UPI,Yes
+ORD-20241360,2024-11-09,CUST-1209,Office Supplies,Storage,South,4,47.71,0.05,181.3,47.68,UPI,No
+ORD-20241361,2024-03-01,CUST-1101,Furniture,Tables,North,1,355.79,0.15,302.42,59.98,Net Banking,No
+ORD-20241362,2024-03-26,CUST-1083,Technology,Accessories,Central,1,250.0,0.2,200.0,37.92,UPI,No
+ORD-20241363,2024-12-14,CUST-1088,Office Supplies,Binders,West,9,54.29,0.0,488.61,127.26,Credit Card,No
+ORD-20241364,2024-02-26,CUST-1111,Office Supplies,Pens,East,9,30.6,0.05,261.63,51.08,Credit Card,No
+ORD-20241365,2024-09-17,CUST-1212,Furniture,Tables,South,1,233.04,,233.04,39.14,Debit Card,No
+ORD-20241366,2024-02-27,CUST-1061,Furniture,Bookcases,Central,1,589.07,0.1,530.16,85.72,UPI,No
+ORD-20241367,2024-07-18,CUST-1111, Furniture ,Chairs,Central,2,518.6,0.15,881.62,197.11,Net Banking,No
+ORD-20241368,2024-11-12,CUST-1156,Furniture,Chairs,East,1,599.13,0.15,509.26,113.93,Credit Card,No
+ORD-20241369,2024-10-13,CUST-1082,Technology,Accessories,North,2,656.98,0.1,1182.56,102.68,Net Banking,No
+ORD-20241370,2024-09-04,CUST-1071,Technology,Smartphones,East,4,1052.62,0.15,3578.91,553.74,Credit Card,No
+ORD-20241371,2024-10-08,CUST-1103,Furniture,Tables,West,4,375.35,0.05,1426.33,390.32,Debit Card,No
+ORD-20241372,2024-12-24,CUST-1012,Furniture,Chairs,South,1,351.06,0.15,298.4,84.22,Cash on Delivery,No
+ORD-20241373,2024-01-27,CUST-1248,Office Supplies,Paper,South,5,62.68,0.0,313.4,60.4,Debit Card,No
+ORD-20241374,2024-12-21,CUST-1246,Technology,Laptops,West,5,1127.83,0.1,5075.24,591.78,Credit Card,No
+ORD-20241375,2024-05-27,CUST-1028,Technology,Accessories,South,3,62.24,0.05,177.38,19.08,Net Banking,No
+ORD-20241376,2024-03-25,CUST-1114,Office Supplies,Storage,North,8,14.93,0.2,95.55,9.35,Cash on Delivery,No
+ORD-20241377,2024-07-17,CUST-1011,Furniture,Chairs,North,2,446.55,0.2,714.48,115.02,Net Banking,No
+ORD-20241378,2024-12-17,CUST-1118,Technology,Smartphones,West,2,569.5,0.0,1139.0,322.76,Cash on Delivery,No
+ORD-20241379,2024-11-17,CUST-1046,Technology,Laptops,North,1,66.12,0.0,66.12,13.59,Debit Card,No
+ORD-20241380,2024-10-21,CUST-1109,Furniture,Desks,South,3,360.61,0.15,919.56,156.99,Cash on Delivery,No
+ORD-20241381,2024-10-13,CUST-1005,Technology,Smartphones,West,25,675.04,,16876.0,4093.48,Cash on Delivery,No
+ORD-20241382,2024-07-11,CUST-1060,Office Supplies,Pens,West,2,35.21,0.15,59.86,16.04,Cash on Delivery,No
+ORD-20241383,2024-03-27,CUST-1161,Technology,Laptops,East,1,469.85,0.2,375.88,41.09,UPI,No
+ORD-20241384,2024-02-10,CUST-1175,Technology,Accessories,East,2,830.56,0.0,1661.12,287.17,Net Banking,No
+ORD-20241385,2024-06-26,CUST-1193,Office Supplies,Paper,Central,3,44.21,0.0,132.63,26.61,Credit Card,No
+ORD-20241386,2024-03-02,CUST-1032,Office Supplies,Storage,North,10,22.64,0.2,181.12,48.84,UPI,No
+ORD-20241387,2024-07-16,CUST-1248,Office Supplies,Binders,East,9,54.67,0.15,418.23,95.78,Debit Card,No
+ORD-20241388,2024-05-14,CUST-1115,Office Supplies,Storage,Central,10,68.46,0.2,547.68,48.92,Cash on Delivery,No
+ORD-20241389,2024-03-17,CUST-1138,Technology,Accessories,South,4,155.42,0.05,590.6,94.39,Credit Card,No
+ORD-20241390,2024-07-11,CUST-1156,Furniture,Bookcases,Central,1,253.05,0.2,202.44,59.49,Net Banking,No
+ORD-20241391,2024-03-17,CUST-1126,Technology,Accessories,North,2,631.68,0.05,1200.19,226.48,Cash on Delivery,No
+ORD-20241392,2024-09-14,CUST-1229,Office Supplies,Paper,East,3,34.89,0.05,99.44,27.16,Net Banking,No
+ORD-20241393,2024-07-29,CUST-1045,Office Supplies,Storage,East,10,56.42,0.0,564.2,75.78,UPI,No
+ORD-20241394,2024-09-04,CUST-1063,Technology,Accessories,South,1,579.79,0.05,550.8,75.82,Cash on Delivery,No
+ORD-20241395,2024-02-10,CUST-1087,Furniture,Tables,West,2,504.97,0.05,959.44,193.52,Debit Card,No
+ORD-20241396,2024-08-11,CUST-1043,Office Supplies,Storage,West,6,19.0,0.15,96.9,15.45,Cash on Delivery,No
+ORD-20241397,2024-02-11,CUST-1143,Office Supplies,Binders,West,10,30.75,0.1,276.75,79.18,UPI,No
+ORD-20241398,2024-10-27,CUST-1174,Office Supplies,Pens,East,7,43.92,0.2,245.95,59.98,UPI,No
+ORD-20241399,2024-12-20,CUST-1123,Technology,Audio,Central,1,772.35,0.2,617.88,161.55,Net Banking,No
+ORD-20241400,2024-02-04,CUST-1083,Technology,Audio,East,1,719.27,0.0,719.27,115.62,Net Banking,No
+ORD-20241401,2024-10-09,CUST-1216,Furniture,Desks,Central,2,100.04,0.1,180.07,29.98,Credit Card,No
+ORD-20241402,2024-09-27,CUST-1221,Furniture,Tables,North,1,516.87,0.0,516.87,136.83,UPI,No
+ORD-20241403,2024-08-17,CUST-1134,Technology,Laptops,West,1,942.78,0.15,801.36,78.58,Cash on Delivery,No
+ORD-20241404,2024-08-04,CUST-1219,Office Supplies,Binders,East,1,61.83,0.1,55.65,10.48,Net Banking,No
+ORD-20241405,2024-08-14,CUST-1129,Technology,Audio,West,4,691.02,0.15,2349.47,631.37,Net Banking,No
+ORD-20241406,2024-12-12,CUST-1171,Furniture,Bookcases,East,2,523.05,0.15,889.19,263.31,Cash on Delivery,No
+ORD-20241407,2024-08-26,CUST-1233,Office Supplies,Pens,North,6,77.34,0.2,371.23,51.99,Credit Card,No
+ORD-20241408,2024-03-30,CUST-1150,Furniture,Bookcases,South,1,54.22,0.0,54.22,8.44,Credit Card,No
+ORD-20241409,2024-07-21,CUST-1052,Technology,Laptops,West,3,969.21,0.0,2907.63,524.89,Cash on Delivery,No
+ORD-20241410,2024-10-05,CUST-1125,Office Supplies,Paper,South,5,26.29,0.2,105.16,21.55,Net Banking,No
+ORD-20241411,2024-05-22,CUST-1216,Office Supplies,Binders,Central,8,36.73,0.1,264.46,18.9,Debit Card,No
+ORD-20241412,2024-11-09,CUST-1208,Furniture,Desks,North,1,571.83,0.2,457.46,106.47,Debit Card,No
+ORD-20241413,2024-10-13,CUST-1002,Technology,Smartphones,North,1,280.21,0.0,280.21,23.42,Cash on Delivery,No
+ORD-20241414,2024-07-20,CUST-1180,Furniture,Tables,North,4,129.68,,518.72,92.58,Net Banking,No
+ORD-20241415,2024-03-01,CUST-1220,Technology,Audio,Central,1,602.09,0.1,541.88,54.84,Credit Card,No
+ORD-20241416,2024-06-01,CUST-1013,Office Supplies,Paper,Central,8,43.32,0.15,294.58,70.05,Debit Card,No
+ORD-20241417,2024-12-25,CUST-1144,Technology,Accessories,Central,1,251.88,0.05,239.29,56.83,Debit Card,No
+ORD-20241418,2024-03-07,CUST-1244,Technology,Audio,North,1,259.06,0.2,207.25,34.14,Net Banking,No
+ORD-20241419,2024-09-10,CUST-1093,Office Supplies,Paper,South,4,53.03,0.2,169.7,18.38,Cash on Delivery,No
+ORD-20241420,2024-10-13,CUST-1190,Office Supplies,Binders,West,5,29.02,0.1,130.59,28.5,Debit Card,No
+ORD-20241421,2024-10-27,CUST-1127,Furniture,Bookcases,Central,1,178.4,0.2,142.72,28.95,Credit Card,No
+ORD-20241422,2024-12-15,CUST-1152,Furniture,Tables,West,2,41.51,0.15,70.57,8.94,Cash on Delivery,No
+ORD-20241423,2024-04-04,CUST-1033,Office Supplies,Paper,South,6,21.07,0.05,120.1,33.68,Credit Card,No
+ORD-20241424,2024-04-13,CUST-1194,Technology,Smartphones,Central,1,962.22,0.0,962.22,262.85,Net Banking,No
+ORD-20241425,2024-10-07,CUST-1180,Office Supplies,Pens,East,9,43.9,0.2,316.08,72.53,Cash on Delivery,No
+ORD-20241426,2024-12-24,CUST-1099,Technology,Accessories,North,2,1112.95,0.0,2225.9,310.48,Cash on Delivery,No
+ORD-20241427,2024-10-09,CUST-1146,Office Supplies,Storage,North,2,13.21,0.1,23.78,2.81,Credit Card,No
+ORD-20241428,2024-04-17,CUST-1167,Office Supplies,Binders,Central,10,63.44,0.1,570.96,66.08,Debit Card,No
+ORD-20241429,2024-02-14,CUST-1037,Technology,Laptops,West,25,713.03,0.0,17825.75,1628.81,Credit Card,No
+ORD-20241430,2024-06-08,CUST-1119,Office Supplies,Binders,South,3,13.67,0.0,41.01,11.93,Credit Card,No
+ORD-20241431,2024-08-27,CUST-1184,Office Supplies,Paper,North,7,13.7,0.15,81.52,6.49,Net Banking,No
+ORD-20241432,2024-03-15,CUST-1110,Furniture,Tables,West,2,562.15,0.2,899.44,123.7,UPI,No
+ORD-20241433,2024-04-19,CUST-1045,Technology,Smartphones,North,3,573.64,0.1,1548.83,380.71,Credit Card,No
+ORD-20241434,2024-02-22,CUST-1038,Office Supplies,Pens,Central,3,51.9,0.1,140.13,20.34,UPI,No
+ORD-20241435,2024-10-15,CUST-1188,Technology,Smartphones,North,1,855.72,0.1,770.15,65.6,Debit Card,No
+ORD-20241436,2024-06-25,CUST-1030,Office Supplies,Storage,South,10,14.62,0.15,124.27,15.24,UPI,No
+ORD-20241437,2024-04-10,CUST-1241,Furniture,Bookcases,North,4,342.2,0.1,1231.92,326.04,Debit Card,Yes
+ORD-20241438,2024-01-24,CUST-1042,Furniture,Chairs,Central,3,276.58,0.2,663.79,122.02,Cash on Delivery,No
+ORD-20241439,2024-07-25,CUST-1166,Office Supplies,Paper,North,10,37.34,0.0,373.4,100.0,UPI,No
+ORD-20241440,2024-05-21,CUST-1232,Technology,Laptops,West,2,305.11,0.1,549.2,40.57,Net Banking,No
+ORD-20241441,2024-05-15,CUST-1095,Office Supplies,Pens,East,5,32.64,0.2,130.56,29.47,Net Banking,No
+ORD-20241442,2024-01-24,CUST-1196, Technology ,Audio,North,1,601.51,0.1,541.36,43.39,Cash on Delivery,No
+ORD-20241443,2024-10-23,CUST-1241,Technology,Laptops,North,2,977.01,0.15,1660.92,268.55,Net Banking,No
+ORD-20241444,2024-02-27,CUST-1151,Office Supplies,Paper,North,9,45.83,0.0,412.47,71.35,Credit Card,No
+ORD-20241445,2024-06-28,CUST-1182,Office Supplies,Paper,South,4,39.76,0.2,127.23,16.12,UPI,No
+ORD-20241446,2024-02-14,CUST-1180,Technology,Audio,South,1,465.29,0.1,418.76,67.9,Credit Card,Yes
+ORD-20241447,2024-01-12,CUST-1052,Furniture,Desks,North,3,235.4,0.15,600.27,77.05,Cash on Delivery,Yes
+ORD-20241448,2024-06-18,CUST-1210,Technology,Smartphones,South,1,748.01,0.15,635.81,174.6,Credit Card,No
+ORD-20241449,2024-06-10,CUST-1108,Technology,Smartphones,North,2,1005.3,,2010.6,263.75,UPI,No
+ORD-20241450,2024-12-20,CUST-1064,Office Supplies,Paper,North,2,61.63,0.0,123.26,21.88,Credit Card,No
+ORD-20241451,2024-04-14,CUST-1146,Furniture,Desks,North,1,344.57,0.2,275.66,59.31,UPI,No
+ORD-20241452,2024-08-16,CUST-1076,Office Supplies,Paper,Central,3,28.75,0.0,86.25,6.79,Net Banking,No
+ORD-20241453,2024-06-10,CUST-1097,Furniture,Tables,Central,1,397.77,0.05,377.88,36.91,Cash on Delivery,No
+ORD-20241454,2024-07-05,CUST-1146,Technology,Accessories,East,5,1094.29,0.05,5197.88,422.56,Debit Card,No
+ORD-20241455,2024-12-20,CUST-1029,Technology,Audio,Central,1,552.43,0.2,441.94,90.18,Net Banking,No
+ORD-20241456,2024-11-14,CUST-1231,Technology,Audio,Central,1,239.91,,239.91,45.24,Debit Card,No
+ORD-20241457,2024-11-06,CUST-1021,Furniture,Chairs,South,1,510.98,0.1,459.88,131.25,UPI,No
+ORD-20241458,2024-07-27,CUST-1128,Office Supplies,Pens,Central,2,72.56,0.0,145.12,34.56,UPI,No
+ORD-20241459,2024-02-23,CUST-1041,Office Supplies,Paper,North,2,66.15,0.2,105.84,14.81,Net Banking,No
+ORD-20241460,2024-01-24,CUST-1207,Furniture,Desks,North,4,359.81,0.2,1151.39,223.36,UPI,No
+ORD-20241461,2024-08-19,CUST-1103,Furniture,Tables,North,1,219.31,0.05,208.34,18.66,Credit Card,No
+ORD-20241462,2024-12-17,CUST-1129,Office Supplies,Pens,South,10,55.58,0.1,500.22,83.74,Net Banking,No
+ORD-20241463,2024-04-10,CUST-1231,Furniture,Tables,North,1,412.17,0.1,370.95,86.83,Cash on Delivery,No
+ORD-20241464,2024-08-02,CUST-1142,Furniture,Tables,South,2,64.65,0.05,122.83,31.44,UPI,No
+ORD-20241465,2024-06-03,CUST-1046,Furniture,Chairs,East,4,476.26,0.2,1524.03,341.55,Credit Card,No
+ORD-20241466,2024-06-15,CUST-1006,Furniture,Bookcases,East,4,507.65,0.15,1726.01,492.22,Net Banking,No
+ORD-20241467,2024-05-18,CUST-1148,Technology,Laptops,South,1,560.54,0.1,504.49,149.17,Net Banking,No
+ORD-20241468,2024-03-29,CUST-1157,Office Supplies,Binders,North,10,5.03,0.05,47.78,11.0,Net Banking,No
+ORD-20241469,2024-01-25,CUST-1022,Furniture,Tables,East,4,308.53,0.2,987.3,210.64,Credit Card,No
+ORD-20241470,2024-03-20,CUST-1182,Technology,Smartphones,West,2,461.41,0.2,738.26,191.04,Credit Card,No
+ORD-20241471,2024-08-04,CUST-1130,Furniture,Tables,North,3,540.89,0.05,1541.54,198.15,Net Banking,No
+ORD-20241472,2024-08-27,CUST-1024,Office Supplies,Paper,West,6,73.25,0.1,395.55,51.54,UPI,No
+ORD-20241473,2024-07-07,CUST-1229,Technology,Audio,North,2,364.64,0.15,619.89,151.12,Cash on Delivery,No
+ORD-20241474,2024-01-31,CUST-1113,Furniture,Chairs,East,1,346.15,0.15,294.23,27.15,Net Banking,No
+ORD-20241475,2024-08-27,CUST-1169,Technology,Smartphones,Central,2,1015.69,0.15,1726.67,337.67,Cash on Delivery,No
+ORD-20241476,2024-12-12,CUST-1221,Technology,Accessories,North,1,850.95,0.1,765.85,108.63,UPI,No
+ORD-20241477,2024-03-11,CUST-1014,Furniture,Bookcases,West,1,490.0,0.0,490.0,101.82,UPI,No
+ORD-20241478,2024-11-19,CUST-1152,Furniture,Chairs,Central,1,236.71,0.15,201.2,16.95,Cash on Delivery,No
+ORD-20241479,2024-08-20,CUST-1014,Technology,Accessories,West,1,411.55,0.05,390.97,56.83,Net Banking,Yes
+ORD-20241480,2024-05-25,CUST-1174,Technology,Audio,East,1,978.04,0.2,782.43,220.42,Cash on Delivery,No
+ORD-20241481,2024-04-30,CUST-1080, Furniture ,Tables,West,3,269.86,0.15,688.14,173.28,UPI,No
+ORD-20241482,2024-03-26,CUST-1049,Furniture,Bookcases,Central,1,341.01,0.2,272.81,67.29,Cash on Delivery,Yes
+ORD-20241483,2024-03-12,CUST-1197,Technology,Smartphones,West,1,1035.59,0.15,880.25,234.57,UPI,No
+ORD-20241484,2024-12-27,CUST-1172,Technology,Laptops,West,1,505.96,0.2,404.77,29.19,Debit Card,No
+ORD-20241485,2024-07-03,CUST-1079,Technology,Smartphones,West,1,224.98,0.15,191.23,43.91,Debit Card,No
+ORD-20241486,2024-05-24,CUST-1233,Office Supplies,Paper,Central,2,34.26,0.0,68.52,6.37,UPI,No
+ORD-20241487,2024-06-02,CUST-1123,Office Supplies,Pens,West,1,79.5,,79.5,15.01,Cash on Delivery,No
+ORD-20241488,2024-11-07,CUST-1069,Technology,Smartphones,West,3,714.52,0.1,1929.2,141.09,Debit Card,No
+ORD-20241489,2024-03-20,CUST-1135,Furniture,Bookcases,East,4,517.54,0.0,2070.16,223.29,Debit Card,No
+ORD-20241490,2024-06-28,CUST-1141,Furniture,Bookcases,East,3,167.67,0.2,402.41,77.43,Debit Card,No
+ORD-20241491,2024-04-08,CUST-1092,Furniture,Desks,East,1,213.47,0.2,170.78,24.69,Credit Card,Yes
+ORD-20241492,2024-03-17,CUST-1216,Furniture,Bookcases,North,3,211.08,0.1,569.92,58.99,Credit Card,No
+ORD-20241493,2024-07-09,CUST-1174,Technology,Smartphones,Central,5,1124.85,0.1,5061.82,1211.75,Credit Card,No
+ORD-20241494,2024-08-03,CUST-1137,Furniture,Desks,West,3,176.02,0.05,501.66,135.22,Debit Card,No
+ORD-20241495,2024-01-17,CUST-1065,Furniture,Bookcases,East,1,439.96,0.0,439.96,55.79,Debit Card,Yes
+ORD-20241496,2024-05-08,CUST-1217,Office Supplies,Binders,South,9,29.37,0.2,211.46,58.27,UPI,Yes
+ORD-20241497,2024-11-23,CUST-1108,Office Supplies,Paper,East,7,43.6,0.15,259.42,72.16,Debit Card,No
+ORD-20241498,2024-05-20,CUST-1176,Furniture,Bookcases,North,4,186.53,0.0,746.12,144.05,Net Banking,No
+ORD-20241499,2024-10-08,CUST-1171,Technology,Accessories,East,1,860.26,0.0,860.26,240.34,Debit Card,No
+ORD-20241500,2024-11-08,CUST-1159,Technology,Smartphones,Central,5,667.13,0.2,2668.52,638.12,Cash on Delivery,No
+ORD-20241201,2024-03-21,CUST-1077,Technology,Accessories,West,2,1136.61,0.0,2273.22,361.86,Cash on Delivery,No
+ORD-20241081,2024-08-15,CUST-1241,Technology,Smartphones,South,1,1009.48,0.1,908.53,215.3,Debit Card,No
+ORD-20241054,2024-02-29,CUST-1166,Technology,Laptops,East,1,932.18,0.1,838.96,250.6,Credit Card,No
+ORD-20240318,2024-01-30,CUST-1192,Office Supplies,Paper,West,3,5.87,0.2,14.09,3.8,UPI,No
+ORD-20241415,2024-03-01,CUST-1220,Technology,Audio,Central,1,602.09,0.1,541.88,54.84,Credit Card,No
+ORD-20241227,2024-03-20,CUST-1010,Technology,Audio,Central,1,173.58,0.05,164.9,37.59,Credit Card,Yes
+ORD-20240125,2024-12-09,CUST-1089,Technology,Audio,North,1,566.72,0.15,481.71,124.2,Net Banking,No
+ORD-20240627,2024-06-20,CUST-1195,Technology,Laptops,Central,1,242.1,0.05,229.99,31.55,Net Banking,No
+ORD-20240645,2024-08-10,CUST-1161,Furniture,Bookcases,East,4,342.96,0.1,1234.66,287.25,Cash on Delivery,No
+ORD-20240986,2024-11-18,CUST-1161,Furniture,Bookcases,South,3,91.75,0.2,220.2,41.9,Credit Card,No
+ORD-20241186,2024-01-13,CUST-1158,Furniture,Tables,North,3,354.06,0.05,1009.07,70.7,Credit Card,No
+ORD-20241440,2024-05-21,CUST-1232,Technology,Laptops,West,2,305.11,0.1,549.2,40.57,Net Banking,No
+ORD-20240273,2024-05-29,CUST-1112,Furniture,Desks,West,1,179.74,0.1,161.77,11.37,Debit Card,No
+ORD-20240982,2024-11-23,CUST-1214,Technology,Smartphones,North,1,559.91,0.05,531.91,114.96,UPI,No
+ORD-20240215,2024-01-27,CUST-1076,Furniture,Desks,North,3,331.82,0.15,846.14,147.28,Credit Card,Yes

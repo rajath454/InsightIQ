@@ -1,0 +1,2001 @@
+transaction_id,customer_id,transaction_timestamp,amount,channel,loyalty_tier,status,city
+TXN-100001,USR-2140,2024-03-31 07:32:03,243.14,Online,Bronze,Refunded,Boston
+TXN-100002,USR-2306,2024-04-08 02:42:44,265.48,Online,Gold,Failed,Chicago
+TXN-100003,USR-2104,2024-03-04 04:47:28,232.31,In-Store,Silver,Failed,Chicago
+TXN-100004,USR-2290,2024-09-07 21:49:17,65.57,In-Store,Platinum,Completed,New York
+TXN-100005,USR-2200,2024-03-07 22:54:27,331.14,In-Store,Bronze,Completed,Boston
+TXN-100006,USR-2295,2024-02-17 00:58:53,324.58,Online,Bronze,Failed,New York
+TXN-100007,USR-2094,2024-01-25 11:29:21,1329.66,In-Store,Platinum,Completed,Austin
+TXN-100008,USR-2222,2024-07-16 06:11:13,53.4,In-Store,Platinum,Refunded,Boston
+TXN-100009,USR-2197,2024-04-24 17:59:45,18.75,Online,Gold,Completed,Austin
+TXN-100010,USR-2047,2024-12-14 15:33:11,35.67,In-Store,Gold,Completed,San Francisco
+TXN-100011,USR-2332,2024-07-17 04:39:52,229.79,Online,Platinum,Completed,San Francisco
+TXN-100012,USR-2215,2024-04-30 03:09:53,229.91,Mobile App,Gold,Failed,Boston
+TXN-100013,USR-2050,2024-01-07 13:32:06,16.22,Mobile App,Platinum,Completed,Chicago
+TXN-100014,USR-2001,2024-05-07 22:27:14,288.82,In-Store,Platinum,Completed,Austin
+TXN-100015,USR-2038,2024-06-18 06:59:28,21.55,Mobile App,Platinum,Completed,Austin
+TXN-100016,USR-2137,2024-06-01 14:54:28,39.73,Mobile App,Gold,Completed,New York
+TXN-100017,USR-2362,2024-03-28 07:14:43,250.87,Mobile App,Bronze,Completed,Austin
+TXN-100018,USR-2277,2024-12-24 05:20:34,48.69,In-Store,Gold,Completed,Seattle
+TXN-100019,USR-2240,2024-10-27 04:56:03,190.14,In-Store,Silver,Completed,Austin
+TXN-100020,USR-2214,2024-05-26 18:28:32,82.77,In-Store,Platinum,Failed,Chicago
+TXN-100021,USR-2198,2024-03-31 21:46:56,168.8,In-Store,Platinum,Failed,Seattle
+TXN-100022,USR-2284,2024-07-02 11:49:05,315.73,In-Store,Platinum,Failed,Seattle
+TXN-100023,USR-2037,2024-06-15 12:16:47,25.26,Online,Gold,Completed,Austin
+TXN-100024,USR-2039,2024-09-26 05:13:03,167.25,In-Store,Silver,Failed,Chicago
+TXN-100025,USR-2011,2024-10-23 17:00:03,59.45,Mobile App,Platinum,Completed,Boston
+TXN-100026,USR-2267,2024-05-27 15:09:56,202.29,Online,Gold,Failed,New York
+TXN-100027,USR-2283,2024-08-10 00:04:04,269.95,Mobile App,Silver,Completed,New York
+TXN-100028,USR-2236,2024-02-15 17:46:32,127.43,Mobile App,Platinum,Completed,Austin
+TXN-100029,USR-2148,2024-04-25 06:21:23,239.77,Mobile App,Silver,Completed,New York
+TXN-100030,USR-2049,2024-08-02 03:39:40,240.45,Online,Gold,Failed,New York
+TXN-100031,USR-2311,2024-04-13 09:49:36,149.94,Online,Silver,Failed,Chicago
+TXN-100032,USR-2308,2024-06-23 11:35:05,126.98,Online,Gold,Refunded,Boston
+TXN-100033,USR-2374,2024-11-15 17:46:55,104.24,In-Store,Gold,Completed,Boston
+TXN-100034,USR-2150,2024-05-03 20:55:36,177.85,Mobile App,Silver,Completed,New York
+TXN-100035,USR-2295,2024-07-11 23:51:45,57.32,Online,Bronze,Completed,Boston
+TXN-100036,USR-2025,2024-09-30 10:56:13,226.76,Mobile App,Platinum,Completed,San Francisco
+TXN-100037,USR-2027,2024-04-18 03:18:21,72.51,Mobile App,Silver,Refunded,Seattle
+TXN-100038,USR-2083,2024-12-09 21:15:38,219.69,Mobile App,Bronze,Failed,New York
+TXN-100039,USR-2045,2024-11-13 05:22:48,189.26,In-Store,Silver,Refunded,Chicago
+TXN-100040,USR-2352,2024-02-22 21:56:21,255.22,Mobile App,Bronze,Completed,Austin
+TXN-100041,USR-2277,2024-11-01 08:51:29,17.09,Mobile App,Bronze,Completed,New York
+TXN-100042,USR-2059,2024-03-10 03:04:57,2511.9,Mobile App,Bronze,Failed,Boston
+TXN-100043,USR-2044,2024-12-07 19:14:16,77.29,Online,Gold,Completed,Chicago
+TXN-100044,USR-2225,2024-01-18 00:42:46,289.97,Online,Platinum,Completed,New York
+TXN-100045,USR-2220,2024-07-06 21:57:59,120.16,Mobile App,Bronze,Failed,Seattle
+TXN-100046,USR-2293,2024-04-23 19:17:22,203.19,Online,Silver,Completed,Seattle
+TXN-100047,USR-2267,2024-03-23 20:27:33,153.42,Mobile App,Gold,Refunded,Chicago
+TXN-100048,USR-2304,2024-02-14 21:09:47,108.47,Mobile App,Bronze,Completed,Seattle
+TXN-100049,USR-2369,2024-03-19 12:29:48,325.11,Mobile App,Bronze,Failed,Chicago
+TXN-100050,USR-2394,2024-02-29 16:51:31,26.9,Mobile App,Platinum,Completed,Chicago
+TXN-100051,USR-2350,2024-03-23 20:25:59,38.02,In-Store,Gold,Completed,Austin
+TXN-100052,USR-2131,2024-05-11 00:45:01,270.92,Online,Platinum,Failed,Seattle
+TXN-100053,USR-2030,2024-06-18 02:25:28,303.78,Online,Platinum,Refunded,Austin
+TXN-100054,USR-2099,2024-04-07 14:56:48,198.56,Mobile App,Silver,Failed,Seattle
+TXN-100055,USR-2155,2024-12-23 17:37:20,121.5,In-Store,Gold,Completed,Austin
+TXN-100056,USR-2070,2024-06-22 00:30:38,30.89,Mobile App,Gold,Failed,Boston
+TXN-100057,USR-2025,2024-05-16 20:58:17,135.64,Online,Gold,Refunded,Austin
+TXN-100058,USR-2081,2024-01-04 18:43:10,204.13,In-Store,Bronze,Completed,Seattle
+TXN-100059,USR-2170,2024-09-28 18:57:18,50.89,Mobile App,Bronze,Completed,Boston
+TXN-100060,USR-2307,2024-02-02 08:44:07,312.98,Online,Platinum,Completed,Seattle
+TXN-100061,USR-2198,2024-02-25 06:33:28,216.34,Mobile App,Gold,Completed,Boston
+TXN-100062,USR-2227,2024-03-06 07:38:42,33.08,In-Store,Bronze,Refunded,Austin
+TXN-100063,USR-2367,2024-11-13 12:19:45,139.27,Mobile App,Bronze,Failed,Boston
+TXN-100064,USR-2090,2024-03-11 18:36:29,314.14,Mobile App,Gold,Completed,Seattle
+TXN-100065,USR-2182,2024-10-21 23:29:13,18.54,In-Store,Bronze,Completed,New York
+TXN-100066,USR-2163,2024-12-27 08:54:06,127.98,Online,Gold,Completed,Boston
+TXN-100067,USR-2351,2024-08-27 20:46:38,101.98,Mobile App,Bronze,Failed,Austin
+TXN-100068,USR-2144,2024-10-24 02:10:36,335.21,Mobile App,Silver,Completed,Chicago
+TXN-100069,USR-2237,2024-10-02 01:48:23,199.5,In-Store,Gold,Failed,Boston
+TXN-100070,USR-2014,2024-01-19 16:44:21,238.25,Online,Platinum,Completed,San Francisco
+TXN-100071,USR-2346,2024-10-07 03:38:04,87.44,Online,Silver,Failed,Boston
+TXN-100072,USR-2296,2024-12-30 03:52:57,16.01,Online,Silver,Completed,Austin
+TXN-100073,USR-2023,2024-04-20 09:02:30,219.88,Online,Bronze,Failed,Seattle
+TXN-100074,USR-2153,2024-09-10 23:10:26,319.8,Mobile App,Silver,Failed,Seattle
+TXN-100075,USR-2183,2024-05-25 04:04:00,269.59,In-Store,Gold,Completed,Chicago
+TXN-100076,USR-2023,2024-06-07 06:42:26,144.95,Mobile App,Bronze,Completed,Boston
+TXN-100077,USR-2009,2024-12-18 22:56:22,206.35,In-Store,Bronze,Refunded,New York
+TXN-100078,USR-2279,2024-01-18 02:56:15,255.24,In-Store,Silver,Refunded,Austin
+TXN-100079,USR-2256,2024-12-11 13:11:46,247.62,Online,Silver,Completed,Seattle
+TXN-100080,USR-2147,2024-05-25 14:57:39,209.65,Online,Bronze,Completed,New York
+TXN-100081,USR-2201,2024-11-24 18:03:26,168.59,Online,Gold,Refunded,San Francisco
+TXN-100082,USR-2004,2024-01-05 07:01:57,68.83,Online,Platinum,Completed,Chicago
+TXN-100083,USR-2194,2024-03-12 07:41:40,100.46,Mobile App,Bronze,Completed,Austin
+TXN-100084,USR-2275,2024-03-13 12:49:26,76.56,In-Store,Silver,Completed,Chicago
+TXN-100085,USR-2113,2024-01-06 21:59:06,125.9,In-Store,Bronze,Completed,Seattle
+TXN-100086,USR-2020,2024-04-04 20:54:14,296.04,Online,Platinum,Refunded,Seattle
+TXN-100087,USR-2129,2024-02-15 07:14:26,19.67,Online,Platinum,Completed,Austin
+TXN-100088,USR-2227,2024-01-03 12:32:23,281.18,Mobile App,Gold,Completed,Austin
+TXN-100089,USR-2171,2024-06-24 05:00:01,201.42,Mobile App,Silver,Failed,New York
+TXN-100090,USR-2087,2024-05-01 01:06:48,261.88,Online,Platinum,Failed,New York
+TXN-100091,USR-2118,2024-03-10 14:05:14,155.39,Online,Silver,Completed,Austin
+TXN-100092,USR-2189,2024-06-28 09:37:39,189.42,Mobile App,Bronze,Completed,Boston
+TXN-100093,USR-2305,2024-02-05 06:38:06,15.37,Mobile App,Silver,Completed,Chicago
+TXN-100094,USR-2365,2024-09-29 00:25:30,17.05,Online,Bronze,Failed,Boston
+TXN-100095,USR-2311,2024-07-22 16:04:08,37.62,Online,Platinum,Completed,Boston
+TXN-100096,USR-2002,2024-10-27 03:02:30,204.46,Online,Platinum,Completed,Chicago
+TXN-100097,USR-2274,2024-10-10 15:10:09,126.33,In-Store,Gold,Completed,Seattle
+TXN-100098,USR-2383,2024-09-30 09:32:52,246.24,In-Store,Bronze,Refunded,Austin
+TXN-100099,USR-2284,2024-10-27 06:03:44,29.89,Mobile App,Silver,Failed,Austin
+TXN-100100,USR-2273,2024-05-25 19:19:59,302.46,In-Store,Silver,Failed,Seattle
+TXN-100101,USR-2297,2024-04-17 05:32:26,316.24,Mobile App,Gold,Refunded,New York
+TXN-100102,USR-2336,2024-10-07 13:05:33,348.47,Mobile App,Silver,Completed,New York
+TXN-100103,USR-2027,2024-07-27 09:58:59,199.65,Online,Silver,Completed,Chicago
+TXN-100104,USR-2339,2024-04-18 06:05:17,34.82,Mobile App,Gold,Completed,Boston
+TXN-100105,USR-2108,2024-10-17 09:44:46,324.73,Online,Bronze,Completed,Austin
+TXN-100106,USR-2184,2024-01-04 23:08:39,216.82,In-Store,Silver,Failed,Boston
+TXN-100107,USR-2321,2024-01-20 16:37:47,57.74,Mobile App,Silver,Completed,Chicago
+TXN-100108,USR-2067,2024-11-26 07:06:30,255.17,Online,Bronze,Completed,Chicago
+TXN-100109,USR-2190,2024-02-20 17:40:44,28.88,In-Store,Bronze,Completed,Austin
+TXN-100110,USR-2171,2024-01-02 02:53:52,151.4,In-Store,Bronze,Completed,San Francisco
+TXN-100111,USR-2366,2024-06-26 10:47:05,92.32,Mobile App,Gold,Failed,Austin
+TXN-100112,USR-2299,2024-10-25 05:23:40,219.72,Online,Bronze,Completed,Boston
+TXN-100113,USR-2082,2024-11-11 17:17:12,45.04,In-Store,Bronze,Failed,Austin
+TXN-100114,USR-2152,2024-03-02 19:07:06,304.84,In-Store,Silver,Refunded,New York
+TXN-100115,USR-2014,2024-07-29 04:27:49,98.06,Mobile App,Bronze,Completed,Seattle
+TXN-100116,USR-2198,2024-11-07 06:08:02,69.34,Online,Bronze,Refunded,Austin
+TXN-100117,USR-2249,2024-08-04 09:17:39,182.86,Mobile App,Platinum,Completed,Austin
+TXN-100118,USR-2235,2024-12-27 02:56:16,143.36,Online,Bronze,Completed,Seattle
+TXN-100119,USR-2262,2024-08-13 17:18:09,136.29,Mobile App,Gold,Refunded,San Francisco
+TXN-100120,USR-2335,2024-03-17 06:05:17,162.73,In-Store,Gold,Completed,Seattle
+TXN-100121,USR-2394,2024-05-13 12:21:15,255.29,Online,Gold,Completed,Boston
+TXN-100122,USR-2309,2024-11-24 18:02:20,71.04,Online,Platinum,Refunded,Chicago
+TXN-100123,USR-2222,2024-04-09 07:32:34,44.63,Online,Platinum,Completed,Boston
+TXN-100124,USR-2070,2024-05-04 11:50:56,330.18,Mobile App,Silver,Completed,New York
+TXN-100125,USR-2347,2024-01-16 06:13:00,299.8,In-Store,Platinum,Failed,Seattle
+TXN-100126,USR-2351,2024-06-07 06:46:15,47.86,Online,Silver,Failed,Boston
+TXN-100127,USR-2159,2024-05-27 16:20:18,235.44,Mobile App,Silver,Completed,Chicago
+TXN-100128,USR-2286,2024-10-06 16:25:41,284.67,Mobile App,Platinum,Completed,Chicago
+TXN-100129,USR-2187,2024-04-05 08:26:10,137.16,Mobile App,Silver,Completed,New York
+TXN-100130,USR-2353,2024-05-22 01:54:59,40.98,In-Store,Platinum,Completed,Austin
+TXN-100131,USR-2014,2024-12-01 09:01:43,343.35,Mobile App,Platinum,Completed,Boston
+TXN-100132,USR-2288,2024-06-04 21:06:04,182.29,In-Store,Gold,Completed,Boston
+TXN-100133,USR-2395,2024-04-03 04:18:06,332.24,Mobile App,Gold,Completed,Seattle
+TXN-100134,USR-2241,2024-08-18 22:30:50,146.66,In-Store,Platinum,Completed,New York
+TXN-100135,USR-2220,2024-03-09 18:32:06,318.49,Mobile App,Gold,Completed,San Francisco
+TXN-100136,USR-2011,2024-05-08 22:50:27,248.74,In-Store,Gold,Failed,Seattle
+TXN-100137,USR-2044,2024-02-25 09:05:06,77.1,Mobile App,Gold,Completed,Seattle
+TXN-100138,USR-2195,2024-02-13 19:45:38,116.2,Online,Bronze,Refunded,Austin
+TXN-100139,USR-2141,2024-08-16 13:13:47,95.27,Online,Gold,Completed,Chicago
+TXN-100140,USR-2197,2024-09-16 07:23:42,327.6,Mobile App,Silver,Completed,Chicago
+TXN-100141,USR-2080,2024-05-03 00:10:59,288.55,Mobile App,Silver,Refunded,Boston
+TXN-100142,USR-2028,2024-10-26 03:54:06,204.8,Mobile App,Silver,Refunded,New York
+TXN-100143,USR-2348,2024-10-10 20:12:29,25.05,Online,Platinum,Completed,Seattle
+TXN-100144,USR-2182,2024-05-23 01:22:01,62.6,In-Store,Platinum,Completed,New York
+TXN-100145,USR-2285,2024-11-12 18:22:00,121.64,In-Store,Gold,Completed,Boston
+TXN-100146,USR-2090,2024-06-27 21:36:45,312.88,Mobile App,Gold,Refunded,Boston
+TXN-100147,USR-2333,2024-09-06 15:28:39,31.28,Online,Bronze,Refunded,Boston
+TXN-100148,USR-2270,2024-11-14 14:16:12,281.87,Online,Silver,Refunded,Austin
+TXN-100149,USR-2236,2024-09-21 20:24:28,59.24,Mobile App,Platinum,Refunded,Chicago
+TXN-100150,USR-2099,2024-01-25 01:22:22,16.14,In-Store,Bronze,Refunded,Boston
+TXN-100151,USR-2358,2024-12-28 02:52:06,288.12,In-Store,Bronze,Completed,New York
+TXN-100152,USR-2188,2024-01-18 17:18:18,232.44,Online,Bronze,Completed,Chicago
+TXN-100153,USR-2247,2024-03-13 08:31:18,259.38,Mobile App,Platinum,Completed,Boston
+TXN-100154,USR-2099,2024-03-29 01:04:57,157.52,In-Store,Bronze,Completed,Chicago
+TXN-100155,USR-2390,2024-02-03 17:27:01,192.24,Mobile App,Silver,Refunded,New York
+TXN-100156,USR-2101,2024-05-16 08:09:27,81.37,In-Store,Silver,Completed,Seattle
+TXN-100157,USR-2397,2024-08-21 09:06:07,73.96,In-Store,Silver,Refunded,Seattle
+TXN-100158,USR-2371,2024-10-06 06:50:16,277.67,Mobile App,Gold,Refunded,Boston
+TXN-100159,USR-2349,2024-02-28 13:20:12,319.7,In-Store,Platinum,Completed,Chicago
+TXN-100160,USR-2358,2024-08-24 02:15:35,78.68,Online,Bronze,Failed,San Francisco
+TXN-100161,USR-2186,2024-10-30 14:05:12,246.55,Online,Gold,Refunded,Chicago
+TXN-100162,USR-2066,2024-05-15 22:18:41,156.78,Online,Platinum,Completed,Austin
+TXN-100163,USR-2046,2024-07-17 15:03:56,199.66,Online,Platinum,Completed,Seattle
+TXN-100164,USR-2254,2024-11-18 05:58:09,271.1,Online,Platinum,Completed,New York
+TXN-100165,USR-2050,2024-02-08 17:59:09,179.62,Mobile App,Silver,Completed,Seattle
+TXN-100166,USR-2347,2024-02-04 19:30:38,226.76,Mobile App,Platinum,Failed,Boston
+TXN-100167,USR-2390,2024-06-05 07:55:07,193.93,Mobile App,Silver,Completed,San Francisco
+TXN-100168,USR-2226,2024-03-25 03:42:21,58.89,In-Store,Silver,Completed,Chicago
+TXN-100169,USR-2082,2024-08-23 21:38:28,20.66,Mobile App,Gold,Failed,Chicago
+TXN-100170,USR-2177,2024-08-07 20:11:15,346.78,Online,Silver,Failed,Chicago
+TXN-100171,USR-2375,2024-11-14 20:46:03,150.68,In-Store,Gold,Completed,Chicago
+TXN-100172,USR-2190,2024-12-14 09:28:26,316.57,In-Store,Platinum,Completed,Chicago
+TXN-100173,USR-2034,2024-09-22 12:18:19,193.08,Mobile App,Gold,Completed,New York
+TXN-100174,USR-2120,2024-11-28 17:41:32,177.66,In-Store,Gold,Completed,New York
+TXN-100175,USR-2334,2024-09-13 07:33:54,123.53,Online,Silver,Failed,Austin
+TXN-100176,USR-2089,2024-04-21 09:23:29,236.47,In-Store,Platinum,Refunded,Chicago
+TXN-100177,USR-2292,2024-05-01 21:06:59,235.05,In-Store,Gold,Refunded,Austin
+TXN-100178,USR-2023,2024-11-06 09:50:59,121.67,Online,Bronze,Completed,San Francisco
+TXN-100179,USR-2044,2024-01-31 02:17:19,342.41,In-Store,Gold,Refunded,San Francisco
+TXN-100180,USR-2219,2024-02-05 11:12:04,20.66,In-Store,Platinum,Completed,Seattle
+TXN-100181,USR-2108,2024-05-18 22:29:48,122.55,Online,Bronze,Failed,Austin
+TXN-100182,USR-2000,2024-03-02 11:25:22,21.08,In-Store,Bronze,Completed,New York
+TXN-100183,USR-2318,2024-02-04 21:02:48,47.19,Online,Gold,Refunded,New York
+TXN-100184,USR-2103,2024-12-17 19:56:39,96.62,In-Store,Platinum,Failed,Austin
+TXN-100185,USR-2272,2024-08-07 23:10:52,231.83,In-Store,Platinum,Failed,Chicago
+TXN-100186,USR-2037,2024-03-30 20:05:52,157.83,Online,Silver,Completed,Chicago
+TXN-100187,USR-2224,2024-05-11 16:49:01,241.11,In-Store,Platinum,Refunded,Boston
+TXN-100188,USR-2278,2024-12-29 11:52:01,133.06,Online,Gold,Refunded,Chicago
+TXN-100189,USR-2059,2024-05-07 16:47:03,45.72,Mobile App,Silver,Failed,New York
+TXN-100190,USR-2262,2024-02-18 10:11:15,228.37,Online,Bronze,Failed,Chicago
+TXN-100191,USR-2061,2024-10-27 19:45:20,38.2,Mobile App,Platinum,Failed,Austin
+TXN-100192,USR-2139,2024-12-23 22:30:05,203.62,Mobile App,Platinum,Completed,New York
+TXN-100193,USR-2364,2024-08-05 23:20:41,15.4,Mobile App,Platinum,Completed,San Francisco
+TXN-100194,USR-2158,2024-06-04 16:47:11,237.9,Mobile App,Platinum,Failed,Seattle
+TXN-100195,USR-2230,2024-11-12 23:40:55,311.41,Online,Platinum,Completed,San Francisco
+TXN-100196,USR-2218,2024-01-09 22:52:30,101.07,Mobile App,Silver,Completed,San Francisco
+TXN-100197,USR-2161,2024-10-14 01:02:56,172.54,Mobile App,Gold,Completed,Seattle
+TXN-100198,USR-2218,2024-01-31 17:03:43,77.47,Online,Gold,Failed,Chicago
+TXN-100199,USR-2291,2024-09-26 19:16:25,89.62,Mobile App,Platinum,Refunded,Boston
+TXN-100200,USR-2004,2024-07-24 10:47:18,138.28,Online,Platinum,Completed,Austin
+TXN-100201,USR-2345,2024-01-31 10:23:50,157.9,Mobile App,Gold,Completed,Seattle
+TXN-100202,USR-2317,2024-08-25 13:40:53,296.57,Mobile App,Gold,Failed,San Francisco
+TXN-100203,USR-2211,2024-10-19 17:10:21,98.08,Mobile App,Gold,Refunded,Boston
+TXN-100204,USR-2113,2024-11-03 11:14:42,252.53,Mobile App,Bronze,Completed,Austin
+TXN-100205,USR-2291,2024-04-04 03:52:22,212.34,In-Store,Gold,Failed,San Francisco
+TXN-100206,USR-2296,2024-04-14 17:13:10,110.5,Mobile App,Gold,Refunded,New York
+TXN-100207,USR-2269,2024-08-18 10:09:08,72.4,Mobile App,Platinum,Failed,Chicago
+TXN-100208,USR-2309,2024-08-11 13:09:45,257.39,In-Store,Gold,Refunded,New York
+TXN-100209,USR-2127,2024-12-13 06:41:57,49.71,In-Store,Platinum,Completed,Chicago
+TXN-100210,USR-2031,2024-01-17 20:04:02,53.57,Mobile App,Gold,Completed,San Francisco
+TXN-100211,USR-2265,2024-10-31 14:50:56,79.56,Mobile App,Gold,Completed,San Francisco
+TXN-100212,USR-2241,2024-01-15 11:35:23,59.19,Online,Bronze,Failed,New York
+TXN-100213,USR-2154,2024-05-28 03:51:04,204.84,Online,Silver,Completed,Boston
+TXN-100214,USR-2312,2024-02-24 22:16:15,204.8,In-Store,Gold,Completed,New York
+TXN-100215,USR-2069,2024-05-09 10:45:11,83.35,Mobile App,Gold,Completed,Seattle
+TXN-100216,USR-2361,2024-05-11 00:37:35,146.19,In-Store,Platinum,Failed,New York
+TXN-100217,USR-2284,2024-08-10 18:56:12,340.24,In-Store,Silver,Refunded,New York
+TXN-100218,USR-2133,2024-09-27 04:58:50,200.1,Mobile App,Platinum,Completed,Austin
+TXN-100219,USR-2113,2024-08-01 21:10:34,39.28,Mobile App,Bronze,Completed,Chicago
+TXN-100220,USR-2151,2024-12-28 06:12:56,78.82,In-Store,Silver,Completed,New York
+TXN-100221,USR-2127,2024-04-12 23:07:36,118.86,Mobile App,Silver,Completed,Boston
+TXN-100222,USR-2055,2024-10-04 08:52:43,115.92,In-Store,Platinum,Completed,Seattle
+TXN-100223,USR-2379,2024-01-11 21:10:08,276.78,Online,Gold,Refunded,Boston
+TXN-100224,USR-2362,2024-10-19 12:55:20,205.64,In-Store,Bronze,Completed,Chicago
+TXN-100225,USR-2334,2024-06-19 03:53:34,231.62,Mobile App,Bronze,Completed,Austin
+TXN-100226,USR-2134,2024-11-22 19:05:28,347.84,Mobile App,Bronze,Completed,Chicago
+TXN-100227,USR-2116,2024-01-19 05:26:05,280.97,Online,Silver,Failed,Seattle
+TXN-100228,USR-2312,2024-06-23 03:54:35,156.41,Mobile App,Silver,Completed,Chicago
+TXN-100229,USR-2102,2024-11-04 01:13:59,189.31,Online,Bronze,Completed,Chicago
+TXN-100230,USR-2008,2024-02-11 20:50:07,125.61,Online,Silver,Completed,New York
+TXN-100231,USR-2117,2024-06-30 22:14:00,88.52,Mobile App,Bronze,Completed,Boston
+TXN-100232,USR-2354,2024-06-26 04:58:14,239.56,Mobile App,Bronze,Completed,Austin
+TXN-100233,USR-2218,2024-05-14 21:45:19,274.93,Mobile App,Silver,Completed,Boston
+TXN-100234,USR-2029,2024-01-22 18:25:27,108.13,Online,Silver,Completed,Chicago
+TXN-100235,USR-2376,2024-07-08 09:05:57,201.3,Online,Silver,Failed,New York
+TXN-100236,USR-2110,2024-02-21 04:33:29,255.11,Online,Silver,Completed,Seattle
+TXN-100237,USR-2151,2024-08-13 20:13:50,37.81,In-Store,Bronze,Refunded,New York
+TXN-100238,USR-2232,2024-02-21 10:04:59,335.8,Mobile App,Bronze,Completed,San Francisco
+TXN-100239,USR-2029,2024-12-21 20:27:31,287.8,Mobile App,Platinum,Refunded,Boston
+TXN-100240,USR-2397,2024-09-04 00:31:49,293.62,In-Store,Platinum,Completed,San Francisco
+TXN-100241,USR-2133,2024-08-21 07:07:05,50.47,Online,Gold,Refunded,New York
+TXN-100242,USR-2197,2024-12-04 19:19:51,229.34,Mobile App,Silver,Completed,Boston
+TXN-100243,USR-2240,2024-01-25 21:21:10,128.73,Online,Silver,Completed,San Francisco
+TXN-100244,USR-2306,2024-09-24 05:29:16,283.89,Mobile App,Platinum,Completed,Austin
+TXN-100245,USR-2388,2024-07-15 22:49:27,109.39,In-Store,Silver,Failed,Chicago
+TXN-100246,USR-2248,2024-10-25 19:31:23,225.11,Online,Silver,Completed,New York
+TXN-100247,USR-2066,2024-07-25 04:29:39,43.79,Mobile App,Bronze,Completed,Chicago
+TXN-100248,USR-2356,2024-11-09 12:58:36,344.14,In-Store,Bronze,Completed,Boston
+TXN-100249,USR-2037,2024-07-07 06:01:22,301.44,Mobile App,Bronze,Refunded,Boston
+TXN-100250,USR-2115,2024-08-28 13:28:19,65.6,In-Store,Gold,Failed,Boston
+TXN-100251,USR-2181,2024-12-14 12:22:23,215.39,Online,Platinum,Completed,New York
+TXN-100252,USR-2088,2024-05-30 14:39:18,62.61,In-Store,Gold,Completed,Chicago
+TXN-100253,USR-2112,2024-05-20 02:07:19,167.23,Mobile App,Silver,Failed,Chicago
+TXN-100254,USR-2057,2024-09-23 01:35:14,74.01,Mobile App,Platinum,Refunded,Chicago
+TXN-100255,USR-2099,2024-03-19 14:06:03,246.94,Mobile App,Gold,Completed,San Francisco
+TXN-100256,USR-2226,2024-07-12 19:54:34,117.09,In-Store,Gold,Completed,New York
+TXN-100257,USR-2138,2024-11-30 01:28:18,21.97,Mobile App,Platinum,Refunded,Seattle
+TXN-100258,USR-2350,2024-05-01 15:26:19,38.91,Online,Platinum,Completed,Austin
+TXN-100259,USR-2131,2024-06-14 21:13:15,250.17,In-Store,Silver,Failed,Chicago
+TXN-100260,USR-2306,2024-06-24 16:12:45,153.73,Mobile App,Platinum,Completed,San Francisco
+TXN-100261,USR-2087,2024-01-07 19:27:19,320.54,Mobile App,Bronze,Completed,Austin
+TXN-100262,USR-2178,2024-02-21 23:18:15,43.04,Online,Gold,Failed,Seattle
+TXN-100263,USR-2371,2024-01-28 16:53:54,65.55,Mobile App,Platinum,Completed,Chicago
+TXN-100264,USR-2021,2024-09-15 04:45:46,213.12,In-Store,Platinum,Completed,Chicago
+TXN-100265,USR-2223,2024-02-29 20:57:44,170.2,In-Store,Platinum,Completed,Chicago
+TXN-100266,USR-2318,2024-01-17 14:24:57,237.47,Mobile App,Platinum,Completed,New York
+TXN-100267,USR-2171,2024-09-16 17:53:02,223.87,In-Store,Gold,Completed,New York
+TXN-100268,USR-2099,2024-07-28 01:24:38,257.49,Online,Bronze,Completed,San Francisco
+TXN-100269,USR-2293,2024-11-28 06:12:11,300.31,Online,Bronze,Failed,Boston
+TXN-100270,USR-2042,2024-11-17 21:18:30,299.92,Online,Bronze,Completed,San Francisco
+TXN-100271,USR-2383,2024-02-13 17:59:58,186.31,In-Store,Gold,Completed,Seattle
+TXN-100272,USR-2078,2024-06-04 21:54:36,197.05,Mobile App,Bronze,Refunded,New York
+TXN-100273,USR-2390,2024-08-04 00:49:51,51.76,In-Store,Bronze,Failed,Austin
+TXN-100274,USR-2158,2024-09-18 15:31:09,266.28,Online,Bronze,Completed,Austin
+TXN-100275,USR-2090,2024-07-12 08:05:36,325.9,Mobile App,Platinum,Failed,Chicago
+TXN-100276,USR-2160,2024-05-30 13:46:56,124.64,In-Store,Platinum,Failed,San Francisco
+TXN-100277,USR-2204,2024-06-18 01:42:14,274.65,In-Store,Silver,Completed,Chicago
+TXN-100278,USR-2151,2024-12-27 05:44:17,52.45,Mobile App,Silver,Completed,Chicago
+TXN-100279,USR-2038,2024-01-25 20:11:10,76.31,Online,Gold,Completed,Chicago
+TXN-100280,USR-2313,2024-02-13 19:04:22,193.19,Mobile App,Platinum,Completed,Seattle
+TXN-100281,USR-2290,2024-06-22 09:48:27,45.17,Online,Platinum,Completed,Seattle
+TXN-100282,USR-2312,2024-09-25 05:22:05,342.22,In-Store,Bronze,Failed,Boston
+TXN-100283,USR-2082,2024-08-01 10:12:10,248.93,Online,Bronze,Failed,Chicago
+TXN-100284,USR-2221,2024-10-16 09:04:41,152.29,Online,Bronze,Refunded,New York
+TXN-100285,USR-2002,2024-07-28 10:05:37,328.64,Mobile App,Silver,Completed,Seattle
+TXN-100286,USR-2202,2024-09-02 08:52:48,5533.92,Online,Gold,Completed,Chicago
+TXN-100287,USR-2138,2024-08-01 12:49:04,311.91,In-Store,Bronze,Completed,San Francisco
+TXN-100288,USR-2283,2024-08-27 05:01:06,324.84,Online,Bronze,Completed,New York
+TXN-100289,USR-2230,2024-11-15 11:30:48,193.88,Mobile App,Platinum,Refunded,Chicago
+TXN-100290,USR-2116,2024-03-21 07:36:02,297.69,In-Store,Platinum,Completed,Boston
+TXN-100291,USR-2104,2024-10-17 02:23:38,287.88,Online,Gold,Completed,Boston
+TXN-100292,USR-2058,2024-10-25 05:56:23,320.87,Mobile App,Silver,Failed,Austin
+TXN-100293,USR-2232,2024-10-28 17:53:56,98.02,Online,Bronze,Completed,New York
+TXN-100294,USR-2097,2024-03-19 02:37:17,237.38,Online,Silver,Completed,New York
+TXN-100295,USR-2344,2024-03-27 22:01:14,299.46,Mobile App,Silver,Failed,Austin
+TXN-100296,USR-2377,2024-07-04 04:45:26,258.99,Mobile App,Bronze,Failed,Austin
+TXN-100297,USR-2246,2024-06-13 01:54:36,144.19,In-Store,Gold,Refunded,Seattle
+TXN-100298,USR-2085,2024-07-21 23:25:12,227.66,Online,Gold,Completed,Chicago
+TXN-100299,USR-2394,2024-06-21 15:55:21,223.09,Mobile App,Bronze,Completed,Austin
+TXN-100300,USR-2257,2024-08-13 01:50:52,133.04,In-Store,Silver,Completed,Seattle
+TXN-100301,USR-2354,2024-10-12 05:19:48,132.23,In-Store,Bronze,Completed,Boston
+TXN-100302,USR-2374,2024-09-27 06:32:54,250.0,Mobile App,Platinum,Completed,Chicago
+TXN-100303,USR-2313,2024-05-05 16:50:56,207.54,Mobile App,Silver,Completed,San Francisco
+TXN-100304,USR-2315,2024-03-04 02:40:51,213.71,Mobile App,Gold,Failed,Chicago
+TXN-100305,USR-2308,2024-01-04 12:11:19,239.84,Mobile App,Gold,Completed,Chicago
+TXN-100306,USR-2296,2024-07-03 12:59:38,22.53,Online,Platinum,Failed,Austin
+TXN-100307,USR-2302,2024-08-28 07:02:11,36.08,Mobile App,Platinum,Completed,New York
+TXN-100308,USR-2287,2024-04-29 05:23:13,200.34,In-Store,Platinum,Completed,San Francisco
+TXN-100309,USR-2286,2024-04-20 09:11:03,244.67,Mobile App,Gold,Completed,New York
+TXN-100310,USR-2260,2024-11-24 22:25:29,283.91,Mobile App,Bronze,Completed,Austin
+TXN-100311,USR-2236,2024-09-01 15:13:18,111.81,Mobile App,Silver,Completed,Austin
+TXN-100312,USR-2375,2024-05-27 21:30:20,194.71,Mobile App,Bronze,Failed,San Francisco
+TXN-100313,USR-2148,2024-09-14 10:30:06,18.31,In-Store,Platinum,Completed,New York
+TXN-100314,USR-2167,2024-01-13 04:39:36,54.62,Online,Platinum,Completed,Chicago
+TXN-100315,USR-2234,2024-08-21 17:27:20,147.9,Online,Bronze,Completed,Seattle
+TXN-100316,USR-2091,2024-07-20 23:31:45,194.1,Online,Silver,Completed,New York
+TXN-100317,USR-2284,2024-09-15 13:00:37,207.0,Online,Gold,Failed,Austin
+TXN-100318,USR-2156,2024-10-13 04:20:37,199.61,Mobile App,Gold,Failed,Boston
+TXN-100319,USR-2054,2024-04-01 20:55:17,131.46,Online,Silver,Failed,Austin
+TXN-100320,USR-2189,2024-09-20 22:51:46,30.83,Mobile App,Platinum,Completed,Boston
+TXN-100321,USR-2206,2024-08-19 15:13:32,213.38,Mobile App,Silver,Completed,New York
+TXN-100322,USR-2183,2024-10-24 23:19:36,113.08,In-Store,Silver,Refunded,Austin
+TXN-100323,USR-2277,2024-07-14 05:04:16,159.72,Mobile App,Bronze,Completed,Boston
+TXN-100324,USR-2060,2024-09-06 14:45:43,173.15,Online,Bronze,Failed,New York
+TXN-100325,USR-2323,2024-02-17 17:16:49,158.29,Online,Silver,Completed,San Francisco
+TXN-100326,USR-2151,2024-08-21 13:56:53,333.15,In-Store,Bronze,Completed,Austin
+TXN-100327,USR-2247,2024-08-04 22:46:21,237.86,Mobile App,Gold,Completed,Chicago
+TXN-100328,USR-2154,2024-02-18 22:50:02,141.57,Online,Gold,Completed,San Francisco
+TXN-100329,USR-2312,2024-05-02 11:59:12,161.12,Mobile App,Silver,Failed,Chicago
+TXN-100330,USR-2092,2024-03-24 16:11:05,219.01,In-Store,Gold,Completed,Austin
+TXN-100331,USR-2015,2024-05-30 23:51:23,182.13,Mobile App,Gold,Completed,Boston
+TXN-100332,USR-2166,2024-05-06 16:56:28,215.09,Online,Bronze,Completed,Chicago
+TXN-100333,USR-2273,2024-02-01 18:45:49,119.7,Online,Gold,Completed,San Francisco
+TXN-100334,USR-2373,2024-11-17 21:54:10,88.08,In-Store,Bronze,Completed,New York
+TXN-100335,USR-2379,2024-02-05 11:57:08,147.12,Online,Platinum,Completed,Chicago
+TXN-100336,USR-2398,2024-03-01 23:50:22,227.16,Mobile App,Gold,Completed,Seattle
+TXN-100337,USR-2328,2024-08-03 19:21:36,260.05,Mobile App,Gold,Failed,Seattle
+TXN-100338,USR-2166,2024-03-07 03:24:54,75.62,In-Store,Gold,Completed,Chicago
+TXN-100339,USR-2364,2024-07-14 02:18:26,48.97,Mobile App,Platinum,Completed,San Francisco
+TXN-100340,USR-2314,2024-12-21 19:56:50,165.29,Online,Bronze,Completed,San Francisco
+TXN-100341,USR-2157,2024-04-29 07:50:11,46.07,Mobile App,Platinum,Failed,Chicago
+TXN-100342,USR-2391,2024-02-24 19:34:36,228.94,Mobile App,Platinum,Completed,Seattle
+TXN-100343,USR-2374,2024-06-28 03:06:23,52.57,Online,Gold,Completed,Seattle
+TXN-100344,USR-2153,2024-11-25 02:23:26,168.92,In-Store,Silver,Failed,New York
+TXN-100345,USR-2170,2024-03-27 07:28:42,178.59,Online,Bronze,Completed,Seattle
+TXN-100346,USR-2111,2024-09-24 08:10:28,42.85,Online,Silver,Refunded,Boston
+TXN-100347,USR-2266,2024-01-15 12:54:55,343.44,In-Store,Platinum,Failed,Seattle
+TXN-100348,USR-2273,2024-05-16 22:42:57,287.05,Online,Platinum,Completed,Seattle
+TXN-100349,USR-2243,2024-06-17 20:34:57,18.23,Online,Gold,Completed,Boston
+TXN-100350,USR-2032,2024-04-28 17:36:21,75.82,Mobile App,Gold,Completed,Boston
+TXN-100351,USR-2108,2024-11-08 22:23:09,259.19,In-Store,Bronze,Completed,New York
+TXN-100352,USR-2262,2024-09-23 05:52:25,304.26,Mobile App,Silver,Failed,San Francisco
+TXN-100353,USR-2142,2024-06-20 22:11:54,181.35,In-Store,Platinum,Refunded,Chicago
+TXN-100354,USR-2303,2024-04-30 13:03:35,212.26,Online,Silver,Refunded,Austin
+TXN-100355,USR-2069,2024-05-26 01:13:55,217.54,In-Store,Platinum,Failed,San Francisco
+TXN-100356,USR-2174,2024-11-02 22:05:54,219.21,Online,Bronze,Completed,New York
+TXN-100357,USR-2024,2024-03-29 11:56:57,214.52,In-Store,Bronze,Failed,Seattle
+TXN-100358,USR-2119,2024-07-28 19:59:06,69.85,In-Store,Platinum,Completed,Boston
+TXN-100359,USR-2267,2024-04-24 11:49:10,318.04,Mobile App,Gold,Completed,Boston
+TXN-100360,USR-2263,2024-12-15 21:24:24,114.68,In-Store,Platinum,Failed,Seattle
+TXN-100361,USR-2189,2024-05-24 01:22:01,72.18,Mobile App,Gold,Refunded,Boston
+TXN-100362,USR-2363,2024-07-20 07:01:29,131.76,In-Store,Bronze,Failed,Seattle
+TXN-100363,USR-2026,2024-08-14 17:28:31,63.06,Mobile App,Bronze,Completed,Chicago
+TXN-100364,USR-2153,2024-12-18 08:41:07,196.05,Mobile App,Bronze,Failed,Austin
+TXN-100365,USR-2007,2024-12-21 16:50:41,266.46,Mobile App,Gold,Completed,New York
+TXN-100366,USR-2136,2024-03-03 02:09:07,157.53,In-Store,Platinum,Completed,Seattle
+TXN-100367,USR-2053,2024-01-12 12:41:00,76.05,Online,Gold,Completed,Austin
+TXN-100368,USR-2274,2024-08-24 19:19:29,274.75,Mobile App,Bronze,Completed,San Francisco
+TXN-100369,USR-2172,2024-10-13 13:37:09,18.8,In-Store,Silver,Failed,New York
+TXN-100370,USR-2227,2024-02-27 09:39:38,208.33,In-Store,Platinum,Refunded,Austin
+TXN-100371,USR-2299,2024-02-04 17:33:01,89.04,In-Store,Gold,Completed,Boston
+TXN-100372,USR-2258,2024-06-29 11:07:34,266.54,In-Store,Bronze,Failed,Boston
+TXN-100373,USR-2163,2024-10-16 18:25:28,57.39,In-Store,Bronze,Completed,New York
+TXN-100374,USR-2294,2024-04-06 13:18:15,278.73,In-Store,Silver,Completed,Seattle
+TXN-100375,USR-2242,2024-05-15 18:09:05,60.02,Online,Silver,Completed,Boston
+TXN-100376,USR-2218,2024-05-07 10:01:16,207.28,In-Store,Bronze,Completed,Seattle
+TXN-100377,USR-2367,2024-12-07 11:51:10,29.31,Online,Gold,Completed,Chicago
+TXN-100378,USR-2365,2024-05-13 07:19:53,84.21,In-Store,Platinum,Refunded,Chicago
+TXN-100379,USR-2194,2024-03-25 06:53:37,61.85,In-Store,Gold,Refunded,Seattle
+TXN-100380,USR-2368,2024-05-17 04:20:27,149.32,Online,Bronze,Failed,Boston
+TXN-100381,USR-2003,2024-10-18 18:23:50,197.43,Mobile App,Bronze,Completed,San Francisco
+TXN-100382,USR-2324,2024-09-09 16:36:17,165.87,Mobile App,Platinum,Completed,Austin
+TXN-100383,USR-2122,2024-05-14 15:38:23,178.26,Online,Bronze,Failed,Austin
+TXN-100384,USR-2148,2024-01-17 12:56:33,146.62,In-Store,Silver,Completed,Seattle
+TXN-100385,USR-2122,2024-11-28 03:36:14,177.86,Online,Platinum,Refunded,Boston
+TXN-100386,USR-2193,2024-04-24 13:27:43,16.57,Online,Bronze,Refunded,Austin
+TXN-100387,USR-2130,2024-06-09 02:03:47,38.01,Online,Bronze,Completed,New York
+TXN-100388,USR-2319,2024-12-12 06:43:16,336.23,Online,Gold,Refunded,Seattle
+TXN-100389,USR-2325,2024-05-24 23:27:16,152.21,Online,Bronze,Completed,Chicago
+TXN-100390,USR-2342,2024-03-24 02:33:40,198.2,Online,Gold,Failed,Chicago
+TXN-100391,USR-2249,2024-11-28 21:49:24,84.86,In-Store,Bronze,Refunded,San Francisco
+TXN-100392,USR-2324,2024-07-24 09:24:43,241.6,In-Store,Silver,Completed,Seattle
+TXN-100393,USR-2162,2024-08-11 08:37:31,325.4,Online,Platinum,Completed,Austin
+TXN-100394,USR-2205,2024-09-13 00:53:39,247.88,In-Store,Bronze,Completed,Seattle
+TXN-100395,USR-2088,2024-04-18 01:11:41,184.39,In-Store,Platinum,Completed,San Francisco
+TXN-100396,USR-2163,2024-11-18 18:57:19,52.48,Mobile App,Platinum,Completed,Chicago
+TXN-100397,USR-2251,2024-01-09 06:16:42,166.93,In-Store,Platinum,Completed,Seattle
+TXN-100398,USR-2286,2024-11-21 21:23:10,279.26,Mobile App,Bronze,Completed,Chicago
+TXN-100399,USR-2156,2024-12-15 23:17:17,212.87,Online,Platinum,Completed,Chicago
+TXN-100400,USR-2280,2024-07-17 19:53:58,163.47,Online,Silver,Refunded,Chicago
+TXN-100401,USR-2207,2024-11-18 02:34:09,269.93,Mobile App,Bronze,Completed,Chicago
+TXN-100402,USR-2367,2024-02-13 18:35:57,217.69,Mobile App,Silver,Completed,Seattle
+TXN-100403,USR-2326,2024-02-19 14:24:07,339.72,Mobile App,Silver,Refunded,San Francisco
+TXN-100404,USR-2135,2024-01-27 08:07:44,339.91,In-Store,Silver,Completed,Chicago
+TXN-100405,USR-2043,2024-06-23 20:15:49,26.67,Mobile App,Silver,Failed,New York
+TXN-100406,USR-2137,2024-09-25 00:34:58,37.21,Mobile App,Gold,Completed,New York
+TXN-100407,USR-2289,2024-10-30 05:25:33,68.45,Online,Bronze,Completed,New York
+TXN-100408,USR-2318,2024-09-03 08:01:40,254.39,Online,Silver,Refunded,San Francisco
+TXN-100409,USR-2278,2024-08-04 17:07:55,24.43,Mobile App,Silver,Refunded,Boston
+TXN-100410,USR-2199,2024-03-20 11:48:45,304.96,Online,Silver,Completed,San Francisco
+TXN-100411,USR-2040,2024-03-13 01:11:31,297.06,Mobile App,Bronze,Refunded,San Francisco
+TXN-100412,USR-2355,2024-07-26 05:13:38,72.75,In-Store,Bronze,Completed,New York
+TXN-100413,USR-2098,2024-09-24 00:21:30,143.16,Mobile App,Silver,Completed,New York
+TXN-100414,USR-2243,2024-09-26 16:49:22,65.02,In-Store,Silver,Completed,New York
+TXN-100415,USR-2077,2024-11-03 17:54:46,25.65,Online,Platinum,Completed,Austin
+TXN-100416,USR-2369,2024-06-07 22:40:27,38.48,In-Store,Bronze,Completed,New York
+TXN-100417,USR-2173,2024-01-24 06:36:40,174.39,Online,Platinum,Refunded,Chicago
+TXN-100418,USR-2069,2024-01-05 18:52:13,335.03,Online,Platinum,Completed,Chicago
+TXN-100419,USR-2315,2024-01-14 10:33:47,44.97,In-Store,Platinum,Refunded,Chicago
+TXN-100420,USR-2082,2024-05-27 20:08:44,51.57,In-Store,Bronze,Completed,Boston
+TXN-100421,USR-2260,2024-07-11 11:27:35,311.34,Online,Silver,Refunded,New York
+TXN-100422,USR-2012,2024-10-27 09:18:00,120.93,Mobile App,Platinum,Completed,New York
+TXN-100423,USR-2253,2024-01-27 13:33:32,205.78,Mobile App,Bronze,Completed,Austin
+TXN-100424,USR-2131,2024-02-26 04:41:57,97.03,Online,Gold,Completed,San Francisco
+TXN-100425,USR-2067,2024-06-03 07:12:38,135.78,Online,Silver,Completed,San Francisco
+TXN-100426,USR-2092,2024-02-01 22:55:31,320.31,Online,Bronze,Completed,Seattle
+TXN-100427,USR-2139,2024-11-23 05:19:19,263.54,Mobile App,Silver,Completed,Austin
+TXN-100428,USR-2315,2024-09-06 03:42:19,84.76,In-Store,Gold,Completed,San Francisco
+TXN-100429,USR-2048,2024-01-31 15:25:38,324.19,In-Store,Platinum,Completed,Seattle
+TXN-100430,USR-2153,2024-02-22 00:22:44,23.08,Mobile App,Gold,Failed,Boston
+TXN-100431,USR-2183,2024-01-15 09:22:52,195.92,Online,Bronze,Failed,New York
+TXN-100432,USR-2294,2024-08-13 19:26:02,122.09,Online,Silver,Completed,Austin
+TXN-100433,USR-2276,2024-10-11 11:27:30,347.78,In-Store,Platinum,Refunded,San Francisco
+TXN-100434,USR-2245,2024-07-18 11:59:08,158.37,In-Store,Platinum,Failed,Chicago
+TXN-100435,USR-2109,2024-01-04 18:08:45,142.09,In-Store,Gold,Refunded,San Francisco
+TXN-100436,USR-2233,2024-06-19 05:27:25,22.92,In-Store,Bronze,Completed,Seattle
+TXN-100437,USR-2056,2024-11-24 16:44:50,25.9,In-Store,Silver,Failed,New York
+TXN-100438,USR-2223,2024-10-13 05:07:26,29.61,In-Store,Silver,Completed,Austin
+TXN-100439,USR-2311,2024-03-30 12:03:15,294.26,Mobile App,Gold,Completed,Seattle
+TXN-100440,USR-2223,2024-07-14 19:12:07,165.43,Online,Bronze,Completed,Chicago
+TXN-100441,USR-2293,2024-03-13 19:32:56,152.42,Online,Bronze,Failed,Chicago
+TXN-100442,USR-2033,2024-09-23 12:57:31,81.77,In-Store,Silver,Completed,New York
+TXN-100443,USR-2183,2024-03-25 14:04:49,15.5,Online,Bronze,Completed,New York
+TXN-100444,USR-2009,2024-04-23 06:45:19,188.86,In-Store,Platinum,Failed,Austin
+TXN-100445,USR-2122,2024-07-19 10:56:27,940.68,In-Store,Bronze,Failed,New York
+TXN-100446,USR-2129,2024-08-13 02:41:00,2719.26,Online,Platinum,Completed,Seattle
+TXN-100447,USR-2385,2024-07-11 00:48:51,289.83,Online,Platinum,Completed,Boston
+TXN-100448,USR-2297,2024-06-27 13:56:12,331.6,In-Store,Bronze,Failed,Austin
+TXN-100449,USR-2004,2024-07-30 00:10:17,281.38,Online,Platinum,Failed,Austin
+TXN-100450,USR-2132,2024-12-23 19:41:29,97.06,In-Store,Gold,Refunded,Boston
+TXN-100451,USR-2112,2024-10-07 18:57:54,160.58,Online,Platinum,Completed,New York
+TXN-100452,USR-2049,2024-09-14 03:42:41,310.6,In-Store,Gold,Failed,Boston
+TXN-100453,USR-2132,2024-11-08 13:48:01,182.92,Mobile App,Silver,Completed,New York
+TXN-100454,USR-2096,2024-01-27 13:39:39,284.65,Mobile App,Silver,Completed,San Francisco
+TXN-100455,USR-2390,2024-06-22 09:28:25,108.04,Mobile App,Platinum,Completed,Seattle
+TXN-100456,USR-2310,2024-09-30 10:15:19,98.88,Mobile App,Platinum,Failed,Austin
+TXN-100457,USR-2226,2024-08-01 19:22:17,254.9,Online,Gold,Completed,Boston
+TXN-100458,USR-2369,2024-07-28 08:32:30,286.39,Online,Silver,Completed,Chicago
+TXN-100459,USR-2334,2024-10-24 21:29:52,186.97,Mobile App,Bronze,Completed,Chicago
+TXN-100460,USR-2200,2024-12-10 13:42:00,26.28,Online,Platinum,Completed,San Francisco
+TXN-100461,USR-2352,2024-11-02 16:14:42,318.12,Mobile App,Silver,Completed,Austin
+TXN-100462,USR-2159,2024-06-25 11:37:48,333.6,Online,Bronze,Completed,San Francisco
+TXN-100463,USR-2044,2024-08-05 11:42:21,222.62,Online,Gold,Completed,New York
+TXN-100464,USR-2281,2024-09-01 00:34:11,245.02,Online,Gold,Completed,San Francisco
+TXN-100465,USR-2289,2024-06-03 09:44:23,111.1,Online,Bronze,Completed,New York
+TXN-100466,USR-2237,2024-06-14 14:59:36,72.92,Mobile App,Bronze,Failed,New York
+TXN-100467,USR-2043,2024-06-26 23:29:26,203.12,Online,Bronze,Completed,New York
+TXN-100468,USR-2370,2024-08-08 12:15:49,82.17,In-Store,Platinum,Completed,New York
+TXN-100469,USR-2179,2024-04-12 17:14:37,56.91,In-Store,Gold,Completed,New York
+TXN-100470,USR-2254,2024-11-12 11:23:16,160.8,In-Store,Gold,Refunded,San Francisco
+TXN-100471,USR-2195,2024-03-10 00:19:28,340.17,Online,Platinum,Completed,Austin
+TXN-100472,USR-2112,2024-02-11 13:58:24,143.24,In-Store,Bronze,Completed,San Francisco
+TXN-100473,USR-2121,2024-11-06 03:01:17,137.59,In-Store,Silver,Completed,Boston
+TXN-100474,USR-2158,2024-05-15 19:38:54,298.19,In-Store,Platinum,Refunded,New York
+TXN-100475,USR-2251,2024-05-03 10:34:46,194.14,Online,Silver,Refunded,Austin
+TXN-100476,USR-2342,2024-07-16 19:50:23,147.07,Mobile App,Platinum,Completed,Boston
+TXN-100477,USR-2198,2024-02-29 06:44:00,327.18,Online,Gold,Completed,New York
+TXN-100478,USR-2318,2024-07-30 23:00:57,311.1,Mobile App,Gold,Refunded,Seattle
+TXN-100479,USR-2150,2024-03-02 23:59:13,171.47,In-Store,Bronze,Refunded,Boston
+TXN-100480,USR-2106,2024-12-28 04:55:20,20.04,Online,Gold,Completed,Seattle
+TXN-100481,USR-2289,2024-02-18 18:14:55,347.8,Online,Gold,Refunded,San Francisco
+TXN-100482,USR-2107,2024-12-07 06:07:31,32.97,In-Store,Platinum,Completed,Seattle
+TXN-100483,USR-2078,2024-09-04 11:07:04,65.52,Mobile App,Gold,Completed,Seattle
+TXN-100484,USR-2377,2024-11-01 02:49:57,69.82,Online,Bronze,Completed,Austin
+TXN-100485,USR-2337,2024-02-04 03:40:24,283.34,Online,Bronze,Completed,Boston
+TXN-100486,USR-2363,2024-08-01 18:23:27,180.17,Online,Silver,Failed,Austin
+TXN-100487,USR-2127,2024-04-29 02:51:56,302.15,Online,Gold,Completed,Boston
+TXN-100488,USR-2300,2024-11-09 03:10:55,182.65,Online,Bronze,Completed,Seattle
+TXN-100489,USR-2264,2024-01-10 00:13:52,211.54,Mobile App,Platinum,Completed,San Francisco
+TXN-100490,USR-2396,2024-02-09 03:07:07,131.35,Online,Silver,Completed,New York
+TXN-100491,USR-2082,2024-04-18 08:09:02,119.19,Online,Silver,Completed,Chicago
+TXN-100492,USR-2015,2024-08-25 09:44:10,252.26,In-Store,Platinum,Completed,New York
+TXN-100493,USR-2122,2024-09-06 06:34:08,62.66,In-Store,Platinum,Refunded,New York
+TXN-100494,USR-2029,2024-03-19 07:27:44,69.66,Online,Platinum,Completed,Seattle
+TXN-100495,USR-2303,2024-02-01 03:20:58,217.47,Online,Gold,Failed,New York
+TXN-100496,USR-2006,2024-11-11 20:25:30,114.77,Online,Silver,Completed,New York
+TXN-100497,USR-2384,2024-06-30 05:21:04,265.43,In-Store,Platinum,Refunded,New York
+TXN-100498,USR-2399,2024-12-09 08:27:57,311.35,Online,Gold,Completed,Boston
+TXN-100499,USR-2366,2024-10-07 07:16:37,342.55,In-Store,Gold,Failed,New York
+TXN-100500,USR-2297,2024-11-15 00:42:27,298.21,In-Store,Gold,Completed,San Francisco
+TXN-100501,USR-2004,2024-05-12 07:47:51,40.81,Online,Gold,Completed,Seattle
+TXN-100502,USR-2084,2024-08-04 17:58:41,22.58,In-Store,Platinum,Completed,Seattle
+TXN-100503,USR-2381,2024-08-20 12:42:04,173.01,Online,Silver,Completed,Austin
+TXN-100504,USR-2057,2024-09-25 01:41:02,50.44,In-Store,Bronze,Refunded,Seattle
+TXN-100505,USR-2240,2024-08-19 08:31:49,58.48,In-Store,Platinum,Completed,San Francisco
+TXN-100506,USR-2246,2024-07-07 10:03:44,274.59,Mobile App,Silver,Refunded,New York
+TXN-100507,USR-2229,2024-12-16 15:59:40,202.49,Online,Silver,Refunded,San Francisco
+TXN-100508,USR-2280,2024-05-22 06:30:09,240.7,Mobile App,Platinum,Completed,Seattle
+TXN-100509,USR-2016,2024-12-03 03:31:34,71.86,Mobile App,Silver,Completed,Chicago
+TXN-100510,USR-2109,2024-11-16 02:28:42,337.94,Online,Platinum,Refunded,Seattle
+TXN-100511,USR-2019,2024-08-02 04:13:20,216.83,Mobile App,Platinum,Refunded,San Francisco
+TXN-100512,USR-2203,2024-09-21 22:56:24,21.67,In-Store,Gold,Refunded,New York
+TXN-100513,USR-2223,2024-11-25 23:49:10,246.18,Mobile App,Silver,Failed,New York
+TXN-100514,USR-2164,2024-12-13 10:44:03,261.49,Mobile App,Silver,Completed,Austin
+TXN-100515,USR-2037,2024-03-17 17:59:52,175.91,Mobile App,Bronze,Completed,Boston
+TXN-100516,USR-2267,2024-11-25 12:54:57,314.08,Online,Bronze,Completed,Seattle
+TXN-100517,USR-2275,2024-11-28 03:46:56,208.59,Mobile App,Bronze,Completed,Chicago
+TXN-100518,USR-2012,2024-06-14 02:05:32,115.98,In-Store,Bronze,Completed,New York
+TXN-100519,USR-2161,2024-12-20 00:39:10,30.69,Online,Platinum,Completed,Austin
+TXN-100520,USR-2368,2024-05-30 17:40:41,270.82,In-Store,Gold,Completed,Austin
+TXN-100521,USR-2365,2024-08-26 15:13:26,92.41,Mobile App,Silver,Completed,San Francisco
+TXN-100522,USR-2281,2024-11-14 12:40:54,46.31,Online,Gold,Completed,Austin
+TXN-100523,USR-2215,2024-07-15 08:12:04,272.52,In-Store,Platinum,Completed,New York
+TXN-100524,USR-2163,2024-10-16 02:52:12,97.67,Online,Silver,Refunded,Seattle
+TXN-100525,USR-2394,2024-05-07 23:18:35,318.45,Online,Silver,Completed,Chicago
+TXN-100526,USR-2303,2024-02-08 05:44:09,271.3,Mobile App,Gold,Completed,San Francisco
+TXN-100527,USR-2079,2024-10-23 02:20:12,301.12,In-Store,Platinum,Refunded,Chicago
+TXN-100528,USR-2116,2024-04-23 16:20:12,21.32,Mobile App,Gold,Refunded,San Francisco
+TXN-100529,USR-2216,2024-01-26 02:39:17,171.97,Mobile App,Bronze,Refunded,New York
+TXN-100530,USR-2235,2024-02-17 13:48:40,35.48,Mobile App,Platinum,Completed,San Francisco
+TXN-100531,USR-2386,2024-03-30 06:38:17,193.07,Mobile App,Bronze,Refunded,Chicago
+TXN-100532,USR-2050,2024-07-24 20:40:08,121.55,Online,Silver,Refunded,Austin
+TXN-100533,USR-2151,2024-05-05 22:51:33,296.58,In-Store,Platinum,Completed,Boston
+TXN-100534,USR-2092,2024-05-09 01:32:50,31.69,Mobile App,Platinum,Refunded,Boston
+TXN-100535,USR-2270,2024-03-13 05:03:13,343.72,In-Store,Gold,Refunded,New York
+TXN-100536,USR-2229,2024-06-21 22:40:44,158.58,In-Store,Platinum,Refunded,Boston
+TXN-100537,USR-2105,2024-11-20 05:13:28,175.21,In-Store,Silver,Completed,San Francisco
+TXN-100538,USR-2106,2024-06-11 04:01:29,338.91,In-Store,Silver,Failed,San Francisco
+TXN-100539,USR-2309,2024-10-07 09:51:33,87.99,In-Store,Platinum,Completed,Seattle
+TXN-100540,USR-2026,2024-11-05 15:39:52,315.13,Mobile App,Platinum,Refunded,Seattle
+TXN-100541,USR-2347,2024-10-29 23:43:51,74.08,Mobile App,Silver,Completed,San Francisco
+TXN-100542,USR-2003,2024-11-19 23:42:59,279.05,In-Store,Silver,Completed,Austin
+TXN-100543,USR-2102,2024-12-17 09:23:54,155.07,Mobile App,Platinum,Failed,Austin
+TXN-100544,USR-2131,2024-10-13 13:24:56,120.28,Mobile App,Platinum,Completed,Austin
+TXN-100545,USR-2029,2024-07-13 02:34:49,182.56,In-Store,Gold,Refunded,San Francisco
+TXN-100546,USR-2130,2024-09-30 14:04:39,161.17,Online,Silver,Completed,Seattle
+TXN-100547,USR-2132,2024-11-30 02:42:07,298.1,Mobile App,Silver,Completed,Austin
+TXN-100548,USR-2373,2024-03-09 03:13:49,75.39,In-Store,Silver,Completed,Austin
+TXN-100549,USR-2052,2024-11-18 09:23:37,270.13,Mobile App,Platinum,Completed,Austin
+TXN-100550,USR-2310,2024-03-04 20:08:53,339.52,Online,Gold,Completed,Chicago
+TXN-100551,USR-2315,2024-11-21 02:48:03,139.6,In-Store,Platinum,Failed,Seattle
+TXN-100552,USR-2283,2024-02-10 05:17:56,25.85,Mobile App,Bronze,Completed,Chicago
+TXN-100553,USR-2299,2024-10-17 01:24:05,77.71,Mobile App,Bronze,Completed,New York
+TXN-100554,USR-2136,2024-11-17 21:12:40,242.33,Online,Bronze,Completed,Austin
+TXN-100555,USR-2279,2024-12-09 03:10:18,305.9,Online,Silver,Completed,New York
+TXN-100556,USR-2204,2024-12-10 22:21:55,164.29,Mobile App,Bronze,Completed,New York
+TXN-100557,USR-2149,2024-11-20 07:58:57,81.43,Mobile App,Silver,Failed,San Francisco
+TXN-100558,USR-2143,2024-12-01 03:58:50,208.49,Mobile App,Silver,Refunded,Seattle
+TXN-100559,USR-2142,2024-08-03 14:54:16,160.13,Online,Silver,Refunded,Seattle
+TXN-100560,USR-2016,2024-01-24 15:18:29,268.34,Online,Gold,Refunded,Seattle
+TXN-100561,USR-2373,2024-02-12 05:23:49,288.9,In-Store,Silver,Failed,Boston
+TXN-100562,USR-2309,2024-10-21 10:06:11,57.62,Mobile App,Silver,Completed,Seattle
+TXN-100563,USR-2044,2024-05-30 12:50:58,314.76,Online,Gold,Completed,Boston
+TXN-100564,USR-2024,2024-06-15 16:47:16,341.6,Online,Silver,Completed,Austin
+TXN-100565,USR-2367,2024-11-16 00:49:19,166.61,Online,Platinum,Refunded,Chicago
+TXN-100566,USR-2283,2024-07-09 00:09:32,134.23,Mobile App,Gold,Completed,New York
+TXN-100567,USR-2231,2024-04-27 00:48:36,184.4,Online,Platinum,Completed,Boston
+TXN-100568,USR-2253,2024-01-09 10:15:44,267.44,Online,Bronze,Completed,Seattle
+TXN-100569,USR-2005,2024-03-07 16:53:40,204.29,In-Store,Bronze,Completed,Chicago
+TXN-100570,USR-2095,2024-04-26 05:36:49,317.88,Online,Bronze,Completed,San Francisco
+TXN-100571,USR-2132,2024-03-28 10:44:30,206.76,Online,Silver,Failed,San Francisco
+TXN-100572,USR-2098,2024-03-06 03:45:18,84.11,Online,Gold,Completed,New York
+TXN-100573,USR-2020,2024-11-08 18:30:19,286.21,Mobile App,Gold,Completed,New York
+TXN-100574,USR-2058,2024-05-11 03:04:33,311.39,Mobile App,Gold,Failed,Boston
+TXN-100575,USR-2349,2024-07-14 20:21:26,90.72,In-Store,Gold,Completed,Boston
+TXN-100576,USR-2106,2024-03-15 20:32:33,79.87,Online,Gold,Failed,Chicago
+TXN-100577,USR-2201,2024-11-11 06:57:02,213.35,In-Store,Bronze,Completed,San Francisco
+TXN-100578,USR-2288,2024-02-19 01:26:23,349.94,Mobile App,Gold,Failed,New York
+TXN-100579,USR-2082,2024-10-18 19:09:12,34.27,In-Store,Platinum,Failed,San Francisco
+TXN-100580,USR-2313,2024-02-15 18:56:55,220.95,Online,Silver,Failed,Austin
+TXN-100581,USR-2205,2024-08-16 08:32:23,40.21,Mobile App,Gold,Completed,Chicago
+TXN-100582,USR-2033,2024-12-02 16:41:32,143.62,Mobile App,Bronze,Completed,Seattle
+TXN-100583,USR-2104,2024-02-07 23:27:31,129.54,In-Store,Silver,Refunded,Chicago
+TXN-100584,USR-2202,2024-07-06 01:00:04,40.46,Mobile App,Silver,Refunded,Boston
+TXN-100585,USR-2205,2024-04-16 10:30:45,331.29,Mobile App,Gold,Completed,Chicago
+TXN-100586,USR-2341,2024-05-28 18:42:19,225.9,Online,Silver,Failed,Boston
+TXN-100587,USR-2013,2024-10-24 15:51:19,157.62,Online,Bronze,Failed,New York
+TXN-100588,USR-2292,2024-07-26 00:20:59,68.04,Mobile App,Gold,Failed,Chicago
+TXN-100589,USR-2138,2024-01-25 09:17:17,79.0,Mobile App,Silver,Completed,San Francisco
+TXN-100590,USR-2181,2024-10-06 12:58:43,121.46,Online,Bronze,Completed,Seattle
+TXN-100591,USR-2327,2024-01-20 04:09:21,115.34,In-Store,Platinum,Completed,Austin
+TXN-100592,USR-2302,2024-08-23 03:20:21,228.63,Online,Gold,Refunded,Boston
+TXN-100593,USR-2379,2024-02-06 06:46:39,303.09,In-Store,Silver,Completed,Boston
+TXN-100594,USR-2130,2024-02-12 12:15:12,249.64,In-Store,Silver,Completed,Boston
+TXN-100595,USR-2003,2024-01-17 02:19:02,273.51,Mobile App,Platinum,Completed,Boston
+TXN-100596,USR-2195,2024-04-01 01:29:41,81.42,Online,Platinum,Failed,San Francisco
+TXN-100597,USR-2048,2024-03-05 10:34:18,307.32,Mobile App,Platinum,Completed,Boston
+TXN-100598,USR-2277,2024-12-09 02:04:30,336.61,In-Store,Gold,Completed,Boston
+TXN-100599,USR-2257,2024-11-18 03:53:41,261.31,In-Store,Silver,Completed,San Francisco
+TXN-100600,USR-2358,2024-06-06 02:30:00,253.05,Online,Bronze,Refunded,Boston
+TXN-100601,USR-2260,2024-08-14 23:56:41,148.3,Online,Gold,Completed,San Francisco
+TXN-100602,USR-2110,2024-08-15 10:12:30,261.93,Mobile App,Silver,Completed,Seattle
+TXN-100603,USR-2081,2024-10-20 04:56:31,76.49,Online,Silver,Completed,San Francisco
+TXN-100604,USR-2373,2024-04-26 11:02:39,71.28,Mobile App,Silver,Refunded,Seattle
+TXN-100605,USR-2210,2024-03-11 00:19:56,212.31,In-Store,Bronze,Completed,New York
+TXN-100606,USR-2086,2024-04-21 15:26:50,97.3,In-Store,Silver,Completed,Seattle
+TXN-100607,USR-2005,2024-06-02 04:15:05,217.84,Online,Platinum,Completed,New York
+TXN-100608,USR-2068,2024-11-18 17:53:34,148.5,Mobile App,Bronze,Refunded,Seattle
+TXN-100609,USR-2184,2024-11-20 15:39:17,80.06,Mobile App,Bronze,Refunded,New York
+TXN-100610,USR-2367,2024-10-22 06:07:12,220.87,Online,Silver,Completed,Chicago
+TXN-100611,USR-2189,2024-03-03 06:18:37,195.48,Mobile App,Platinum,Completed,New York
+TXN-100612,USR-2044,2024-09-26 20:15:53,89.43,Online,Platinum,Failed,New York
+TXN-100613,USR-2270,2024-05-04 10:04:20,169.57,Mobile App,Gold,Completed,Austin
+TXN-100614,USR-2056,2024-06-18 07:07:44,293.37,Online,Platinum,Refunded,San Francisco
+TXN-100615,USR-2111,2024-01-06 17:15:01,253.93,In-Store,Gold,Failed,Chicago
+TXN-100616,USR-2237,2024-06-21 16:50:17,81.96,Mobile App,Silver,Completed,Chicago
+TXN-100617,USR-2344,2024-03-17 23:36:47,83.87,Mobile App,Bronze,Completed,New York
+TXN-100618,USR-2329,2024-06-18 01:02:12,101.76,Mobile App,Silver,Failed,Chicago
+TXN-100619,USR-2366,2024-11-13 08:10:44,145.34,Mobile App,Bronze,Completed,Boston
+TXN-100620,USR-2100,2024-12-13 11:45:52,74.86,Mobile App,Gold,Refunded,Austin
+TXN-100621,USR-2215,2024-11-02 19:41:53,156.37,Mobile App,Gold,Completed,Chicago
+TXN-100622,USR-2319,2024-11-10 03:02:49,289.29,Online,Platinum,Completed,San Francisco
+TXN-100623,USR-2174,2024-02-03 14:38:09,186.39,Mobile App,Silver,Completed,Chicago
+TXN-100624,USR-2153,2024-08-05 14:57:05,28.79,Online,Platinum,Completed,San Francisco
+TXN-100625,USR-2136,2024-03-26 01:27:15,41.05,Mobile App,Gold,Completed,Austin
+TXN-100626,USR-2399,2024-05-30 23:08:38,281.7,In-Store,Gold,Completed,Austin
+TXN-100627,USR-2291,2024-10-27 02:11:14,70.45,In-Store,Gold,Completed,Boston
+TXN-100628,USR-2115,2024-08-05 06:05:48,297.09,In-Store,Bronze,Refunded,San Francisco
+TXN-100629,USR-2352,2024-10-12 00:50:13,72.94,In-Store,Gold,Refunded,New York
+TXN-100630,USR-2334,2024-05-11 14:48:36,6174.9,Online,Gold,Completed,Boston
+TXN-100631,USR-2160,2024-02-05 11:37:56,263.54,Mobile App,Gold,Refunded,Chicago
+TXN-100632,USR-2164,2024-01-13 14:56:05,217.14,In-Store,Silver,Failed,Austin
+TXN-100633,USR-2273,2024-04-28 08:14:24,102.72,Mobile App,Platinum,Completed,Boston
+TXN-100634,USR-2048,2024-12-18 01:27:54,89.41,In-Store,Gold,Completed,San Francisco
+TXN-100635,USR-2108,2024-02-01 23:35:54,32.16,In-Store,Platinum,Refunded,Boston
+TXN-100636,USR-2179,2024-06-30 12:03:12,100.9,Online,Platinum,Refunded,Chicago
+TXN-100637,USR-2206,2024-10-30 18:09:09,324.75,Online,Gold,Failed,Boston
+TXN-100638,USR-2152,2024-10-16 22:18:07,189.02,In-Store,Bronze,Completed,New York
+TXN-100639,USR-2076,2024-08-12 00:46:06,174.25,Online,Bronze,Refunded,Seattle
+TXN-100640,USR-2157,2024-11-22 17:05:22,28.74,In-Store,Platinum,Completed,New York
+TXN-100641,USR-2148,2024-06-15 09:01:15,136.72,Online,Gold,Completed,New York
+TXN-100642,USR-2116,2024-08-17 23:08:45,163.81,In-Store,Silver,Completed,Chicago
+TXN-100643,USR-2013,2024-03-22 22:34:21,176.82,Online,Platinum,Refunded,Austin
+TXN-100644,USR-2358,2024-10-12 09:43:23,198.58,Online,Platinum,Completed,Austin
+TXN-100645,USR-2243,2024-08-26 13:46:08,230.19,Online,Platinum,Failed,Seattle
+TXN-100646,USR-2331,2024-10-22 03:02:15,159.35,Mobile App,Bronze,Failed,Austin
+TXN-100647,USR-2241,2024-09-20 23:36:39,206.83,Online,Platinum,Completed,Austin
+TXN-100648,USR-2012,2024-11-25 09:25:44,282.6,Online,Gold,Completed,Seattle
+TXN-100649,USR-2070,2024-01-23 18:57:44,292.53,Mobile App,Platinum,Completed,Boston
+TXN-100650,USR-2391,2024-10-07 21:32:14,197.6,Mobile App,Bronze,Completed,Austin
+TXN-100651,USR-2200,2024-01-28 01:54:48,77.58,Mobile App,Silver,Completed,Seattle
+TXN-100652,USR-2346,2024-08-13 08:00:38,173.98,In-Store,Silver,Completed,Seattle
+TXN-100653,USR-2315,2024-07-27 08:36:53,240.42,Online,Platinum,Completed,New York
+TXN-100654,USR-2287,2024-12-09 03:27:45,155.26,Online,Silver,Completed,Austin
+TXN-100655,USR-2046,2024-07-26 08:14:51,262.08,Mobile App,Gold,Refunded,Seattle
+TXN-100656,USR-2134,2024-01-12 17:32:59,150.75,Online,Silver,Completed,New York
+TXN-100657,USR-2345,2024-09-05 10:44:59,335.81,In-Store,Bronze,Completed,New York
+TXN-100658,USR-2144,2024-06-11 13:08:19,274.65,Mobile App,Bronze,Completed,Austin
+TXN-100659,USR-2306,2024-07-28 04:11:33,36.28,Mobile App,Silver,Completed,New York
+TXN-100660,USR-2188,2024-04-15 11:04:12,348.74,Online,Gold,Completed,Boston
+TXN-100661,USR-2125,2024-09-26 10:06:18,248.62,In-Store,Bronze,Completed,Austin
+TXN-100662,USR-2371,2024-11-30 00:04:58,52.4,Online,Platinum,Failed,Boston
+TXN-100663,USR-2192,2024-05-13 11:53:14,237.21,In-Store,Bronze,Completed,New York
+TXN-100664,USR-2194,2024-10-07 16:10:27,310.63,In-Store,Silver,Completed,Boston
+TXN-100665,USR-2261,2024-06-23 06:49:25,125.07,Online,Bronze,Completed,Austin
+TXN-100666,USR-2027,2024-04-25 20:45:57,342.4,Online,Platinum,Failed,New York
+TXN-100667,USR-2104,2024-07-20 00:12:29,186.91,In-Store,Bronze,Completed,Austin
+TXN-100668,USR-2081,2024-06-10 00:31:48,65.32,In-Store,Silver,Refunded,Boston
+TXN-100669,USR-2394,2024-05-06 16:51:39,294.03,Online,Bronze,Completed,Austin
+TXN-100670,USR-2075,2024-05-11 14:34:54,185.06,In-Store,Silver,Failed,Boston
+TXN-100671,USR-2331,2024-06-11 16:52:54,226.5,In-Store,Bronze,Refunded,Austin
+TXN-100672,USR-2303,2024-05-29 11:19:37,255.94,Online,Silver,Completed,Austin
+TXN-100673,USR-2207,2024-07-24 23:32:06,59.36,Online,Bronze,Refunded,Chicago
+TXN-100674,USR-2319,2024-11-08 10:09:14,167.86,Online,Platinum,Completed,Chicago
+TXN-100675,USR-2344,2024-11-07 21:08:31,109.0,In-Store,Platinum,Completed,Boston
+TXN-100676,USR-2333,2024-07-21 16:39:11,230.04,In-Store,Platinum,Completed,New York
+TXN-100677,USR-2041,2024-11-10 18:28:03,18.67,In-Store,Silver,Completed,San Francisco
+TXN-100678,USR-2083,2024-08-15 09:52:44,87.01,Online,Silver,Completed,Chicago
+TXN-100679,USR-2234,2024-12-19 04:53:59,98.3,Mobile App,Platinum,Completed,Austin
+TXN-100680,USR-2360,2024-10-22 13:27:14,98.73,Mobile App,Bronze,Completed,Chicago
+TXN-100681,USR-2386,2024-11-23 22:57:11,96.16,In-Store,Gold,Completed,New York
+TXN-100682,USR-2180,2024-04-09 08:37:19,89.47,In-Store,Bronze,Completed,Boston
+TXN-100683,USR-2272,2024-04-18 02:42:08,279.57,In-Store,Bronze,Refunded,Chicago
+TXN-100684,USR-2204,2024-07-31 08:23:58,296.53,Online,Bronze,Completed,San Francisco
+TXN-100685,USR-2367,2024-07-20 01:58:23,166.34,Mobile App,Gold,Failed,Boston
+TXN-100686,USR-2204,2024-02-19 09:20:21,66.01,Online,Platinum,Refunded,New York
+TXN-100687,USR-2195,2024-08-30 16:45:51,285.28,In-Store,Platinum,Refunded,San Francisco
+TXN-100688,USR-2299,2024-08-08 04:20:05,58.33,Mobile App,Silver,Completed,Chicago
+TXN-100689,USR-2383,2024-07-22 16:05:13,333.69,Mobile App,Silver,Completed,Chicago
+TXN-100690,USR-2210,2024-06-10 22:16:57,222.66,Mobile App,Bronze,Failed,Austin
+TXN-100691,USR-2291,2024-05-13 21:19:38,151.74,Mobile App,Silver,Failed,Seattle
+TXN-100692,USR-2377,2024-04-06 07:02:45,280.03,Online,Gold,Failed,Seattle
+TXN-100693,USR-2376,2024-07-18 21:59:03,304.83,Mobile App,Platinum,Refunded,Austin
+TXN-100694,USR-2312,2024-01-05 19:10:42,139.68,Mobile App,Bronze,Completed,Chicago
+TXN-100695,USR-2130,2024-12-02 16:24:23,72.84,Mobile App,Silver,Failed,New York
+TXN-100696,USR-2167,2024-10-23 21:03:29,217.05,In-Store,Bronze,Completed,Chicago
+TXN-100697,USR-2064,2024-01-26 19:48:40,329.4,Mobile App,Gold,Refunded,New York
+TXN-100698,USR-2334,2024-08-27 14:17:41,326.53,In-Store,Bronze,Refunded,San Francisco
+TXN-100699,USR-2379,2024-10-10 22:14:42,300.72,In-Store,Bronze,Completed,Chicago
+TXN-100700,USR-2153,2024-08-11 06:33:58,20.59,Mobile App,Gold,Completed,Chicago
+TXN-100701,USR-2325,2024-08-26 00:37:09,172.48,In-Store,Platinum,Failed,Boston
+TXN-100702,USR-2167,2024-09-16 02:05:45,114.54,In-Store,Silver,Refunded,San Francisco
+TXN-100703,USR-2005,2024-02-28 18:30:48,223.06,Online,Silver,Completed,Chicago
+TXN-100704,USR-2172,2024-06-14 16:26:38,25.38,Mobile App,Bronze,Completed,Seattle
+TXN-100705,USR-2133,2024-12-21 11:54:04,318.42,In-Store,Bronze,Failed,Boston
+TXN-100706,USR-2189,2024-02-03 01:53:20,193.87,Mobile App,Gold,Refunded,Chicago
+TXN-100707,USR-2321,2024-02-09 00:45:55,165.27,In-Store,Platinum,Completed,Seattle
+TXN-100708,USR-2170,2024-12-21 11:41:53,66.23,In-Store,Gold,Refunded,New York
+TXN-100709,USR-2158,2024-04-10 01:15:44,281.46,Online,Silver,Completed,San Francisco
+TXN-100710,USR-2115,2024-08-28 06:26:54,234.98,Mobile App,Platinum,Completed,New York
+TXN-100711,USR-2006,2024-09-06 11:15:45,181.23,Online,Bronze,Completed,Austin
+TXN-100712,USR-2179,2024-08-11 12:58:08,90.63,In-Store,Silver,Completed,New York
+TXN-100713,USR-2075,2024-08-14 17:40:38,294.16,In-Store,Bronze,Completed,Seattle
+TXN-100714,USR-2101,2024-01-16 15:45:39,177.23,Online,Gold,Failed,Boston
+TXN-100715,USR-2094,2024-11-24 19:09:03,300.35,Mobile App,Gold,Completed,Seattle
+TXN-100716,USR-2311,2024-01-10 23:17:12,276.21,Mobile App,Platinum,Completed,Chicago
+TXN-100717,USR-2396,2024-12-09 15:26:46,120.6,Online,Platinum,Completed,Austin
+TXN-100718,USR-2164,2024-11-01 10:02:11,275.43,Mobile App,Bronze,Completed,Boston
+TXN-100719,USR-2285,2024-09-12 07:30:17,45.09,Online,Gold,Completed,New York
+TXN-100720,USR-2137,2024-01-15 09:13:56,143.48,In-Store,Bronze,Completed,Seattle
+TXN-100721,USR-2181,2024-10-15 03:49:33,15.49,Online,Bronze,Failed,San Francisco
+TXN-100722,USR-2231,2024-06-01 09:26:19,105.87,In-Store,Gold,Completed,Chicago
+TXN-100723,USR-2308,2024-07-10 00:48:42,323.81,Mobile App,Bronze,Completed,New York
+TXN-100724,USR-2145,2024-11-07 03:20:48,211.92,Online,Gold,Completed,San Francisco
+TXN-100725,USR-2159,2024-10-22 14:20:03,195.76,Online,Silver,Completed,Chicago
+TXN-100726,USR-2041,2024-05-28 14:16:01,23.08,Mobile App,Silver,Failed,Boston
+TXN-100727,USR-2374,2024-11-14 18:06:34,94.91,In-Store,Platinum,Completed,Boston
+TXN-100728,USR-2142,2024-01-05 20:01:11,236.12,Online,Platinum,Completed,San Francisco
+TXN-100729,USR-2080,2024-12-16 00:40:58,248.77,Mobile App,Gold,Failed,Boston
+TXN-100730,USR-2223,2024-04-01 22:29:00,84.23,Mobile App,Platinum,Failed,Chicago
+TXN-100731,USR-2102,2024-06-30 22:00:59,327.4,Mobile App,Gold,Completed,New York
+TXN-100732,USR-2257,2024-11-22 09:23:25,316.5,Mobile App,Platinum,Failed,New York
+TXN-100733,USR-2258,2024-01-17 12:41:20,202.06,In-Store,Silver,Failed,New York
+TXN-100734,USR-2347,2024-07-29 01:06:01,215.83,In-Store,Gold,Completed,Chicago
+TXN-100735,USR-2040,2024-02-26 09:54:57,81.9,Mobile App,Platinum,Completed,New York
+TXN-100736,USR-2049,2024-08-05 19:45:16,194.93,Online,Gold,Completed,Chicago
+TXN-100737,USR-2204,2024-08-18 16:28:39,77.47,In-Store,Platinum,Completed,New York
+TXN-100738,USR-2151,2024-03-02 17:21:20,282.57,Online,Bronze,Refunded,San Francisco
+TXN-100739,USR-2115,2024-07-03 21:05:46,318.17,Mobile App,Gold,Failed,San Francisco
+TXN-100740,USR-2364,2024-11-02 18:57:16,114.25,Online,Silver,Completed,Boston
+TXN-100741,USR-2100,2024-05-31 14:48:20,163.67,In-Store,Bronze,Completed,Seattle
+TXN-100742,USR-2293,2024-06-12 14:05:50,259.28,Mobile App,Platinum,Completed,Austin
+TXN-100743,USR-2067,2024-10-21 17:52:19,75.23,In-Store,Platinum,Refunded,New York
+TXN-100744,USR-2186,2024-05-29 06:33:46,342.03,Online,Gold,Completed,New York
+TXN-100745,USR-2066,2024-06-23 03:37:04,177.86,Online,Silver,Completed,Austin
+TXN-100746,USR-2264,2024-01-21 03:07:33,31.22,Mobile App,Silver,Refunded,New York
+TXN-100747,USR-2202,2024-05-24 01:38:25,94.97,Online,Silver,Refunded,Boston
+TXN-100748,USR-2271,2024-11-21 05:19:01,231.74,Online,Bronze,Completed,New York
+TXN-100749,USR-2110,2024-03-05 01:03:41,29.67,Online,Silver,Failed,Boston
+TXN-100750,USR-2014,2024-04-11 20:44:29,137.22,Mobile App,Silver,Completed,Boston
+TXN-100751,USR-2102,2024-09-27 08:15:03,268.59,In-Store,Gold,Refunded,Chicago
+TXN-100752,USR-2057,2024-06-01 09:38:56,232.5,Online,Bronze,Failed,Seattle
+TXN-100753,USR-2366,2024-06-28 23:50:23,159.18,Mobile App,Platinum,Failed,San Francisco
+TXN-100754,USR-2338,2024-09-01 17:33:31,101.36,In-Store,Silver,Completed,New York
+TXN-100755,USR-2163,2024-04-19 07:55:05,265.3,In-Store,Gold,Completed,San Francisco
+TXN-100756,USR-2115,2024-09-01 21:49:13,45.34,In-Store,Bronze,Failed,Boston
+TXN-100757,USR-2280,2024-07-24 14:17:45,145.41,Online,Gold,Failed,San Francisco
+TXN-100758,USR-2390,2024-12-02 16:36:50,148.38,Online,Gold,Completed,Chicago
+TXN-100759,USR-2063,2024-09-28 14:59:10,221.54,Mobile App,Platinum,Refunded,New York
+TXN-100760,USR-2120,2024-02-24 04:36:17,49.35,Mobile App,Platinum,Refunded,New York
+TXN-100761,USR-2229,2024-02-29 21:50:19,114.27,Mobile App,Platinum,Completed,New York
+TXN-100762,USR-2067,2024-05-22 03:06:38,133.36,In-Store,Gold,Completed,New York
+TXN-100763,USR-2036,2024-01-27 08:25:20,334.89,Mobile App,Silver,Completed,Boston
+TXN-100764,USR-2371,2024-05-02 17:38:40,156.76,Mobile App,Bronze,Completed,San Francisco
+TXN-100765,USR-2269,2024-03-10 14:39:48,206.65,Mobile App,Gold,Refunded,New York
+TXN-100766,USR-2107,2024-08-08 06:23:07,212.89,Mobile App,Bronze,Completed,Boston
+TXN-100767,USR-2192,2024-02-07 16:47:36,260.19,In-Store,Gold,Completed,Boston
+TXN-100768,USR-2239,2024-02-17 19:27:07,33.23,In-Store,Bronze,Failed,Boston
+TXN-100769,USR-2268,2024-10-15 18:48:05,193.06,Mobile App,Platinum,Failed,Seattle
+TXN-100770,USR-2109,2024-08-03 01:07:41,125.58,Online,Silver,Refunded,San Francisco
+TXN-100771,USR-2365,2024-08-05 07:32:04,180.79,Mobile App,Platinum,Failed,Seattle
+TXN-100772,USR-2003,2024-03-13 03:10:46,245.03,Online,Platinum,Completed,Austin
+TXN-100773,USR-2374,2024-01-03 07:43:47,196.59,In-Store,Bronze,Completed,Seattle
+TXN-100774,USR-2095,2024-07-08 20:35:18,23.55,Online,Silver,Completed,Chicago
+TXN-100775,USR-2073,2024-09-22 02:24:29,249.03,Online,Silver,Failed,Seattle
+TXN-100776,USR-2207,2024-08-05 17:49:57,101.79,Online,Gold,Completed,Chicago
+TXN-100777,USR-2390,2024-12-13 21:10:37,288.18,Mobile App,Platinum,Completed,Seattle
+TXN-100778,USR-2303,2024-12-22 16:32:20,101.53,Online,Silver,Completed,Chicago
+TXN-100779,USR-2369,2024-01-19 03:35:36,305.6,Online,Silver,Failed,Boston
+TXN-100780,USR-2093,2024-01-01 01:14:22,207.7,Online,Platinum,Completed,Seattle
+TXN-100781,USR-2096,2024-04-18 07:32:21,269.98,Mobile App,Silver,Completed,Chicago
+TXN-100782,USR-2152,2024-07-22 23:52:58,236.05,Online,Bronze,Refunded,Boston
+TXN-100783,USR-2247,2024-05-07 11:33:52,289.66,Mobile App,Gold,Completed,Chicago
+TXN-100784,USR-2199,2024-06-18 11:42:21,321.47,In-Store,Bronze,Completed,Chicago
+TXN-100785,USR-2282,2024-11-19 05:57:18,1019.7,Mobile App,Gold,Completed,Chicago
+TXN-100786,USR-2109,2024-08-30 21:18:25,76.74,In-Store,Silver,Completed,Chicago
+TXN-100787,USR-2252,2024-12-30 18:17:24,171.59,Online,Platinum,Refunded,Boston
+TXN-100788,USR-2259,2024-04-26 00:26:15,334.91,In-Store,Platinum,Completed,New York
+TXN-100789,USR-2226,2024-04-02 10:41:43,84.46,Mobile App,Bronze,Completed,San Francisco
+TXN-100790,USR-2314,2024-04-28 03:40:49,71.77,Online,Gold,Completed,New York
+TXN-100791,USR-2372,2024-04-25 13:00:18,229.5,In-Store,Bronze,Completed,Chicago
+TXN-100792,USR-2253,2024-06-17 16:14:17,21.2,Mobile App,Gold,Completed,Seattle
+TXN-100793,USR-2085,2024-08-09 01:05:32,166.9,Online,Platinum,Refunded,Chicago
+TXN-100794,USR-2007,2024-11-08 13:44:53,97.11,In-Store,Gold,Completed,Boston
+TXN-100795,USR-2206,2024-04-19 19:11:00,331.86,In-Store,Platinum,Completed,San Francisco
+TXN-100796,USR-2161,2024-02-10 13:53:28,177.71,In-Store,Silver,Failed,Seattle
+TXN-100797,USR-2357,2024-11-21 16:43:04,242.6,In-Store,Gold,Failed,Seattle
+TXN-100798,USR-2039,2024-06-14 22:15:08,215.58,Online,Gold,Completed,San Francisco
+TXN-100799,USR-2007,2024-03-21 14:23:11,215.07,Online,Platinum,Completed,Austin
+TXN-100800,USR-2151,2024-08-17 07:39:00,57.73,Mobile App,Platinum,Completed,New York
+TXN-100801,USR-2066,2024-09-30 08:43:07,67.58,In-Store,Bronze,Completed,Boston
+TXN-100802,USR-2053,2024-05-11 19:45:23,221.33,Online,Gold,Completed,New York
+TXN-100803,USR-2002,2024-10-14 21:32:00,76.12,In-Store,Silver,Completed,Chicago
+TXN-100804,USR-2098,2024-04-28 03:13:01,340.68,Mobile App,Gold,Failed,Chicago
+TXN-100805,USR-2326,2024-10-16 22:06:03,129.24,In-Store,Platinum,Completed,New York
+TXN-100806,USR-2262,2024-02-20 00:12:12,191.33,Online,Platinum,Failed,Seattle
+TXN-100807,USR-2329,2024-09-12 06:08:56,232.39,In-Store,Gold,Failed,New York
+TXN-100808,USR-2198,2024-10-11 00:05:29,31.57,Online,Gold,Failed,Seattle
+TXN-100809,USR-2328,2024-08-11 06:57:48,149.27,In-Store,Gold,Completed,Austin
+TXN-100810,USR-2012,2024-08-30 03:44:26,187.63,Mobile App,Platinum,Completed,Chicago
+TXN-100811,USR-2347,2024-08-29 03:09:55,1725.84,Mobile App,Silver,Failed,Chicago
+TXN-100812,USR-2202,2024-08-10 21:24:58,31.98,Online,Platinum,Completed,New York
+TXN-100813,USR-2196,2024-05-05 07:19:48,59.36,Mobile App,Gold,Refunded,Boston
+TXN-100814,USR-2230,2024-07-12 21:27:40,151.13,In-Store,Platinum,Failed,San Francisco
+TXN-100815,USR-2167,2024-03-07 20:32:04,312.64,Mobile App,Platinum,Completed,Austin
+TXN-100816,USR-2140,2024-06-22 08:51:01,17.29,Mobile App,Platinum,Completed,Seattle
+TXN-100817,USR-2067,2024-06-10 01:30:00,243.9,Mobile App,Gold,Completed,San Francisco
+TXN-100818,USR-2166,2024-11-30 14:27:34,66.56,Mobile App,Gold,Completed,New York
+TXN-100819,USR-2394,2024-04-24 23:54:32,212.22,Online,Silver,Failed,Chicago
+TXN-100820,USR-2103,2024-06-14 08:44:57,151.19,Online,Silver,Failed,San Francisco
+TXN-100821,USR-2240,2024-04-05 04:58:02,259.61,Mobile App,Silver,Completed,New York
+TXN-100822,USR-2318,2024-12-21 20:35:59,286.31,Online,Platinum,Completed,New York
+TXN-100823,USR-2088,2024-01-19 20:09:30,282.1,In-Store,Silver,Completed,New York
+TXN-100824,USR-2311,2024-09-16 09:57:48,265.15,In-Store,Bronze,Completed,Seattle
+TXN-100825,USR-2394,2024-07-03 17:11:47,228.72,In-Store,Platinum,Refunded,Seattle
+TXN-100826,USR-2249,2024-02-29 08:43:35,296.63,In-Store,Gold,Completed,New York
+TXN-100827,USR-2107,2024-01-06 02:52:11,145.4,Mobile App,Gold,Completed,New York
+TXN-100828,USR-2237,2024-10-18 23:12:35,133.57,In-Store,Platinum,Completed,San Francisco
+TXN-100829,USR-2260,2024-09-05 05:23:13,206.97,Online,Gold,Completed,Boston
+TXN-100830,USR-2009,2024-08-01 00:27:14,210.8,Online,Silver,Completed,Boston
+TXN-100831,USR-2221,2024-04-14 23:03:03,71.48,Online,Bronze,Completed,Chicago
+TXN-100832,USR-2046,2024-10-23 04:56:16,320.3,Online,Gold,Completed,Seattle
+TXN-100833,USR-2143,2024-03-15 06:12:16,296.91,Mobile App,Silver,Failed,New York
+TXN-100834,USR-2116,2024-06-27 13:59:06,203.78,Mobile App,Gold,Completed,Seattle
+TXN-100835,USR-2223,2024-02-14 03:33:47,136.46,In-Store,Gold,Refunded,New York
+TXN-100836,USR-2262,2024-09-23 16:50:30,262.17,In-Store,Silver,Refunded,Chicago
+TXN-100837,USR-2001,2024-11-21 20:58:12,189.86,In-Store,Gold,Failed,Boston
+TXN-100838,USR-2266,2024-04-17 08:44:07,248.27,Online,Platinum,Refunded,Chicago
+TXN-100839,USR-2125,2024-01-13 02:08:01,71.39,In-Store,Gold,Completed,Boston
+TXN-100840,USR-2280,2024-03-05 08:52:04,255.0,Mobile App,Platinum,Refunded,Austin
+TXN-100841,USR-2149,2024-06-21 05:16:39,85.28,Online,Bronze,Failed,Austin
+TXN-100842,USR-2206,2024-09-06 10:07:30,297.55,In-Store,Bronze,Completed,San Francisco
+TXN-100843,USR-2047,2024-02-05 01:55:07,324.31,Mobile App,Silver,Failed,San Francisco
+TXN-100844,USR-2398,2024-11-15 02:49:14,311.93,Mobile App,Gold,Completed,Austin
+TXN-100845,USR-2318,2024-06-12 06:29:27,213.9,Online,Silver,Failed,Chicago
+TXN-100846,USR-2235,2024-06-23 21:11:35,88.72,In-Store,Bronze,Completed,Chicago
+TXN-100847,USR-2087,2024-01-22 23:40:51,172.96,Online,Platinum,Completed,San Francisco
+TXN-100848,USR-2139,2024-09-17 15:05:39,225.28,In-Store,Gold,Failed,Austin
+TXN-100849,USR-2228,2024-08-31 13:10:52,123.19,Mobile App,Platinum,Failed,Austin
+TXN-100850,USR-2160,2024-11-13 21:22:29,82.85,In-Store,Bronze,Completed,Austin
+TXN-100851,USR-2383,2024-08-14 11:40:59,170.03,Online,Gold,Completed,Austin
+TXN-100852,USR-2308,2024-07-17 00:52:16,201.87,In-Store,Platinum,Completed,Chicago
+TXN-100853,USR-2207,2024-07-17 17:38:09,85.38,Mobile App,Platinum,Failed,Chicago
+TXN-100854,USR-2268,2024-09-23 02:58:22,303.52,Mobile App,Platinum,Completed,New York
+TXN-100855,USR-2077,2024-03-11 01:30:44,213.88,Online,Bronze,Completed,Boston
+TXN-100856,USR-2170,2024-02-08 17:54:28,198.31,Online,Platinum,Completed,Boston
+TXN-100857,USR-2390,2024-11-09 23:02:03,186.1,Online,Platinum,Completed,New York
+TXN-100858,USR-2205,2024-08-19 11:02:04,254.61,Online,Bronze,Refunded,New York
+TXN-100859,USR-2232,2024-02-26 23:39:55,59.2,In-Store,Silver,Failed,Austin
+TXN-100860,USR-2283,2024-12-17 13:54:20,314.31,In-Store,Platinum,Failed,Boston
+TXN-100861,USR-2155,2024-04-04 05:17:34,317.21,In-Store,Gold,Failed,New York
+TXN-100862,USR-2215,2024-06-09 16:34:33,124.85,In-Store,Silver,Refunded,Chicago
+TXN-100863,USR-2173,2024-07-08 01:39:45,246.32,Mobile App,Silver,Completed,Boston
+TXN-100864,USR-2051,2024-12-07 16:49:09,296.35,Online,Bronze,Completed,San Francisco
+TXN-100865,USR-2168,2024-10-25 02:50:47,226.76,Mobile App,Platinum,Completed,Boston
+TXN-100866,USR-2016,2024-07-04 19:23:40,57.54,In-Store,Silver,Completed,Seattle
+TXN-100867,USR-2140,2024-07-16 17:09:49,103.24,In-Store,Silver,Completed,New York
+TXN-100868,USR-2039,2024-01-20 23:08:27,36.4,In-Store,Bronze,Completed,Chicago
+TXN-100869,USR-2116,2024-07-27 01:35:26,300.03,Mobile App,Bronze,Completed,San Francisco
+TXN-100870,USR-2321,2024-08-21 16:37:40,289.41,Online,Bronze,Refunded,Seattle
+TXN-100871,USR-2327,2024-06-22 08:49:49,309.24,In-Store,Bronze,Refunded,Chicago
+TXN-100872,USR-2118,2024-05-18 16:58:37,284.44,Mobile App,Gold,Completed,San Francisco
+TXN-100873,USR-2210,2024-12-21 08:13:35,207.46,Online,Platinum,Refunded,Boston
+TXN-100874,USR-2218,2024-03-25 15:14:49,287.83,Online,Gold,Completed,Austin
+TXN-100875,USR-2111,2024-02-16 05:23:43,184.52,Mobile App,Platinum,Refunded,San Francisco
+TXN-100876,USR-2231,2024-02-27 04:57:19,216.48,In-Store,Platinum,Completed,Chicago
+TXN-100877,USR-2053,2024-10-15 13:37:37,146.82,Online,Bronze,Failed,Chicago
+TXN-100878,USR-2289,2024-09-30 21:08:02,126.03,In-Store,Gold,Completed,Boston
+TXN-100879,USR-2083,2024-05-25 23:47:03,90.92,In-Store,Gold,Completed,New York
+TXN-100880,USR-2281,2024-04-06 02:17:52,224.99,In-Store,Platinum,Completed,Austin
+TXN-100881,USR-2012,2024-11-04 15:13:34,319.98,Mobile App,Platinum,Refunded,Boston
+TXN-100882,USR-2130,2024-10-15 13:21:34,74.19,In-Store,Gold,Refunded,Seattle
+TXN-100883,USR-2145,2024-10-14 16:02:42,323.73,In-Store,Bronze,Completed,Austin
+TXN-100884,USR-2032,2024-03-03 17:51:59,15.98,Online,Bronze,Refunded,Seattle
+TXN-100885,USR-2340,2024-09-07 16:46:46,150.5,Mobile App,Bronze,Completed,Chicago
+TXN-100886,USR-2390,2024-05-30 03:24:36,295.66,In-Store,Bronze,Completed,Boston
+TXN-100887,USR-2302,2024-07-08 01:48:09,288.79,Mobile App,Gold,Completed,New York
+TXN-100888,USR-2376,2024-02-18 16:34:44,213.15,In-Store,Platinum,Completed,San Francisco
+TXN-100889,USR-2340,2024-01-12 03:14:25,340.32,Online,Platinum,Completed,Boston
+TXN-100890,USR-2178,2024-05-29 07:31:40,207.67,In-Store,Silver,Completed,New York
+TXN-100891,USR-2285,2024-02-17 19:30:29,154.23,In-Store,Platinum,Completed,Austin
+TXN-100892,USR-2211,2024-05-01 17:32:35,6013.8,In-Store,Platinum,Refunded,Chicago
+TXN-100893,USR-2142,2024-02-22 04:57:10,286.79,Online,Silver,Completed,Boston
+TXN-100894,USR-2357,2024-01-16 09:15:53,105.0,Online,Silver,Completed,Boston
+TXN-100895,USR-2224,2024-07-08 14:33:36,200.5,Mobile App,Bronze,Refunded,New York
+TXN-100896,USR-2242,2024-09-03 20:49:28,220.78,Mobile App,Gold,Refunded,Austin
+TXN-100897,USR-2061,2024-03-23 01:21:14,113.41,Online,Gold,Completed,New York
+TXN-100898,USR-2234,2024-06-17 15:47:32,300.24,Mobile App,Silver,Completed,Austin
+TXN-100899,USR-2026,2024-10-18 21:29:36,199.11,Online,Platinum,Completed,Chicago
+TXN-100900,USR-2034,2024-10-12 11:17:38,210.83,In-Store,Platinum,Failed,Seattle
+TXN-100901,USR-2324,2024-09-05 07:15:20,134.27,Online,Platinum,Completed,Boston
+TXN-100902,USR-2224,2024-02-05 23:51:16,300.02,Mobile App,Bronze,Refunded,New York
+TXN-100903,USR-2110,2024-10-15 12:48:22,123.33,Mobile App,Gold,Failed,New York
+TXN-100904,USR-2373,2024-04-15 06:42:22,293.63,Mobile App,Gold,Completed,Seattle
+TXN-100905,USR-2204,2024-07-27 03:21:25,62.13,Online,Bronze,Refunded,San Francisco
+TXN-100906,USR-2240,2024-12-25 07:02:11,335.5,Mobile App,Gold,Completed,Austin
+TXN-100907,USR-2374,2024-08-13 08:24:42,140.22,Online,Silver,Completed,San Francisco
+TXN-100908,USR-2047,2024-06-26 20:45:41,102.34,In-Store,Platinum,Completed,Seattle
+TXN-100909,USR-2162,2024-01-04 03:17:06,36.28,Mobile App,Bronze,Completed,Seattle
+TXN-100910,USR-2164,2024-06-18 02:39:27,96.69,Mobile App,Bronze,Completed,Seattle
+TXN-100911,USR-2099,2024-07-13 23:25:50,248.95,Online,Bronze,Completed,New York
+TXN-100912,USR-2370,2024-05-01 04:14:08,175.94,Online,Bronze,Failed,San Francisco
+TXN-100913,USR-2047,2024-07-26 17:15:46,98.81,Mobile App,Silver,Completed,Boston
+TXN-100914,USR-2053,2024-08-01 03:07:05,177.77,Mobile App,Bronze,Completed,New York
+TXN-100915,USR-2314,2024-04-26 23:18:56,226.34,Online,Gold,Refunded,Austin
+TXN-100916,USR-2027,2024-01-01 21:26:01,230.18,Online,Platinum,Refunded,Seattle
+TXN-100917,USR-2336,2024-01-29 00:02:21,96.87,Mobile App,Gold,Completed,Chicago
+TXN-100918,USR-2361,2024-03-12 17:24:00,19.1,Online,Bronze,Completed,Chicago
+TXN-100919,USR-2257,2024-09-25 12:09:05,307.88,Mobile App,Bronze,Refunded,Boston
+TXN-100920,USR-2167,2024-02-07 05:16:17,71.35,Mobile App,Silver,Completed,New York
+TXN-100921,USR-2206,2024-01-30 06:39:57,175.93,Mobile App,Gold,Refunded,Boston
+TXN-100922,USR-2301,2024-11-29 23:00:02,62.46,Mobile App,Platinum,Failed,Chicago
+TXN-100923,USR-2105,2024-02-23 01:29:04,62.12,Mobile App,Bronze,Failed,New York
+TXN-100924,USR-2163,2024-03-12 12:46:04,306.14,In-Store,Silver,Completed,New York
+TXN-100925,USR-2190,2024-09-14 13:59:00,61.85,In-Store,Bronze,Refunded,New York
+TXN-100926,USR-2058,2024-03-27 20:21:22,100.77,In-Store,Bronze,Completed,Chicago
+TXN-100927,USR-2116,2024-02-15 08:07:49,136.81,Online,Silver,Completed,Chicago
+TXN-100928,USR-2375,2024-06-08 21:30:45,100.14,In-Store,Gold,Failed,San Francisco
+TXN-100929,USR-2064,2024-04-25 21:17:57,116.93,Mobile App,Platinum,Completed,Austin
+TXN-100930,USR-2002,2024-06-15 18:17:11,103.34,Online,Gold,Completed,Chicago
+TXN-100931,USR-2381,2024-05-18 11:50:20,259.44,Online,Platinum,Completed,Austin
+TXN-100932,USR-2325,2024-04-04 04:17:29,224.41,Mobile App,Gold,Refunded,Chicago
+TXN-100933,USR-2318,2024-11-20 05:15:54,293.18,Online,Gold,Refunded,Boston
+TXN-100934,USR-2090,2024-11-12 03:43:14,343.92,Mobile App,Bronze,Refunded,San Francisco
+TXN-100935,USR-2249,2024-04-05 15:34:22,336.75,In-Store,Bronze,Refunded,Seattle
+TXN-100936,USR-2213,2024-10-30 23:49:02,115.55,Mobile App,Silver,Refunded,Chicago
+TXN-100937,USR-2207,2024-12-07 01:00:57,248.82,Mobile App,Gold,Failed,Austin
+TXN-100938,USR-2222,2024-08-05 22:41:52,238.42,In-Store,Platinum,Completed,Chicago
+TXN-100939,USR-2390,2024-04-07 00:41:34,199.73,Online,Gold,Failed,Chicago
+TXN-100940,USR-2362,2024-04-25 15:47:33,180.44,Online,Gold,Refunded,Austin
+TXN-100941,USR-2041,2024-09-28 00:21:36,229.72,Mobile App,Silver,Completed,Boston
+TXN-100942,USR-2320,2024-03-23 12:40:00,326.96,In-Store,Gold,Failed,Austin
+TXN-100943,USR-2280,2024-09-16 17:15:23,182.57,In-Store,Bronze,Completed,Austin
+TXN-100944,USR-2051,2024-08-07 14:54:18,259.79,Mobile App,Silver,Refunded,Seattle
+TXN-100945,USR-2311,2024-02-07 08:28:35,278.75,Mobile App,Silver,Failed,Boston
+TXN-100946,USR-2256,2024-07-19 02:39:20,49.0,In-Store,Silver,Completed,Boston
+TXN-100947,USR-2236,2024-11-09 04:13:16,24.79,Online,Platinum,Completed,Chicago
+TXN-100948,USR-2194,2024-11-18 09:04:15,172.96,Online,Bronze,Completed,San Francisco
+TXN-100949,USR-2274,2024-08-03 02:37:59,156.91,In-Store,Bronze,Failed,Seattle
+TXN-100950,USR-2071,2024-02-15 18:12:18,260.19,Online,Bronze,Refunded,San Francisco
+TXN-100951,USR-2203,2024-10-27 07:18:49,213.37,Mobile App,Platinum,Completed,Chicago
+TXN-100952,USR-2165,2024-11-18 20:43:17,295.84,In-Store,Silver,Completed,Austin
+TXN-100953,USR-2359,2024-12-22 04:33:39,130.4,Online,Bronze,Completed,Austin
+TXN-100954,USR-2071,2024-12-15 05:52:52,303.29,Mobile App,Bronze,Failed,Chicago
+TXN-100955,USR-2202,2024-02-01 00:56:39,102.86,In-Store,Bronze,Failed,Chicago
+TXN-100956,USR-2328,2024-04-23 10:51:51,250.34,In-Store,Platinum,Refunded,New York
+TXN-100957,USR-2317,2024-06-08 21:15:55,166.25,In-Store,Silver,Refunded,Chicago
+TXN-100958,USR-2168,2024-05-31 07:36:33,216.03,Online,Silver,Completed,San Francisco
+TXN-100959,USR-2395,2024-10-06 00:06:57,24.23,Online,Gold,Failed,Boston
+TXN-100960,USR-2299,2024-03-28 22:24:01,270.08,Online,Gold,Completed,San Francisco
+TXN-100961,USR-2110,2024-07-06 04:51:22,322.41,In-Store,Silver,Refunded,Boston
+TXN-100962,USR-2140,2024-11-16 14:26:48,281.18,In-Store,Gold,Failed,New York
+TXN-100963,USR-2372,2024-07-10 16:54:26,334.93,In-Store,Silver,Completed,New York
+TXN-100964,USR-2037,2024-06-04 12:31:37,319.42,Online,Gold,Completed,Seattle
+TXN-100965,USR-2335,2024-01-10 16:13:38,237.08,Online,Gold,Failed,Boston
+TXN-100966,USR-2082,2024-12-08 10:02:29,65.42,Mobile App,Platinum,Completed,New York
+TXN-100967,USR-2206,2024-01-29 02:23:07,349.75,In-Store,Bronze,Failed,Chicago
+TXN-100968,USR-2149,2024-03-18 21:28:05,55.87,Mobile App,Gold,Completed,San Francisco
+TXN-100969,USR-2283,2024-03-22 08:57:35,312.53,Mobile App,Silver,Completed,New York
+TXN-100970,USR-2217,2024-09-17 16:58:04,247.95,Online,Platinum,Completed,Seattle
+TXN-100971,USR-2051,2024-02-01 00:08:21,323.46,Mobile App,Platinum,Completed,New York
+TXN-100972,USR-2359,2024-12-06 13:20:51,279.89,Online,Bronze,Completed,Seattle
+TXN-100973,USR-2349,2024-02-22 13:38:06,325.28,Mobile App,Platinum,Completed,Boston
+TXN-100974,USR-2002,2024-11-07 20:32:31,340.17,In-Store,Bronze,Completed,San Francisco
+TXN-100975,USR-2047,2024-11-26 12:40:53,59.39,In-Store,Gold,Completed,San Francisco
+TXN-100976,USR-2069,2024-12-26 22:58:21,327.85,In-Store,Silver,Refunded,Austin
+TXN-100977,USR-2243,2024-11-30 01:31:02,138.45,Mobile App,Silver,Failed,Seattle
+TXN-100978,USR-2036,2024-01-15 13:36:40,200.63,In-Store,Platinum,Completed,San Francisco
+TXN-100979,USR-2314,2024-10-30 21:01:53,235.3,In-Store,Gold,Completed,Chicago
+TXN-100980,USR-2127,2024-01-19 14:19:18,54.86,Online,Silver,Completed,New York
+TXN-100981,USR-2171,2024-09-14 15:53:24,126.05,Mobile App,Silver,Completed,Austin
+TXN-100982,USR-2034,2024-05-10 22:19:38,198.54,Online,Gold,Refunded,Chicago
+TXN-100983,USR-2387,2024-01-01 18:47:45,262.76,Online,Gold,Refunded,San Francisco
+TXN-100984,USR-2249,2024-07-29 19:17:42,327.97,In-Store,Gold,Completed,Seattle
+TXN-100985,USR-2269,2024-07-15 18:37:59,157.68,In-Store,Silver,Completed,New York
+TXN-100986,USR-2015,2024-09-29 03:31:15,50.5,In-Store,Gold,Completed,Austin
+TXN-100987,USR-2231,2024-03-21 20:37:54,329.59,Mobile App,Gold,Completed,Seattle
+TXN-100988,USR-2151,2024-09-04 20:00:12,300.33,In-Store,Bronze,Completed,Austin
+TXN-100989,USR-2079,2024-05-20 10:35:31,150.41,Mobile App,Gold,Refunded,New York
+TXN-100990,USR-2132,2024-09-14 14:44:50,307.78,Online,Bronze,Refunded,San Francisco
+TXN-100991,USR-2334,2024-11-13 20:09:02,52.26,Mobile App,Platinum,Completed,Chicago
+TXN-100992,USR-2133,2024-10-29 03:45:32,278.8,Online,Bronze,Completed,New York
+TXN-100993,USR-2326,2024-09-18 02:26:15,152.07,Mobile App,Bronze,Refunded,Austin
+TXN-100994,USR-2069,2024-03-06 10:32:19,62.14,Online,Bronze,Failed,New York
+TXN-100995,USR-2179,2024-02-27 12:14:08,61.9,Online,Silver,Completed,Seattle
+TXN-100996,USR-2079,2024-05-06 21:27:27,19.41,Online,Silver,Completed,San Francisco
+TXN-100997,USR-2310,2024-04-15 23:47:40,214.49,Online,Bronze,Failed,Boston
+TXN-100998,USR-2384,2024-02-14 23:32:22,104.77,Online,Gold,Failed,New York
+TXN-100999,USR-2360,2024-01-12 12:50:08,328.56,Mobile App,Silver,Completed,San Francisco
+TXN-101000,USR-2399,2024-09-06 18:23:31,325.76,In-Store,Silver,Refunded,New York
+TXN-101001,USR-2223,2024-09-15 05:21:43,54.42,Mobile App,Platinum,Completed,Seattle
+TXN-101002,USR-2020,2024-01-12 08:15:46,269.32,Online,Bronze,Failed,New York
+TXN-101003,USR-2012,2024-12-02 14:26:01,49.28,In-Store,Gold,Completed,Chicago
+TXN-101004,USR-2154,2024-02-19 00:42:48,220.44,In-Store,Bronze,Completed,Boston
+TXN-101005,USR-2134,2024-06-25 08:49:09,172.29,Mobile App,Silver,Completed,Seattle
+TXN-101006,USR-2018,2024-08-03 17:18:50,43.48,In-Store,Silver,Completed,New York
+TXN-101007,USR-2197,2024-12-20 11:13:48,268.26,In-Store,Bronze,Completed,Boston
+TXN-101008,USR-2116,2024-09-16 06:48:12,202.03,Online,Bronze,Refunded,Chicago
+TXN-101009,USR-2338,2024-04-07 07:35:03,258.0,Online,Platinum,Failed,Seattle
+TXN-101010,USR-2294,2024-05-05 12:05:47,121.84,Mobile App,Platinum,Completed,San Francisco
+TXN-101011,USR-2303,2024-07-30 13:15:47,117.53,Mobile App,Silver,Failed,Seattle
+TXN-101012,USR-2377,2024-06-15 23:11:43,294.43,In-Store,Bronze,Completed,Boston
+TXN-101013,USR-2152,2024-11-07 01:53:08,314.44,In-Store,Platinum,Completed,New York
+TXN-101014,USR-2193,2024-06-12 06:12:45,258.84,Mobile App,Silver,Completed,Chicago
+TXN-101015,USR-2231,2024-02-02 05:33:48,139.37,Mobile App,Gold,Completed,Chicago
+TXN-101016,USR-2227,2024-09-14 19:49:48,46.23,In-Store,Bronze,Refunded,San Francisco
+TXN-101017,USR-2300,2024-09-03 14:47:57,34.63,Online,Gold,Failed,Chicago
+TXN-101018,USR-2245,2024-08-26 00:21:31,221.35,Mobile App,Gold,Refunded,San Francisco
+TXN-101019,USR-2154,2024-12-19 04:12:11,274.25,Online,Gold,Refunded,New York
+TXN-101020,USR-2272,2024-02-24 16:42:39,241.23,Mobile App,Silver,Completed,Chicago
+TXN-101021,USR-2154,2024-02-01 01:48:28,16.6,Mobile App,Silver,Failed,San Francisco
+TXN-101022,USR-2056,2024-06-03 16:36:50,129.57,In-Store,Bronze,Completed,San Francisco
+TXN-101023,USR-2273,2024-08-15 04:12:49,120.63,Online,Platinum,Completed,Chicago
+TXN-101024,USR-2255,2024-04-17 18:57:26,286.01,Online,Gold,Failed,Austin
+TXN-101025,USR-2031,2024-09-12 05:09:56,348.91,Online,Gold,Completed,Boston
+TXN-101026,USR-2307,2024-11-25 10:56:52,135.21,Online,Gold,Completed,Boston
+TXN-101027,USR-2275,2024-04-18 13:26:49,191.0,Online,Silver,Completed,Seattle
+TXN-101028,USR-2222,2024-08-27 17:03:44,76.58,In-Store,Bronze,Refunded,Austin
+TXN-101029,USR-2080,2024-08-21 02:37:51,177.6,Online,Silver,Completed,New York
+TXN-101030,USR-2154,2024-10-25 16:31:07,151.44,Online,Bronze,Completed,San Francisco
+TXN-101031,USR-2350,2024-05-28 12:41:23,212.76,In-Store,Silver,Completed,Austin
+TXN-101032,USR-2002,2024-05-17 20:23:07,89.13,Online,Silver,Refunded,New York
+TXN-101033,USR-2118,2024-07-25 11:13:58,67.56,Mobile App,Bronze,Failed,Chicago
+TXN-101034,USR-2077,2024-01-19 22:22:23,155.03,Online,Silver,Completed,Boston
+TXN-101035,USR-2124,2024-08-22 15:30:30,140.18,Mobile App,Bronze,Completed,Seattle
+TXN-101036,USR-2031,2024-10-02 05:52:19,34.48,In-Store,Gold,Completed,Austin
+TXN-101037,USR-2050,2024-05-26 05:54:50,63.99,In-Store,Gold,Refunded,Boston
+TXN-101038,USR-2252,2024-08-20 21:37:43,187.23,Mobile App,Bronze,Completed,Boston
+TXN-101039,USR-2230,2024-02-25 09:22:31,349.16,Online,Bronze,Failed,San Francisco
+TXN-101040,USR-2399,2024-02-23 02:17:22,258.53,In-Store,Silver,Completed,New York
+TXN-101041,USR-2197,2024-10-25 09:48:59,170.93,Online,Gold,Refunded,San Francisco
+TXN-101042,USR-2192,2024-04-05 04:09:04,162.77,Mobile App,Bronze,Completed,Boston
+TXN-101043,USR-2060,2024-03-17 01:05:50,114.06,In-Store,Bronze,Failed,New York
+TXN-101044,USR-2343,2024-06-12 09:23:46,341.3,In-Store,Platinum,Refunded,San Francisco
+TXN-101045,USR-2029,2024-12-14 02:24:29,74.23,Mobile App,Bronze,Completed,Chicago
+TXN-101046,USR-2013,2024-09-28 23:12:20,68.64,In-Store,Gold,Failed,Austin
+TXN-101047,USR-2280,2024-10-07 03:34:26,151.27,In-Store,Bronze,Completed,Chicago
+TXN-101048,USR-2067,2024-07-04 19:34:27,38.2,In-Store,Platinum,Completed,New York
+TXN-101049,USR-2197,2024-04-05 13:34:48,226.92,Online,Silver,Refunded,Chicago
+TXN-101050,USR-2350,2024-03-01 07:36:58,56.24,Online,Silver,Refunded,Austin
+TXN-101051,USR-2325,2024-05-22 18:35:59,256.35,Mobile App,Silver,Failed,Austin
+TXN-101052,USR-2042,2024-05-01 00:02:02,110.83,Online,Bronze,Completed,New York
+TXN-101053,USR-2014,2024-12-18 18:15:15,166.94,Online,Silver,Completed,Chicago
+TXN-101054,USR-2359,2024-05-13 19:42:53,84.4,In-Store,Platinum,Completed,Austin
+TXN-101055,USR-2313,2024-07-26 22:02:04,57.48,In-Store,Gold,Completed,New York
+TXN-101056,USR-2251,2024-06-09 06:57:53,82.57,Mobile App,Bronze,Failed,San Francisco
+TXN-101057,USR-2107,2024-10-29 12:16:37,61.72,Mobile App,Bronze,Failed,Austin
+TXN-101058,USR-2180,2024-03-12 10:54:10,249.61,Mobile App,Platinum,Completed,Chicago
+TXN-101059,USR-2188,2024-04-18 14:31:32,284.84,Mobile App,Gold,Completed,Chicago
+TXN-101060,USR-2127,2024-06-01 08:03:09,333.31,Mobile App,Platinum,Refunded,Seattle
+TXN-101061,USR-2240,2024-04-23 23:39:59,102.16,In-Store,Platinum,Refunded,Chicago
+TXN-101062,USR-2084,2024-10-02 00:30:32,287.74,Mobile App,Bronze,Completed,New York
+TXN-101063,USR-2157,2024-06-09 12:00:32,224.53,In-Store,Silver,Refunded,Seattle
+TXN-101064,USR-2214,2024-11-29 12:06:50,143.33,Online,Silver,Completed,Boston
+TXN-101065,USR-2027,2024-12-06 03:11:49,271.58,Mobile App,Platinum,Refunded,Chicago
+TXN-101066,USR-2305,2024-08-26 09:51:35,262.8,Mobile App,Silver,Completed,San Francisco
+TXN-101067,USR-2350,2024-08-11 12:18:36,305.27,Online,Gold,Completed,Austin
+TXN-101068,USR-2336,2024-11-01 19:18:21,316.85,Online,Gold,Completed,Austin
+TXN-101069,USR-2236,2024-11-27 21:27:48,344.63,In-Store,Bronze,Failed,San Francisco
+TXN-101070,USR-2176,2024-12-06 16:17:19,257.22,Online,Gold,Refunded,New York
+TXN-101071,USR-2266,2024-01-10 09:48:55,248.87,Online,Silver,Completed,Boston
+TXN-101072,USR-2312,2024-08-03 17:38:26,59.87,In-Store,Silver,Failed,Chicago
+TXN-101073,USR-2098,2024-09-26 07:06:03,231.11,Online,Gold,Refunded,San Francisco
+TXN-101074,USR-2032,2024-06-21 22:11:22,178.56,Online,Platinum,Refunded,Chicago
+TXN-101075,USR-2208,2024-10-31 09:45:46,239.75,In-Store,Platinum,Completed,Chicago
+TXN-101076,USR-2002,2024-11-04 06:31:20,37.57,Online,Bronze,Completed,New York
+TXN-101077,USR-2368,2024-02-19 03:04:01,112.88,Mobile App,Gold,Failed,Seattle
+TXN-101078,USR-2104,2024-11-25 18:19:41,347.61,Mobile App,Platinum,Completed,New York
+TXN-101079,USR-2260,2024-08-23 01:21:27,329.4,Mobile App,Platinum,Completed,Boston
+TXN-101080,USR-2378,2024-11-26 19:33:00,248.6,Mobile App,Gold,Completed,Seattle
+TXN-101081,USR-2146,2024-01-10 07:56:46,308.7,In-Store,Gold,Refunded,Austin
+TXN-101082,USR-2143,2024-12-02 17:50:10,254.59,Online,Silver,Failed,San Francisco
+TXN-101083,USR-2318,2024-08-07 00:09:56,270.81,Online,Gold,Completed,New York
+TXN-101084,USR-2334,2024-04-23 07:31:34,40.94,Mobile App,Bronze,Completed,Austin
+TXN-101085,USR-2176,2024-09-06 10:30:00,254.66,Online,Bronze,Failed,Chicago
+TXN-101086,USR-2268,2024-10-12 13:28:22,208.32,Online,Gold,Failed,San Francisco
+TXN-101087,USR-2326,2024-04-03 23:30:46,35.52,Online,Gold,Completed,Austin
+TXN-101088,USR-2197,2024-11-19 18:04:04,128.88,Mobile App,Silver,Failed,Seattle
+TXN-101089,USR-2324,2024-07-04 08:52:06,106.94,Mobile App,Platinum,Completed,San Francisco
+TXN-101090,USR-2180,2024-09-05 05:25:08,31.73,Online,Bronze,Failed,Austin
+TXN-101091,USR-2264,2024-07-08 03:42:43,142.78,Mobile App,Gold,Completed,New York
+TXN-101092,USR-2046,2024-11-02 22:13:17,27.46,In-Store,Bronze,Failed,Austin
+TXN-101093,USR-2310,2024-03-20 07:20:14,247.46,Mobile App,Bronze,Failed,Austin
+TXN-101094,USR-2047,2024-06-13 18:41:59,137.55,In-Store,Platinum,Completed,New York
+TXN-101095,USR-2043,2024-05-29 16:00:10,206.38,Mobile App,Gold,Failed,Seattle
+TXN-101096,USR-2376,2024-06-09 17:06:42,82.66,Online,Platinum,Failed,New York
+TXN-101097,USR-2368,2024-07-27 06:46:08,304.72,Online,Gold,Completed,Chicago
+TXN-101098,USR-2130,2024-05-15 01:31:16,230.61,Mobile App,Gold,Completed,Austin
+TXN-101099,USR-2361,2024-04-02 23:30:48,197.72,Online,Silver,Completed,San Francisco
+TXN-101100,USR-2081,2024-06-30 19:14:14,149.06,In-Store,Platinum,Refunded,San Francisco
+TXN-101101,USR-2286,2024-11-12 06:36:30,37.29,Mobile App,Platinum,Completed,Austin
+TXN-101102,USR-2280,2024-11-12 10:22:03,217.59,Online,Bronze,Refunded,Chicago
+TXN-101103,USR-2263,2024-06-28 10:23:36,83.51,Online,Platinum,Completed,Austin
+TXN-101104,USR-2220,2024-04-09 01:12:12,202.66,Mobile App,Bronze,Failed,Boston
+TXN-101105,USR-2189,2024-07-20 02:47:43,70.14,Mobile App,Gold,Completed,Austin
+TXN-101106,USR-2054,2024-11-13 18:01:54,16.48,Online,Bronze,Completed,Seattle
+TXN-101107,USR-2288,2024-01-04 02:18:41,56.9,In-Store,Platinum,Refunded,Chicago
+TXN-101108,USR-2284,2024-07-01 04:43:37,333.29,Mobile App,Bronze,Completed,New York
+TXN-101109,USR-2389,2024-09-26 05:58:08,112.98,In-Store,Platinum,Failed,Boston
+TXN-101110,USR-2258,2024-01-24 21:01:16,81.47,Online,Platinum,Refunded,New York
+TXN-101111,USR-2074,2024-11-29 00:56:26,31.1,Mobile App,Silver,Completed,Chicago
+TXN-101112,USR-2151,2024-01-21 03:04:54,178.77,Mobile App,Platinum,Completed,Boston
+TXN-101113,USR-2339,2024-08-28 09:54:15,345.13,In-Store,Platinum,Refunded,New York
+TXN-101114,USR-2347,2024-05-26 02:25:17,210.16,Mobile App,Platinum,Failed,San Francisco
+TXN-101115,USR-2395,2024-04-24 22:52:45,149.88,Online,Platinum,Refunded,Seattle
+TXN-101116,USR-2120,2024-01-07 18:47:21,111.34,In-Store,Gold,Completed,Chicago
+TXN-101117,USR-2082,2024-05-27 12:34:09,331.57,In-Store,Gold,Completed,Chicago
+TXN-101118,USR-2399,2024-03-11 19:08:58,224.09,Online,Bronze,Refunded,Seattle
+TXN-101119,USR-2038,2024-01-06 03:49:37,96.7,Mobile App,Bronze,Completed,San Francisco
+TXN-101120,USR-2354,2024-01-20 10:40:31,175.21,Online,Gold,Completed,Austin
+TXN-101121,USR-2327,2024-05-07 16:12:00,53.29,Online,Bronze,Failed,New York
+TXN-101122,USR-2035,2024-06-11 17:54:47,252.46,Online,Bronze,Refunded,Seattle
+TXN-101123,USR-2016,2024-10-05 18:04:51,149.44,Online,Gold,Completed,Austin
+TXN-101124,USR-2172,2024-11-27 14:50:17,167.66,Online,Silver,Failed,San Francisco
+TXN-101125,USR-2147,2024-07-10 01:44:26,182.63,Online,Silver,Failed,New York
+TXN-101126,USR-2145,2024-11-13 18:11:46,149.98,Mobile App,Platinum,Failed,Chicago
+TXN-101127,USR-2363,2024-05-30 10:15:27,324.58,Mobile App,Silver,Failed,Chicago
+TXN-101128,USR-2011,2024-07-11 04:23:04,45.69,In-Store,Silver,Completed,Boston
+TXN-101129,USR-2208,2024-02-25 03:24:53,137.23,Mobile App,Platinum,Refunded,Seattle
+TXN-101130,USR-2170,2024-03-05 15:23:27,302.53,In-Store,Platinum,Completed,Boston
+TXN-101131,USR-2065,2024-09-24 15:51:59,15.88,In-Store,Silver,Completed,New York
+TXN-101132,USR-2279,2024-09-15 20:36:00,237.46,In-Store,Platinum,Refunded,New York
+TXN-101133,USR-2163,2024-05-11 05:38:48,212.39,Mobile App,Silver,Completed,Chicago
+TXN-101134,USR-2253,2024-10-10 08:40:25,149.22,Online,Silver,Completed,Chicago
+TXN-101135,USR-2163,2024-05-28 02:48:25,298.08,In-Store,Silver,Refunded,New York
+TXN-101136,USR-2045,2024-01-21 08:32:43,34.05,In-Store,Silver,Completed,New York
+TXN-101137,USR-2283,2024-11-10 09:28:50,189.55,Mobile App,Bronze,Refunded,Chicago
+TXN-101138,USR-2269,2024-01-26 00:53:39,127.53,Mobile App,Silver,Completed,Seattle
+TXN-101139,USR-2349,2024-12-24 15:17:37,223.25,Mobile App,Silver,Completed,Boston
+TXN-101140,USR-2227,2024-06-11 03:14:04,157.27,Mobile App,Silver,Refunded,Seattle
+TXN-101141,USR-2329,2024-02-24 11:58:31,186.47,Online,Platinum,Completed,Seattle
+TXN-101142,USR-2034,2024-08-10 04:09:31,300.77,Mobile App,Platinum,Completed,Boston
+TXN-101143,USR-2131,2024-12-19 22:29:46,298.68,In-Store,Silver,Refunded,New York
+TXN-101144,USR-2045,2024-03-23 08:49:51,343.13,In-Store,Silver,Completed,New York
+TXN-101145,USR-2313,2024-06-22 22:24:02,181.56,In-Store,Gold,Refunded,Chicago
+TXN-101146,USR-2048,2024-04-29 18:43:36,210.82,Online,Platinum,Failed,Seattle
+TXN-101147,USR-2119,2024-05-18 05:57:28,349.56,In-Store,Bronze,Refunded,Boston
+TXN-101148,USR-2053,2024-09-25 00:00:12,287.12,Online,Platinum,Refunded,Austin
+TXN-101149,USR-2203,2024-03-25 04:12:01,235.5,Mobile App,Silver,Completed,Austin
+TXN-101150,USR-2278,2024-01-10 13:03:13,318.53,Online,Platinum,Failed,Boston
+TXN-101151,USR-2082,2024-03-02 17:11:52,324.65,Online,Platinum,Refunded,Austin
+TXN-101152,USR-2222,2024-01-05 08:19:36,187.43,In-Store,Silver,Refunded,Austin
+TXN-101153,USR-2329,2024-11-13 07:12:18,43.68,Mobile App,Silver,Refunded,Chicago
+TXN-101154,USR-2281,2024-08-24 14:07:11,241.45,Online,Platinum,Failed,San Francisco
+TXN-101155,USR-2297,2024-07-26 22:51:17,96.02,Online,Silver,Failed,San Francisco
+TXN-101156,USR-2174,2024-06-17 11:37:37,174.67,Mobile App,Platinum,Failed,Austin
+TXN-101157,USR-2151,2024-08-04 08:01:24,198.93,Mobile App,Bronze,Completed,San Francisco
+TXN-101158,USR-2015,2024-04-22 23:27:59,322.68,Online,Platinum,Completed,New York
+TXN-101159,USR-2399,2024-03-14 04:40:37,125.44,In-Store,Bronze,Refunded,Chicago
+TXN-101160,USR-2302,2024-02-06 01:04:32,305.58,In-Store,Platinum,Completed,New York
+TXN-101161,USR-2331,2024-06-15 10:11:38,296.91,Online,Bronze,Completed,Boston
+TXN-101162,USR-2184,2024-04-11 16:59:38,16.46,Mobile App,Silver,Completed,Seattle
+TXN-101163,USR-2228,2024-09-05 08:07:28,294.82,Mobile App,Bronze,Failed,Boston
+TXN-101164,USR-2119,2024-01-07 23:56:18,274.27,Online,Bronze,Completed,Boston
+TXN-101165,USR-2076,2024-07-15 23:13:15,227.26,Mobile App,Bronze,Completed,Austin
+TXN-101166,USR-2140,2024-06-04 22:15:10,206.49,In-Store,Gold,Completed,Chicago
+TXN-101167,USR-2092,2024-08-22 20:28:28,91.07,Online,Bronze,Completed,Boston
+TXN-101168,USR-2287,2024-01-06 07:08:05,143.79,Mobile App,Silver,Completed,New York
+TXN-101169,USR-2069,2024-09-09 21:42:03,278.14,In-Store,Platinum,Completed,Chicago
+TXN-101170,USR-2132,2024-11-03 19:36:51,166.16,In-Store,Gold,Failed,New York
+TXN-101171,USR-2357,2024-02-05 17:42:15,180.76,In-Store,Gold,Completed,San Francisco
+TXN-101172,USR-2200,2024-10-28 17:54:40,138.11,Mobile App,Gold,Failed,New York
+TXN-101173,USR-2368,2024-03-21 21:17:51,196.82,Mobile App,Gold,Refunded,San Francisco
+TXN-101174,USR-2190,2024-04-19 00:11:46,100.22,Mobile App,Platinum,Completed,Seattle
+TXN-101175,USR-2274,2024-03-18 03:20:04,133.57,In-Store,Gold,Refunded,Seattle
+TXN-101176,USR-2101,2024-09-13 20:13:58,203.12,Mobile App,Platinum,Completed,Boston
+TXN-101177,USR-2081,2024-06-01 02:19:18,293.76,Mobile App,Gold,Refunded,Chicago
+TXN-101178,USR-2078,2024-07-02 14:27:49,303.33,Mobile App,Platinum,Completed,New York
+TXN-101179,USR-2260,2024-12-09 05:48:57,112.39,In-Store,Platinum,Failed,Seattle
+TXN-101180,USR-2287,2024-04-26 19:20:33,235.06,Online,Platinum,Completed,Seattle
+TXN-101181,USR-2353,2024-01-10 05:38:17,305.28,In-Store,Gold,Completed,San Francisco
+TXN-101182,USR-2030,2024-03-08 21:53:31,348.17,In-Store,Gold,Completed,Austin
+TXN-101183,USR-2237,2024-06-26 19:48:12,260.49,Online,Gold,Completed,Chicago
+TXN-101184,USR-2388,2024-09-27 15:58:45,269.09,Mobile App,Platinum,Failed,Chicago
+TXN-101185,USR-2378,2024-08-17 05:54:22,318.84,Mobile App,Gold,Refunded,Boston
+TXN-101186,USR-2176,2024-01-25 15:15:46,95.97,Mobile App,Silver,Completed,San Francisco
+TXN-101187,USR-2286,2024-02-21 12:26:11,51.83,In-Store,Bronze,Completed,San Francisco
+TXN-101188,USR-2175,2024-02-06 14:07:52,235.41,Mobile App,Silver,Completed,San Francisco
+TXN-101189,USR-2116,2024-04-12 20:19:53,61.66,In-Store,Silver,Completed,Chicago
+TXN-101190,USR-2384,2024-05-08 09:31:29,222.85,Online,Bronze,Refunded,Boston
+TXN-101191,USR-2371,2024-05-16 22:24:12,52.41,In-Store,Bronze,Completed,San Francisco
+TXN-101192,USR-2085,2024-11-13 08:03:51,134.92,Mobile App,Silver,Refunded,Seattle
+TXN-101193,USR-2222,2024-05-13 13:48:33,318.55,Online,Bronze,Refunded,Seattle
+TXN-101194,USR-2186,2024-10-04 15:27:58,89.85,In-Store,Gold,Refunded,San Francisco
+TXN-101195,USR-2149,2024-10-20 20:00:49,334.78,Mobile App,Bronze,Completed,Seattle
+TXN-101196,USR-2320,2024-01-31 10:40:14,210.84,Mobile App,Gold,Completed,San Francisco
+TXN-101197,USR-2183,2024-06-25 05:18:27,268.19,In-Store,Bronze,Completed,Austin
+TXN-101198,USR-2069,2024-06-10 10:54:49,77.47,Mobile App,Silver,Refunded,Chicago
+TXN-101199,USR-2226,2024-02-24 12:35:48,144.07,Online,Gold,Completed,Austin
+TXN-101200,USR-2191,2024-10-17 04:04:09,255.91,Online,Platinum,Refunded,San Francisco
+TXN-101201,USR-2051,2024-04-10 00:26:00,267.34,In-Store,Bronze,Completed,Seattle
+TXN-101202,USR-2335,2024-08-29 08:12:20,146.41,Online,Platinum,Refunded,Seattle
+TXN-101203,USR-2119,2024-01-08 20:04:08,217.17,Online,Gold,Completed,New York
+TXN-101204,USR-2223,2024-01-13 14:47:32,330.24,In-Store,Gold,Refunded,Boston
+TXN-101205,USR-2315,2024-02-18 13:28:56,195.85,In-Store,Platinum,Failed,Austin
+TXN-101206,USR-2116,2024-03-24 14:51:46,332.46,Mobile App,Silver,Completed,Seattle
+TXN-101207,USR-2284,2024-05-13 15:46:09,335.69,Online,Gold,Failed,Boston
+TXN-101208,USR-2077,2024-04-04 02:19:16,63.66,Mobile App,Gold,Completed,San Francisco
+TXN-101209,USR-2023,2024-04-02 06:05:35,200.25,Online,Silver,Completed,San Francisco
+TXN-101210,USR-2067,2024-05-27 00:46:38,136.21,Mobile App,Silver,Refunded,Seattle
+TXN-101211,USR-2312,2024-08-17 07:34:48,51.92,Online,Gold,Completed,Boston
+TXN-101212,USR-2132,2024-10-01 16:01:43,314.93,Online,Gold,Completed,Chicago
+TXN-101213,USR-2223,2024-02-02 20:07:22,139.79,Online,Silver,Failed,Boston
+TXN-101214,USR-2299,2024-02-11 15:12:17,177.02,Mobile App,Bronze,Refunded,Austin
+TXN-101215,USR-2075,2024-06-30 15:16:30,53.42,In-Store,Silver,Failed,Austin
+TXN-101216,USR-2173,2024-03-03 19:22:26,319.75,In-Store,Bronze,Completed,Austin
+TXN-101217,USR-2072,2024-07-14 12:12:43,42.93,Mobile App,Silver,Failed,Seattle
+TXN-101218,USR-2079,2024-06-03 04:57:45,47.81,In-Store,Bronze,Completed,San Francisco
+TXN-101219,USR-2226,2024-07-06 23:38:21,242.6,Online,Bronze,Completed,San Francisco
+TXN-101220,USR-2070,2024-01-01 09:07:23,187.14,Mobile App,Gold,Failed,San Francisco
+TXN-101221,USR-2304,2024-12-01 07:21:59,296.56,Online,Bronze,Failed,San Francisco
+TXN-101222,USR-2140,2024-03-09 23:10:50,32.12,Online,Silver,Completed,Boston
+TXN-101223,USR-2193,2024-08-26 00:48:29,96.75,Online,Silver,Failed,Boston
+TXN-101224,USR-2158,2024-05-02 19:16:32,309.97,In-Store,Platinum,Completed,Austin
+TXN-101225,USR-2389,2024-01-19 10:57:23,30.82,Mobile App,Bronze,Refunded,Seattle
+TXN-101226,USR-2399,2024-06-27 08:24:37,106.5,In-Store,Gold,Completed,San Francisco
+TXN-101227,USR-2320,2024-04-03 05:50:04,194.72,Mobile App,Bronze,Completed,New York
+TXN-101228,USR-2038,2024-06-22 08:49:00,293.09,Online,Bronze,Completed,New York
+TXN-101229,USR-2384,2024-05-25 18:01:16,48.54,Online,Bronze,Completed,Seattle
+TXN-101230,USR-2158,2024-07-26 22:26:59,64.88,In-Store,Silver,Completed,San Francisco
+TXN-101231,USR-2120,2024-03-17 12:03:02,25.56,In-Store,Bronze,Completed,Boston
+TXN-101232,USR-2198,2024-06-08 15:29:36,55.72,Online,Platinum,Failed,New York
+TXN-101233,USR-2121,2024-02-03 09:08:47,204.39,In-Store,Platinum,Failed,Chicago
+TXN-101234,USR-2377,2024-07-17 04:09:39,216.08,In-Store,Gold,Refunded,Boston
+TXN-101235,USR-2248,2024-01-09 23:37:53,176.52,Mobile App,Silver,Refunded,New York
+TXN-101236,USR-2131,2024-12-20 16:48:12,276.48,Online,Platinum,Completed,New York
+TXN-101237,USR-2222,2024-11-04 11:11:55,105.11,Online,Gold,Completed,New York
+TXN-101238,USR-2092,2024-02-01 10:17:38,168.69,Online,Bronze,Completed,Seattle
+TXN-101239,USR-2135,2024-06-12 05:37:35,136.21,In-Store,Platinum,Completed,Chicago
+TXN-101240,USR-2315,2024-02-14 14:47:36,130.28,In-Store,Silver,Refunded,Austin
+TXN-101241,USR-2219,2024-10-12 04:44:44,41.21,In-Store,Bronze,Refunded,Boston
+TXN-101242,USR-2386,2024-11-24 17:33:15,182.66,Mobile App,Silver,Failed,Seattle
+TXN-101243,USR-2181,2024-10-24 01:30:01,50.69,Mobile App,Platinum,Refunded,Seattle
+TXN-101244,USR-2112,2024-06-27 04:00:45,139.71,Online,Silver,Completed,Seattle
+TXN-101245,USR-2268,2024-01-19 01:46:05,265.39,Online,Silver,Refunded,Chicago
+TXN-101246,USR-2351,2024-04-27 06:09:12,238.52,Mobile App,Platinum,Completed,Austin
+TXN-101247,USR-2090,2024-01-01 07:54:30,157.13,Mobile App,Bronze,Refunded,New York
+TXN-101248,USR-2234,2024-03-08 14:52:36,276.01,In-Store,Bronze,Refunded,San Francisco
+TXN-101249,USR-2095,2024-06-03 02:16:38,186.31,In-Store,Platinum,Completed,Chicago
+TXN-101250,USR-2212,2024-05-30 19:12:03,175.53,Mobile App,Platinum,Completed,Seattle
+TXN-101251,USR-2289,2024-12-26 00:00:41,213.71,Online,Silver,Refunded,Austin
+TXN-101252,USR-2282,2024-01-11 23:50:19,276.1,Mobile App,Silver,Failed,Austin
+TXN-101253,USR-2349,2024-10-10 02:10:50,323.38,Online,Bronze,Failed,San Francisco
+TXN-101254,USR-2295,2024-10-01 13:13:20,265.18,In-Store,Bronze,Completed,Boston
+TXN-101255,USR-2329,2024-05-08 02:14:36,176.66,In-Store,Silver,Completed,San Francisco
+TXN-101256,USR-2032,2024-10-15 11:38:51,319.13,In-Store,Silver,Completed,Seattle
+TXN-101257,USR-2048,2024-07-18 10:45:14,196.98,Online,Gold,Completed,Austin
+TXN-101258,USR-2063,2024-02-14 08:32:22,79.51,Mobile App,Platinum,Failed,Boston
+TXN-101259,USR-2027,2024-08-25 23:54:53,127.11,In-Store,Gold,Refunded,Seattle
+TXN-101260,USR-2244,2024-08-21 02:53:53,209.85,Online,Gold,Completed,Chicago
+TXN-101261,USR-2069,2024-07-31 03:44:51,179.26,Mobile App,Gold,Completed,Austin
+TXN-101262,USR-2182,2024-07-26 14:14:50,262.15,In-Store,Bronze,Failed,New York
+TXN-101263,USR-2221,2024-09-22 21:58:20,179.99,In-Store,Gold,Completed,Austin
+TXN-101264,USR-2124,2024-02-06 13:14:48,347.71,Online,Platinum,Completed,San Francisco
+TXN-101265,USR-2180,2024-10-19 13:12:48,289.02,Mobile App,Bronze,Refunded,Austin
+TXN-101266,USR-2305,2024-12-20 21:45:17,218.95,In-Store,Bronze,Completed,New York
+TXN-101267,USR-2293,2024-08-17 02:59:17,191.06,In-Store,Bronze,Completed,Austin
+TXN-101268,USR-2271,2024-03-21 11:04:17,248.73,In-Store,Bronze,Completed,Austin
+TXN-101269,USR-2039,2024-11-04 21:08:56,347.02,In-Store,Silver,Refunded,New York
+TXN-101270,USR-2199,2024-06-12 17:31:09,283.83,Online,Silver,Completed,New York
+TXN-101271,USR-2240,2024-08-12 15:02:19,303.43,Online,Bronze,Failed,San Francisco
+TXN-101272,USR-2352,2024-09-18 04:40:13,294.66,Online,Gold,Failed,Boston
+TXN-101273,USR-2151,2024-03-28 08:17:21,187.82,Mobile App,Platinum,Completed,Chicago
+TXN-101274,USR-2348,2024-11-18 16:13:24,322.22,Online,Silver,Failed,Austin
+TXN-101275,USR-2142,2024-12-19 17:02:53,217.26,Mobile App,Gold,Completed,New York
+TXN-101276,USR-2224,2024-10-14 07:07:30,38.36,Online,Gold,Completed,Seattle
+TXN-101277,USR-2034,2024-12-14 18:14:56,293.74,Online,Bronze,Completed,Boston
+TXN-101278,USR-2093,2024-09-27 09:10:48,150.95,In-Store,Platinum,Completed,Chicago
+TXN-101279,USR-2292,2024-11-16 07:49:45,102.48,Online,Gold,Failed,San Francisco
+TXN-101280,USR-2119,2024-01-21 11:23:52,120.17,In-Store,Silver,Completed,New York
+TXN-101281,USR-2395,2024-10-13 04:12:15,215.27,Mobile App,Bronze,Refunded,Boston
+TXN-101282,USR-2300,2024-12-08 12:10:36,248.08,In-Store,Platinum,Refunded,Chicago
+TXN-101283,USR-2322,2024-10-17 23:35:37,321.41,In-Store,Silver,Completed,Boston
+TXN-101284,USR-2055,2024-03-14 01:59:16,176.96,Mobile App,Bronze,Refunded,Austin
+TXN-101285,USR-2205,2024-03-24 19:19:59,36.56,In-Store,Platinum,Failed,Chicago
+TXN-101286,USR-2219,2024-02-17 00:01:27,24.64,Mobile App,Silver,Refunded,Boston
+TXN-101287,USR-2150,2024-02-21 11:57:35,251.63,In-Store,Silver,Completed,Boston
+TXN-101288,USR-2087,2024-12-07 14:05:04,46.51,In-Store,Silver,Completed,New York
+TXN-101289,USR-2210,2024-05-01 10:18:26,76.92,Mobile App,Bronze,Completed,New York
+TXN-101290,USR-2278,2024-04-14 06:11:11,232.35,Online,Gold,Completed,Seattle
+TXN-101291,USR-2138,2024-03-02 02:31:58,239.25,In-Store,Gold,Completed,Chicago
+TXN-101292,USR-2386,2024-06-19 13:48:38,17.45,Mobile App,Gold,Completed,Boston
+TXN-101293,USR-2046,2024-09-12 07:07:57,238.88,Online,Gold,Completed,Austin
+TXN-101294,USR-2140,2024-02-10 00:29:49,220.25,Mobile App,Platinum,Completed,San Francisco
+TXN-101295,USR-2098,2024-12-14 11:01:17,195.62,Online,Platinum,Failed,New York
+TXN-101296,USR-2163,2024-11-21 17:54:34,293.32,Mobile App,Bronze,Completed,Boston
+TXN-101297,USR-2324,2024-03-10 13:10:42,33.69,Mobile App,Bronze,Failed,Boston
+TXN-101298,USR-2399,2024-05-28 20:54:09,24.1,Mobile App,Gold,Completed,Chicago
+TXN-101299,USR-2383,2024-09-03 06:55:25,213.87,Online,Silver,Failed,Austin
+TXN-101300,USR-2195,2024-06-13 10:37:16,159.98,In-Store,Silver,Refunded,Chicago
+TXN-101301,USR-2291,2024-02-06 05:20:39,93.3,In-Store,Gold,Completed,New York
+TXN-101302,USR-2033,2024-09-19 20:18:04,277.12,Online,Silver,Failed,San Francisco
+TXN-101303,USR-2064,2024-04-24 04:48:05,233.99,Online,Platinum,Completed,Austin
+TXN-101304,USR-2344,2024-06-08 06:30:58,186.65,Online,Silver,Completed,San Francisco
+TXN-101305,USR-2345,2024-04-02 11:31:56,195.5,Mobile App,Silver,Failed,Austin
+TXN-101306,USR-2189,2024-05-28 01:29:51,329.59,Mobile App,Gold,Completed,Boston
+TXN-101307,USR-2019,2024-11-11 07:47:10,160.61,Mobile App,Silver,Failed,San Francisco
+TXN-101308,USR-2127,2024-02-21 20:47:00,74.16,In-Store,Gold,Failed,San Francisco
+TXN-101309,USR-2010,2024-11-19 10:51:13,105.11,Online,Gold,Refunded,Chicago
+TXN-101310,USR-2388,2024-11-09 09:25:06,227.26,In-Store,Gold,Failed,Seattle
+TXN-101311,USR-2139,2024-04-06 14:24:44,297.58,In-Store,Platinum,Refunded,Seattle
+TXN-101312,USR-2216,2024-02-07 07:57:37,124.46,Mobile App,Platinum,Completed,San Francisco
+TXN-101313,USR-2022,2024-07-22 03:01:38,168.4,Online,Bronze,Completed,New York
+TXN-101314,USR-2390,2024-02-22 23:06:00,282.39,In-Store,Platinum,Failed,Chicago
+TXN-101315,USR-2140,2024-06-05 02:35:12,262.76,In-Store,Platinum,Completed,Seattle
+TXN-101316,USR-2222,2024-08-13 00:18:47,165.74,Mobile App,Platinum,Refunded,New York
+TXN-101317,USR-2209,2024-09-06 12:19:36,168.29,Online,Platinum,Completed,Seattle
+TXN-101318,USR-2026,2024-12-18 16:53:52,298.5,Online,Bronze,Completed,New York
+TXN-101319,USR-2388,2024-10-04 23:57:55,282.47,Mobile App,Bronze,Completed,San Francisco
+TXN-101320,USR-2200,2024-10-09 16:28:44,292.81,Mobile App,Bronze,Refunded,Boston
+TXN-101321,USR-2173,2024-01-08 18:26:22,196.84,In-Store,Bronze,Completed,Austin
+TXN-101322,USR-2251,2024-09-22 06:51:57,102.35,Online,Silver,Completed,San Francisco
+TXN-101323,USR-2355,2024-12-10 16:57:20,339.84,In-Store,Platinum,Completed,Seattle
+TXN-101324,USR-2264,2024-12-25 18:13:24,21.25,Mobile App,Gold,Completed,New York
+TXN-101325,USR-2330,2024-10-01 17:32:03,276.82,In-Store,Silver,Completed,Austin
+TXN-101326,USR-2175,2024-10-18 00:49:14,30.26,Mobile App,Silver,Completed,Seattle
+TXN-101327,USR-2222,2024-08-16 06:56:53,173.0,Online,Gold,Completed,Austin
+TXN-101328,USR-2063,2024-05-08 07:54:33,336.25,Online,Silver,Completed,Seattle
+TXN-101329,USR-2165,2024-05-26 04:13:42,158.32,Mobile App,Bronze,Refunded,Boston
+TXN-101330,USR-2210,2024-04-04 22:50:50,188.3,In-Store,Platinum,Completed,Seattle
+TXN-101331,USR-2026,2024-03-26 17:23:47,80.61,Online,Bronze,Refunded,New York
+TXN-101332,USR-2394,2024-08-01 07:34:52,299.8,In-Store,Platinum,Completed,Seattle
+TXN-101333,USR-2170,2024-03-21 22:23:37,338.89,Online,Gold,Completed,Boston
+TXN-101334,USR-2257,2024-10-02 00:05:30,64.39,Mobile App,Platinum,Completed,San Francisco
+TXN-101335,USR-2268,2024-03-24 23:27:18,269.26,Mobile App,Gold,Refunded,Austin
+TXN-101336,USR-2075,2024-03-24 17:50:07,331.69,Mobile App,Gold,Completed,Boston
+TXN-101337,USR-2144,2024-07-16 13:08:54,225.67,In-Store,Platinum,Completed,Boston
+TXN-101338,USR-2378,2024-09-18 20:36:26,92.93,Online,Silver,Completed,Chicago
+TXN-101339,USR-2189,2024-10-04 07:33:45,242.68,In-Store,Bronze,Refunded,Austin
+TXN-101340,USR-2112,2024-12-02 11:18:42,311.78,Mobile App,Platinum,Completed,Austin
+TXN-101341,USR-2219,2024-05-30 17:34:46,241.19,Online,Platinum,Completed,Austin
+TXN-101342,USR-2275,2024-12-16 04:43:19,248.37,In-Store,Platinum,Completed,Austin
+TXN-101343,USR-2135,2024-08-26 04:08:38,338.67,Mobile App,Gold,Refunded,Boston
+TXN-101344,USR-2122,2024-02-23 17:23:50,296.17,In-Store,Gold,Completed,Chicago
+TXN-101345,USR-2228,2024-12-03 13:39:05,278.72,Online,Silver,Refunded,Austin
+TXN-101346,USR-2199,2024-01-10 17:13:25,155.66,Mobile App,Silver,Refunded,New York
+TXN-101347,USR-2245,2024-08-19 18:19:32,171.53,Mobile App,Gold,Refunded,Chicago
+TXN-101348,USR-2152,2024-10-24 16:35:03,40.47,Online,Silver,Completed,New York
+TXN-101349,USR-2318,2024-10-05 16:46:12,34.49,Online,Gold,Failed,Boston
+TXN-101350,USR-2017,2024-07-15 14:30:17,139.82,Online,Silver,Refunded,Boston
+TXN-101351,USR-2148,2024-11-06 21:06:34,130.04,Mobile App,Platinum,Completed,San Francisco
+TXN-101352,USR-2125,2024-12-01 21:37:52,334.53,In-Store,Silver,Completed,Austin
+TXN-101353,USR-2220,2024-09-17 15:10:10,226.48,Online,Bronze,Completed,San Francisco
+TXN-101354,USR-2238,2024-01-31 13:21:48,301.58,Online,Bronze,Completed,Boston
+TXN-101355,USR-2125,2024-05-20 11:02:15,210.95,Mobile App,Bronze,Completed,New York
+TXN-101356,USR-2307,2024-06-03 23:54:08,183.12,Mobile App,Bronze,Failed,New York
+TXN-101357,USR-2280,2024-03-24 12:17:05,243.75,In-Store,Platinum,Completed,San Francisco
+TXN-101358,USR-2205,2024-07-01 16:17:42,40.63,Mobile App,Platinum,Refunded,New York
+TXN-101359,USR-2261,2024-04-18 23:58:45,186.23,In-Store,Platinum,Refunded,Boston
+TXN-101360,USR-2298,2024-10-30 16:31:13,148.96,Mobile App,Silver,Refunded,Boston
+TXN-101361,USR-2314,2024-05-23 06:01:31,263.03,Mobile App,Gold,Completed,Seattle
+TXN-101362,USR-2300,2024-01-27 07:56:10,20.62,Mobile App,Silver,Completed,Boston
+TXN-101363,USR-2119,2024-09-30 13:13:11,16.21,Online,Platinum,Completed,Austin
+TXN-101364,USR-2146,2024-09-21 05:52:21,120.71,Online,Platinum,Completed,Chicago
+TXN-101365,USR-2079,2024-03-24 23:53:21,99.88,Online,Platinum,Completed,Austin
+TXN-101366,USR-2016,2024-04-04 14:51:07,177.33,Online,Bronze,Completed,San Francisco
+TXN-101367,USR-2232,2024-04-26 05:02:49,128.76,Mobile App,Silver,Failed,New York
+TXN-101368,USR-2096,2024-01-07 11:32:03,217.91,In-Store,Silver,Completed,Boston
+TXN-101369,USR-2115,2024-05-18 18:43:55,176.09,Online,Platinum,Failed,Austin
+TXN-101370,USR-2158,2024-02-05 00:28:09,175.49,Online,Gold,Refunded,New York
+TXN-101371,USR-2258,2024-05-25 04:53:21,17.9,Online,Gold,Completed,Austin
+TXN-101372,USR-2395,2024-03-22 13:41:25,194.06,In-Store,Gold,Completed,Boston
+TXN-101373,USR-2085,2024-05-13 11:46:10,178.8,In-Store,Bronze,Completed,Seattle
+TXN-101374,USR-2267,2024-01-30 12:08:59,251.47,Online,Platinum,Completed,San Francisco
+TXN-101375,USR-2184,2024-02-12 22:53:10,296.23,Mobile App,Platinum,Failed,San Francisco
+TXN-101376,USR-2388,2024-11-27 14:07:43,74.57,Online,Silver,Failed,San Francisco
+TXN-101377,USR-2272,2024-10-24 06:19:07,45.72,Online,Bronze,Failed,Chicago
+TXN-101378,USR-2272,2024-03-14 10:20:24,289.41,Mobile App,Silver,Completed,Boston
+TXN-101379,USR-2310,2024-09-24 15:13:33,119.44,In-Store,Gold,Completed,Seattle
+TXN-101380,USR-2237,2024-11-22 09:14:57,342.66,In-Store,Bronze,Completed,Chicago
+TXN-101381,USR-2032,2024-03-16 00:40:46,120.32,Mobile App,Bronze,Failed,New York
+TXN-101382,USR-2151,2024-05-09 01:38:04,44.52,In-Store,Gold,Refunded,San Francisco
+TXN-101383,USR-2100,2024-01-16 03:25:35,334.01,Online,Bronze,Completed,San Francisco
+TXN-101384,USR-2151,2024-09-17 20:52:17,165.68,In-Store,Bronze,Completed,New York
+TXN-101385,USR-2315,2024-09-14 17:36:30,135.79,Mobile App,Gold,Refunded,Austin
+TXN-101386,USR-2208,2024-05-06 10:13:06,94.52,Mobile App,Bronze,Refunded,Seattle
+TXN-101387,USR-2379,2024-06-06 21:52:35,215.21,In-Store,Gold,Completed,San Francisco
+TXN-101388,USR-2078,2024-12-29 02:13:53,154.69,In-Store,Bronze,Completed,New York
+TXN-101389,USR-2214,2024-09-05 19:54:38,322.44,Mobile App,Bronze,Completed,New York
+TXN-101390,USR-2030,2024-04-07 02:42:58,228.21,Online,Bronze,Failed,Austin
+TXN-101391,USR-2274,2024-02-18 21:54:00,154.83,Online,Bronze,Completed,Boston
+TXN-101392,USR-2255,2024-09-09 14:00:48,325.84,Mobile App,Platinum,Completed,Chicago
+TXN-101393,USR-2015,2024-08-10 12:08:35,79.84,In-Store,Bronze,Failed,Boston
+TXN-101394,USR-2001,2024-09-14 02:44:28,130.66,In-Store,Gold,Completed,Austin
+TXN-101395,USR-2066,2024-09-30 04:42:53,199.67,Online,Silver,Completed,Chicago
+TXN-101396,USR-2015,2024-12-20 12:33:20,336.65,Mobile App,Gold,Completed,Seattle
+TXN-101397,USR-2252,2024-06-28 20:13:27,100.12,Online,Silver,Completed,Seattle
+TXN-101398,USR-2179,2024-10-05 12:57:36,113.91,Online,Gold,Completed,Boston
+TXN-101399,USR-2262,2024-09-02 08:21:26,251.68,In-Store,Platinum,Completed,New York
+TXN-101400,USR-2194,2024-11-03 07:24:11,111.49,Online,Gold,Completed,New York
+TXN-101401,USR-2214,2024-04-12 07:54:17,298.81,Mobile App,Platinum,Completed,Boston
+TXN-101402,USR-2310,2024-04-09 21:03:02,28.96,Online,Gold,Completed,Austin
+TXN-101403,USR-2200,2024-05-31 01:04:43,83.42,Mobile App,Gold,Completed,Austin
+TXN-101404,USR-2068,2024-07-16 13:02:47,187.47,In-Store,Platinum,Completed,Boston
+TXN-101405,USR-2195,2024-08-26 04:45:56,157.57,In-Store,Silver,Completed,New York
+TXN-101406,USR-2105,2024-09-08 07:54:55,235.77,Online,Silver,Refunded,Seattle
+TXN-101407,USR-2011,2024-12-03 03:36:55,347.42,Online,Platinum,Completed,New York
+TXN-101408,USR-2143,2024-10-19 12:40:14,293.29,Mobile App,Bronze,Refunded,Seattle
+TXN-101409,USR-2315,2024-05-07 21:01:40,86.8,Online,Gold,Completed,Seattle
+TXN-101410,USR-2300,2024-10-05 22:39:03,259.5,In-Store,Gold,Completed,San Francisco
+TXN-101411,USR-2037,2024-06-27 11:47:45,253.28,In-Store,Bronze,Failed,San Francisco
+TXN-101412,USR-2119,2024-08-16 13:26:27,162.57,Mobile App,Bronze,Completed,Boston
+TXN-101413,USR-2209,2024-08-07 04:35:02,87.04,Mobile App,Silver,Refunded,Chicago
+TXN-101414,USR-2336,2024-04-09 08:40:17,180.3,In-Store,Platinum,Refunded,Boston
+TXN-101415,USR-2270,2024-09-24 11:46:10,294.63,In-Store,Silver,Refunded,Seattle
+TXN-101416,USR-2085,2024-07-26 16:39:40,274.39,In-Store,Silver,Completed,Chicago
+TXN-101417,USR-2269,2024-10-22 04:59:10,255.16,Online,Silver,Completed,Chicago
+TXN-101418,USR-2125,2024-07-17 01:06:31,85.24,In-Store,Gold,Completed,Austin
+TXN-101419,USR-2274,2024-07-07 08:08:25,243.31,Mobile App,Platinum,Completed,Seattle
+TXN-101420,USR-2009,2024-11-07 08:28:49,332.95,In-Store,Silver,Failed,Austin
+TXN-101421,USR-2137,2024-07-03 10:47:52,207.47,Mobile App,Silver,Completed,New York
+TXN-101422,USR-2118,2024-07-04 11:19:48,228.12,Mobile App,Gold,Completed,Boston
+TXN-101423,USR-2363,2024-07-14 07:47:59,215.9,In-Store,Platinum,Completed,San Francisco
+TXN-101424,USR-2275,2024-09-23 08:24:37,338.4,Online,Gold,Refunded,Seattle
+TXN-101425,USR-2197,2024-02-16 17:16:49,158.56,In-Store,Bronze,Completed,Seattle
+TXN-101426,USR-2316,2024-04-14 03:59:57,157.17,In-Store,Platinum,Refunded,San Francisco
+TXN-101427,USR-2162,2024-06-18 06:13:57,272.11,Mobile App,Bronze,Completed,Seattle
+TXN-101428,USR-2206,2024-12-29 06:14:11,192.35,In-Store,Bronze,Refunded,New York
+TXN-101429,USR-2289,2024-03-12 08:04:21,132.57,Online,Bronze,Completed,Austin
+TXN-101430,USR-2098,2024-08-11 13:02:52,43.76,Mobile App,Silver,Completed,Chicago
+TXN-101431,USR-2143,2024-07-29 06:40:53,57.29,In-Store,Silver,Completed,San Francisco
+TXN-101432,USR-2395,2024-08-02 21:06:13,71.08,Online,Gold,Failed,Austin
+TXN-101433,USR-2335,2024-12-05 12:33:04,334.9,In-Store,Bronze,Completed,San Francisco
+TXN-101434,USR-2004,2024-01-02 22:40:42,80.84,Online,Gold,Completed,Chicago
+TXN-101435,USR-2224,2024-06-04 00:10:44,140.53,Mobile App,Platinum,Completed,New York
+TXN-101436,USR-2177,2024-01-07 03:00:37,102.51,Mobile App,Silver,Completed,Seattle
+TXN-101437,USR-2078,2024-07-07 04:23:12,28.7,Mobile App,Platinum,Refunded,Boston
+TXN-101438,USR-2358,2024-05-09 05:31:43,181.08,In-Store,Silver,Completed,Austin
+TXN-101439,USR-2356,2024-08-20 17:53:17,224.06,In-Store,Silver,Completed,Boston
+TXN-101440,USR-2271,2024-12-25 10:09:42,151.94,In-Store,Silver,Completed,Seattle
+TXN-101441,USR-2186,2024-12-08 05:45:40,72.19,Mobile App,Gold,Completed,Boston
+TXN-101442,USR-2332,2024-09-18 14:11:54,201.62,Mobile App,Platinum,Completed,San Francisco
+TXN-101443,USR-2163,2024-05-30 00:21:57,61.48,Online,Platinum,Failed,San Francisco
+TXN-101444,USR-2111,2024-07-17 20:10:18,139.21,Mobile App,Gold,Failed,Boston
+TXN-101445,USR-2202,2024-11-19 04:37:28,164.35,Online,Platinum,Completed,San Francisco
+TXN-101446,USR-2042,2024-08-23 19:02:49,248.48,In-Store,Bronze,Failed,Austin
+TXN-101447,USR-2247,2024-09-20 03:33:39,139.06,In-Store,Gold,Completed,San Francisco
+TXN-101448,USR-2049,2024-03-21 00:08:23,217.35,In-Store,Bronze,Completed,Austin
+TXN-101449,USR-2141,2024-09-18 08:28:39,196.4,Online,Gold,Failed,Boston
+TXN-101450,USR-2292,2024-05-16 02:56:34,106.16,Mobile App,Gold,Refunded,Seattle
+TXN-101451,USR-2018,2024-10-08 16:08:19,21.28,In-Store,Gold,Refunded,Boston
+TXN-101452,USR-2362,2024-10-24 10:06:00,228.95,Mobile App,Platinum,Completed,Boston
+TXN-101453,USR-2252,2024-08-06 21:51:11,127.66,Online,Silver,Completed,Boston
+TXN-101454,USR-2001,2024-12-14 14:11:24,103.99,Online,Platinum,Failed,Austin
+TXN-101455,USR-2355,2024-03-22 18:05:11,114.98,Mobile App,Platinum,Completed,Austin
+TXN-101456,USR-2063,2024-05-09 08:01:34,237.44,In-Store,Gold,Completed,Austin
+TXN-101457,USR-2232,2024-04-12 01:45:32,271.78,Online,Bronze,Completed,Boston
+TXN-101458,USR-2134,2024-05-21 20:40:43,177.06,Mobile App,Gold,Failed,Austin
+TXN-101459,USR-2130,2024-10-10 23:32:48,89.79,In-Store,Platinum,Completed,San Francisco
+TXN-101460,USR-2048,2024-05-25 06:47:43,193.88,Mobile App,Silver,Refunded,Seattle
+TXN-101461,USR-2340,2024-07-27 07:40:21,65.8,Mobile App,Gold,Completed,San Francisco
+TXN-101462,USR-2282,2024-08-14 01:18:49,294.39,Mobile App,Platinum,Completed,Boston
+TXN-101463,USR-2306,2024-07-13 19:06:43,294.01,Online,Platinum,Completed,Austin
+TXN-101464,USR-2022,2024-10-27 08:43:34,278.78,Mobile App,Bronze,Completed,Chicago
+TXN-101465,USR-2210,2024-09-11 10:54:59,94.84,In-Store,Gold,Completed,Austin
+TXN-101466,USR-2000,2024-06-04 12:26:17,21.11,In-Store,Platinum,Completed,Boston
+TXN-101467,USR-2366,2024-09-16 23:38:31,100.25,In-Store,Platinum,Completed,Boston
+TXN-101468,USR-2355,2024-05-15 15:42:25,341.35,In-Store,Gold,Completed,Seattle
+TXN-101469,USR-2174,2024-12-30 14:31:50,188.6,Mobile App,Gold,Completed,Boston
+TXN-101470,USR-2392,2024-03-15 03:54:31,27.42,In-Store,Platinum,Refunded,New York
+TXN-101471,USR-2009,2024-01-13 03:10:33,169.14,In-Store,Bronze,Completed,New York
+TXN-101472,USR-2224,2024-11-03 00:43:03,329.94,In-Store,Gold,Completed,Seattle
+TXN-101473,USR-2017,2024-03-10 03:59:36,196.9,In-Store,Gold,Refunded,San Francisco
+TXN-101474,USR-2348,2024-02-12 15:48:04,148.29,In-Store,Gold,Completed,Seattle
+TXN-101475,USR-2399,2024-12-24 14:12:48,237.64,In-Store,Platinum,Completed,Austin
+TXN-101476,USR-2205,2024-06-15 09:18:56,133.24,Mobile App,Silver,Completed,San Francisco
+TXN-101477,USR-2344,2024-01-18 15:51:42,250.58,Mobile App,Bronze,Completed,Austin
+TXN-101478,USR-2065,2024-10-29 13:38:56,193.88,Online,Silver,Completed,Chicago
+TXN-101479,USR-2176,2024-01-29 21:33:27,267.35,Mobile App,Silver,Completed,New York
+TXN-101480,USR-2309,2024-07-10 06:25:20,320.11,In-Store,Gold,Refunded,Seattle
+TXN-101481,USR-2116,2024-03-28 09:18:02,150.74,Mobile App,Platinum,Refunded,Boston
+TXN-101482,USR-2395,2024-12-09 11:34:06,153.71,Online,Gold,Failed,Seattle
+TXN-101483,USR-2011,2024-12-12 03:33:36,250.7,In-Store,Bronze,Completed,Boston
+TXN-101484,USR-2026,2024-05-21 10:38:21,240.64,In-Store,Platinum,Refunded,San Francisco
+TXN-101485,USR-2287,2024-03-08 14:47:17,145.59,Mobile App,Silver,Completed,Boston
+TXN-101486,USR-2212,2024-08-17 15:17:30,315.47,Mobile App,Bronze,Completed,Chicago
+TXN-101487,USR-2259,2024-02-10 06:25:32,145.76,Online,Silver,Failed,Boston
+TXN-101488,USR-2065,2024-04-12 11:17:54,281.92,In-Store,Silver,Completed,San Francisco
+TXN-101489,USR-2081,2024-07-08 23:58:17,42.67,In-Store,Silver,Refunded,San Francisco
+TXN-101490,USR-2316,2024-05-03 16:23:07,147.1,Mobile App,Gold,Completed,Boston
+TXN-101491,USR-2322,2024-03-24 09:48:10,141.48,Online,Gold,Completed,Boston
+TXN-101492,USR-2162,2024-07-21 05:56:45,110.95,Online,Gold,Completed,New York
+TXN-101493,USR-2109,2024-01-08 02:28:40,323.66,In-Store,Gold,Refunded,Chicago
+TXN-101494,USR-2029,2024-07-28 15:59:58,200.13,Online,Silver,Completed,Austin
+TXN-101495,USR-2369,2024-07-27 13:44:30,186.85,Mobile App,Platinum,Refunded,New York
+TXN-101496,USR-2133,2024-01-29 22:23:52,239.7,Mobile App,Silver,Refunded,Chicago
+TXN-101497,USR-2124,2024-02-07 20:15:42,104.43,Online,Silver,Completed,Austin
+TXN-101498,USR-2086,2024-03-16 23:04:41,84.36,Online,Platinum,Failed,Austin
+TXN-101499,USR-2149,2024-08-10 12:50:23,319.16,Online,Platinum,Refunded,Boston
+TXN-101500,USR-2340,2024-04-02 03:13:17,160.89,Mobile App,Platinum,Refunded,Chicago
+TXN-101501,USR-2379,2024-09-11 01:38:20,140.01,Mobile App,Bronze,Failed,Boston
+TXN-101502,USR-2213,2024-01-17 05:34:22,336.08,Mobile App,Platinum,Completed,Seattle
+TXN-101503,USR-2025,2024-08-11 00:53:26,49.5,Online,Bronze,Completed,Chicago
+TXN-101504,USR-2343,2024-05-07 13:54:08,144.69,Mobile App,Gold,Completed,Seattle
+TXN-101505,USR-2219,2024-02-02 08:32:52,115.0,Mobile App,Bronze,Refunded,San Francisco
+TXN-101506,USR-2367,2024-10-31 17:15:27,219.09,Mobile App,Bronze,Completed,Seattle
+TXN-101507,USR-2368,2024-02-20 18:06:14,231.13,Mobile App,Bronze,Refunded,Boston
+TXN-101508,USR-2305,2024-01-27 20:32:13,243.7,In-Store,Gold,Refunded,Seattle
+TXN-101509,USR-2293,2024-02-25 05:24:50,77.92,In-Store,Platinum,Completed,Austin
+TXN-101510,USR-2005,2024-05-08 23:31:31,107.89,Online,Bronze,Refunded,Seattle
+TXN-101511,USR-2127,2024-05-12 09:40:48,259.09,Online,Platinum,Refunded,New York
+TXN-101512,USR-2071,2024-12-26 20:58:44,52.88,Online,Platinum,Completed,San Francisco
+TXN-101513,USR-2141,2024-12-26 10:06:47,18.51,In-Store,Silver,Failed,Chicago
+TXN-101514,USR-2395,2024-11-17 09:22:54,197.65,Mobile App,Silver,Completed,Boston
+TXN-101515,USR-2318,2024-04-02 22:33:34,16.43,Mobile App,Bronze,Completed,Austin
+TXN-101516,USR-2159,2024-03-25 12:51:05,322.62,In-Store,Gold,Completed,New York
+TXN-101517,USR-2013,2024-12-18 09:04:45,261.03,Online,Silver,Completed,Seattle
+TXN-101518,USR-2125,2024-07-18 07:37:27,44.07,In-Store,Platinum,Completed,Seattle
+TXN-101519,USR-2296,2024-10-21 12:29:30,327.13,In-Store,Platinum,Completed,New York
+TXN-101520,USR-2252,2024-01-11 10:02:01,42.28,Online,Bronze,Refunded,San Francisco
+TXN-101521,USR-2210,2024-08-10 13:57:12,166.39,Mobile App,Bronze,Failed,Chicago
+TXN-101522,USR-2129,2024-06-01 07:11:59,16.61,Mobile App,Silver,Refunded,Boston
+TXN-101523,USR-2323,2024-06-23 01:41:41,212.85,Mobile App,Gold,Failed,New York
+TXN-101524,USR-2387,2024-06-26 16:15:23,166.94,Mobile App,Platinum,Failed,New York
+TXN-101525,USR-2004,2024-09-11 18:52:35,108.74,In-Store,Platinum,Refunded,Boston
+TXN-101526,USR-2325,2024-07-02 11:15:55,297.32,Online,Bronze,Completed,Chicago
+TXN-101527,USR-2115,2024-10-17 15:45:02,103.51,In-Store,Platinum,Completed,San Francisco
+TXN-101528,USR-2386,2024-12-03 04:57:59,315.21,Mobile App,Bronze,Refunded,New York
+TXN-101529,USR-2154,2024-01-17 18:33:08,109.1,In-Store,Gold,Failed,Boston
+TXN-101530,USR-2224,2024-05-13 18:23:56,297.64,Mobile App,Bronze,Completed,San Francisco
+TXN-101531,USR-2148,2024-10-29 17:00:18,177.02,In-Store,Gold,Completed,Seattle
+TXN-101532,USR-2367,2024-02-15 13:56:23,283.92,Online,Bronze,Completed,New York
+TXN-101533,USR-2247,2024-06-23 14:20:33,173.34,Mobile App,Gold,Failed,Boston
+TXN-101534,USR-2380,2024-07-17 17:43:33,155.14,In-Store,Platinum,Completed,Chicago
+TXN-101535,USR-2085,2024-07-15 20:44:34,243.85,Mobile App,Gold,Refunded,Boston
+TXN-101536,USR-2012,2024-04-10 03:04:01,209.29,In-Store,Platinum,Completed,Seattle
+TXN-101537,USR-2178,2024-10-08 00:06:49,18.82,In-Store,Silver,Refunded,Boston
+TXN-101538,USR-2367,2024-12-27 18:05:50,37.67,Mobile App,Platinum,Refunded,New York
+TXN-101539,USR-2319,2024-06-19 12:04:58,310.86,In-Store,Gold,Refunded,Austin
+TXN-101540,USR-2020,2024-06-06 18:41:28,205.78,Online,Platinum,Completed,Chicago
+TXN-101541,USR-2254,2024-11-09 18:08:47,212.4,Mobile App,Bronze,Refunded,Boston
+TXN-101542,USR-2043,2024-05-18 20:59:02,332.03,Online,Silver,Completed,Seattle
+TXN-101543,USR-2305,2024-01-13 14:45:15,72.75,Mobile App,Silver,Refunded,San Francisco
+TXN-101544,USR-2103,2024-10-28 11:47:16,92.66,Online,Bronze,Completed,Chicago
+TXN-101545,USR-2110,2024-04-18 17:04:16,212.44,Mobile App,Bronze,Failed,Austin
+TXN-101546,USR-2362,2024-05-26 17:46:43,294.56,In-Store,Gold,Completed,Boston
+TXN-101547,USR-2116,2024-02-20 16:29:08,148.61,Online,Gold,Completed,Austin
+TXN-101548,USR-2275,2024-04-28 15:39:29,123.24,Online,Silver,Refunded,Seattle
+TXN-101549,USR-2175,2024-01-13 19:38:26,176.6,Mobile App,Gold,Completed,San Francisco
+TXN-101550,USR-2271,2024-10-29 20:56:14,127.67,Mobile App,Silver,Failed,New York
+TXN-101551,USR-2059,2024-07-21 01:22:51,226.64,Online,Gold,Failed,Chicago
+TXN-101552,USR-2185,2024-07-24 14:26:00,337.63,Online,Gold,Completed,Chicago
+TXN-101553,USR-2227,2024-02-21 06:26:34,269.64,Mobile App,Gold,Refunded,New York
+TXN-101554,USR-2245,2024-08-01 20:24:59,302.98,In-Store,Platinum,Failed,Seattle
+TXN-101555,USR-2203,2024-10-07 10:31:20,242.38,In-Store,Silver,Completed,Chicago
+TXN-101556,USR-2062,2024-01-14 06:36:19,312.38,Online,Gold,Completed,Seattle
+TXN-101557,USR-2205,2024-10-28 05:54:58,324.04,In-Store,Silver,Refunded,Seattle
+TXN-101558,USR-2241,2024-12-23 04:05:26,190.7,In-Store,Platinum,Failed,Chicago
+TXN-101559,USR-2358,2024-04-30 06:45:16,99.29,In-Store,Gold,Completed,Austin
+TXN-101560,USR-2088,2024-09-15 20:32:16,288.84,In-Store,Platinum,Failed,San Francisco
+TXN-101561,USR-2153,2024-10-22 05:57:58,158.08,Online,Bronze,Completed,Austin
+TXN-101562,USR-2002,2024-03-10 10:30:46,123.6,In-Store,Platinum,Completed,San Francisco
+TXN-101563,USR-2173,2024-09-21 12:21:52,65.27,Online,Bronze,Completed,New York
+TXN-101564,USR-2370,2024-04-15 11:24:41,135.89,Online,Platinum,Refunded,San Francisco
+TXN-101565,USR-2271,2024-09-27 08:49:52,222.54,Online,Bronze,Refunded,San Francisco
+TXN-101566,USR-2207,2024-09-09 12:37:10,59.09,In-Store,Bronze,Refunded,New York
+TXN-101567,USR-2182,2024-06-22 17:17:30,150.93,Mobile App,Gold,Completed,Chicago
+TXN-101568,USR-2026,2024-07-05 21:52:05,305.69,In-Store,Gold,Completed,San Francisco
+TXN-101569,USR-2376,2024-03-19 07:38:13,327.22,Online,Gold,Failed,Seattle
+TXN-101570,USR-2252,2024-03-24 22:49:33,317.2,Mobile App,Bronze,Completed,Austin
+TXN-101571,USR-2025,2024-08-18 20:23:02,304.58,Online,Silver,Completed,Chicago
+TXN-101572,USR-2205,2024-07-25 10:10:19,40.28,Mobile App,Bronze,Refunded,Seattle
+TXN-101573,USR-2324,2024-10-07 12:56:50,17.33,Online,Platinum,Refunded,Austin
+TXN-101574,USR-2311,2024-02-20 03:32:48,239.22,Mobile App,Bronze,Refunded,Seattle
+TXN-101575,USR-2066,2024-08-01 11:39:22,54.92,In-Store,Gold,Completed,Chicago
+TXN-101576,USR-2121,2024-06-23 17:57:42,251.19,Online,Gold,Completed,Seattle
+TXN-101577,USR-2331,2024-07-15 07:47:45,267.57,Online,Bronze,Completed,San Francisco
+TXN-101578,USR-2274,2024-01-31 00:43:27,321.35,Mobile App,Silver,Completed,Seattle
+TXN-101579,USR-2330,2024-01-08 12:47:44,42.9,Mobile App,Gold,Refunded,Austin
+TXN-101580,USR-2154,2024-12-21 05:59:51,348.3,Online,Gold,Completed,Seattle
+TXN-101581,USR-2239,2024-02-20 14:21:14,210.25,Mobile App,Bronze,Completed,Seattle
+TXN-101582,USR-2279,2024-09-10 15:39:43,247.19,In-Store,Platinum,Completed,Boston
+TXN-101583,USR-2230,2024-10-02 01:38:54,269.51,Mobile App,Platinum,Completed,Chicago
+TXN-101584,USR-2384,2024-03-17 17:19:37,114.52,In-Store,Gold,Completed,San Francisco
+TXN-101585,USR-2318,2024-12-02 17:06:54,188.83,Mobile App,Gold,Refunded,Austin
+TXN-101586,USR-2056,2024-11-26 15:42:45,317.84,Mobile App,Silver,Completed,Seattle
+TXN-101587,USR-2346,2024-08-09 21:24:31,294.7,Online,Silver,Completed,San Francisco
+TXN-101588,USR-2273,2024-07-01 21:06:32,229.64,In-Store,Platinum,Completed,New York
+TXN-101589,USR-2320,2024-01-04 16:23:42,256.53,In-Store,Bronze,Completed,Austin
+TXN-101590,USR-2357,2024-02-19 11:52:17,176.78,Mobile App,Silver,Completed,Austin
+TXN-101591,USR-2195,2024-02-29 17:25:26,57.17,Online,Silver,Completed,Austin
+TXN-101592,USR-2306,2024-10-05 18:40:58,32.77,Mobile App,Bronze,Completed,New York
+TXN-101593,USR-2347,2024-10-03 00:37:06,64.68,Online,Platinum,Completed,Chicago
+TXN-101594,USR-2093,2024-07-09 19:38:31,119.1,Mobile App,Platinum,Refunded,Seattle
+TXN-101595,USR-2006,2024-02-18 21:13:41,227.44,In-Store,Silver,Completed,Chicago
+TXN-101596,USR-2168,2024-06-23 03:09:32,191.71,Mobile App,Silver,Failed,Chicago
+TXN-101597,USR-2294,2024-10-22 19:10:30,228.52,In-Store,Gold,Failed,Seattle
+TXN-101598,USR-2213,2024-07-04 02:51:06,320.38,Online,Gold,Refunded,Chicago
+TXN-101599,USR-2304,2024-10-25 16:58:44,279.53,Online,Gold,Completed,Austin
+TXN-101600,USR-2373,2024-10-06 12:07:02,149.9,Online,Silver,Completed,Seattle
+TXN-101601,USR-2288,2024-09-04 01:23:38,207.51,Online,Platinum,Completed,San Francisco
+TXN-101602,USR-2232,2024-05-01 01:51:08,37.63,Mobile App,Silver,Refunded,Austin
+TXN-101603,USR-2257,2024-05-06 04:09:26,98.56,Mobile App,Gold,Refunded,Boston
+TXN-101604,USR-2026,2024-06-04 13:25:06,73.97,In-Store,Platinum,Completed,Seattle
+TXN-101605,USR-2073,2024-05-21 05:47:15,261.13,Mobile App,Silver,Completed,Seattle
+TXN-101606,USR-2100,2024-06-04 10:33:30,335.25,In-Store,Bronze,Completed,San Francisco
+TXN-101607,USR-2163,2024-12-01 23:33:45,262.68,Online,Gold,Completed,Chicago
+TXN-101608,USR-2262,2024-06-26 08:30:23,201.91,Online,Silver,Refunded,Seattle
+TXN-101609,USR-2050,2024-03-31 06:31:48,97.5,Mobile App,Gold,Completed,Chicago
+TXN-101610,USR-2322,2024-06-13 07:35:00,31.91,Mobile App,Bronze,Completed,Chicago
+TXN-101611,USR-2078,2024-01-09 09:41:17,268.98,In-Store,Gold,Completed,Chicago
+TXN-101612,USR-2365,2024-05-14 16:47:24,67.69,Online,Gold,Refunded,New York
+TXN-101613,USR-2204,2024-05-06 20:37:54,57.05,Online,Bronze,Completed,Austin
+TXN-101614,USR-2362,2024-07-26 12:14:11,137.49,Mobile App,Bronze,Completed,Seattle
+TXN-101615,USR-2136,2024-09-08 12:21:06,106.58,In-Store,Gold,Completed,San Francisco
+TXN-101616,USR-2201,2024-03-01 16:32:12,38.85,Mobile App,Gold,Completed,New York
+TXN-101617,USR-2067,2024-01-14 19:45:13,92.91,Mobile App,Bronze,Completed,Seattle
+TXN-101618,USR-2046,2024-12-10 01:25:44,290.47,Mobile App,Bronze,Completed,San Francisco
+TXN-101619,USR-2366,2024-04-08 14:47:02,259.29,Online,Platinum,Completed,New York
+TXN-101620,USR-2170,2024-07-11 16:42:39,302.54,Online,Platinum,Refunded,Austin
+TXN-101621,USR-2118,2024-02-21 01:18:16,336.2,Mobile App,Platinum,Completed,Chicago
+TXN-101622,USR-2008,2024-11-24 07:28:27,55.31,Online,Gold,Refunded,Boston
+TXN-101623,USR-2221,2024-10-29 13:46:25,120.84,Online,Platinum,Completed,Austin
+TXN-101624,USR-2037,2024-05-02 02:20:55,28.91,In-Store,Platinum,Completed,Seattle
+TXN-101625,USR-2183,2024-01-31 00:55:16,214.54,Mobile App,Silver,Refunded,Boston
+TXN-101626,USR-2110,2024-01-17 07:46:28,23.03,In-Store,Bronze,Refunded,New York
+TXN-101627,USR-2022,2024-06-11 04:17:37,322.01,In-Store,Bronze,Completed,New York
+TXN-101628,USR-2375,2024-07-18 09:38:50,215.97,In-Store,Bronze,Completed,Seattle
+TXN-101629,USR-2304,2024-12-13 21:45:07,27.82,Mobile App,Bronze,Completed,Austin
+TXN-101630,USR-2124,2024-07-16 09:17:27,190.21,Mobile App,Gold,Failed,New York
+TXN-101631,USR-2270,2024-01-18 18:22:58,327.42,Mobile App,Bronze,Completed,Boston
+TXN-101632,USR-2302,2024-08-04 05:47:33,126.91,In-Store,Silver,Refunded,Austin
+TXN-101633,USR-2245,2024-03-01 14:47:36,190.54,In-Store,Platinum,Completed,Chicago
+TXN-101634,USR-2000,2024-12-01 20:32:14,52.61,Mobile App,Platinum,Failed,Chicago
+TXN-101635,USR-2323,2024-04-19 19:07:17,168.46,Online,Platinum,Completed,Seattle
+TXN-101636,USR-2114,2024-10-25 12:18:17,336.41,Mobile App,Platinum,Completed,Seattle
+TXN-101637,USR-2389,2024-05-24 04:05:56,210.64,Online,Gold,Failed,San Francisco
+TXN-101638,USR-2145,2024-12-12 07:14:05,198.79,Online,Gold,Failed,Austin
+TXN-101639,USR-2246,2024-05-27 03:46:23,204.04,In-Store,Platinum,Completed,Austin
+TXN-101640,USR-2190,2024-07-09 20:23:54,305.91,Online,Bronze,Completed,Austin
+TXN-101641,USR-2155,2024-08-23 23:25:48,159.42,Mobile App,Platinum,Completed,Chicago
+TXN-101642,USR-2155,2024-01-19 22:59:03,325.25,In-Store,Platinum,Completed,Chicago
+TXN-101643,USR-2301,2024-05-15 17:28:57,20.45,In-Store,Gold,Completed,Austin
+TXN-101644,USR-2169,2024-07-04 04:15:44,95.48,Mobile App,Silver,Completed,New York
+TXN-101645,USR-2346,2024-08-04 09:34:08,48.31,Mobile App,Bronze,Completed,Seattle
+TXN-101646,USR-2082,2024-07-05 14:27:32,51.09,In-Store,Silver,Refunded,New York
+TXN-101647,USR-2052,2024-05-25 14:46:24,102.98,Mobile App,Gold,Completed,San Francisco
+TXN-101648,USR-2012,2024-01-13 04:12:35,348.92,In-Store,Bronze,Completed,Boston
+TXN-101649,USR-2288,2024-08-08 14:24:33,322.66,Mobile App,Platinum,Failed,Boston
+TXN-101650,USR-2234,2024-04-30 08:04:14,189.34,Mobile App,Bronze,Completed,Austin
+TXN-101651,USR-2109,2024-04-19 13:20:53,82.74,Online,Silver,Completed,Boston
+TXN-101652,USR-2030,2024-03-27 18:15:14,25.02,Mobile App,Silver,Completed,Seattle
+TXN-101653,USR-2157,2024-07-09 23:08:58,328.84,In-Store,Gold,Failed,New York
+TXN-101654,USR-2224,2024-05-01 23:32:55,204.74,Mobile App,Platinum,Failed,Austin
+TXN-101655,USR-2078,2024-05-19 12:13:54,222.43,Online,Platinum,Failed,Chicago
+TXN-101656,USR-2074,2024-09-02 09:08:30,66.99,Mobile App,Bronze,Completed,New York
+TXN-101657,USR-2084,2024-12-14 05:17:11,98.69,Mobile App,Bronze,Completed,San Francisco
+TXN-101658,USR-2195,2024-02-09 15:29:48,166.29,Online,Gold,Refunded,New York
+TXN-101659,USR-2337,2024-11-16 19:29:27,188.75,Mobile App,Bronze,Completed,Seattle
+TXN-101660,USR-2322,2024-12-18 17:11:05,273.69,Online,Gold,Completed,New York
+TXN-101661,USR-2211,2024-11-07 02:12:58,159.5,Online,Silver,Refunded,Chicago
+TXN-101662,USR-2296,2024-10-26 13:15:42,178.41,Mobile App,Platinum,Completed,Boston
+TXN-101663,USR-2314,2024-03-16 05:25:25,210.54,Mobile App,Bronze,Completed,San Francisco
+TXN-101664,USR-2071,2024-08-02 05:48:00,145.95,Mobile App,Gold,Refunded,San Francisco
+TXN-101665,USR-2079,2024-04-10 18:55:00,63.49,In-Store,Silver,Completed,San Francisco
+TXN-101666,USR-2274,2024-01-28 09:04:33,295.19,Online,Platinum,Failed,Chicago
+TXN-101667,USR-2236,2024-01-29 14:41:08,115.57,Online,Bronze,Completed,Boston
+TXN-101668,USR-2078,2024-11-11 10:00:14,242.48,Online,Gold,Refunded,New York
+TXN-101669,USR-2309,2024-05-28 20:00:25,239.29,Online,Bronze,Completed,San Francisco
+TXN-101670,USR-2232,2024-10-16 01:54:41,307.57,Online,Bronze,Completed,Seattle
+TXN-101671,USR-2315,2024-05-26 22:37:05,260.77,In-Store,Silver,Completed,San Francisco
+TXN-101672,USR-2371,2024-10-28 18:44:56,152.08,Online,Gold,Refunded,New York
+TXN-101673,USR-2023,2024-03-17 21:31:56,102.71,Online,Bronze,Completed,New York
+TXN-101674,USR-2287,2024-05-12 17:51:46,119.54,Online,Silver,Completed,Chicago
+TXN-101675,USR-2161,2024-01-01 20:45:07,164.05,Mobile App,Gold,Completed,Austin
+TXN-101676,USR-2019,2024-10-16 06:24:48,2447.82,Mobile App,Bronze,Failed,Austin
+TXN-101677,USR-2232,2024-06-27 04:03:30,114.13,In-Store,Silver,Completed,New York
+TXN-101678,USR-2011,2024-05-17 08:36:21,50.03,Mobile App,Gold,Completed,San Francisco
+TXN-101679,USR-2242,2024-05-07 10:19:15,332.03,In-Store,Platinum,Completed,Seattle
+TXN-101680,USR-2137,2024-03-27 09:42:08,167.42,Online,Platinum,Completed,San Francisco
+TXN-101681,USR-2132,2024-07-22 23:48:15,225.17,Mobile App,Bronze,Failed,Seattle
+TXN-101682,USR-2117,2024-06-01 16:44:39,218.83,In-Store,Gold,Completed,New York
+TXN-101683,USR-2095,2024-11-19 16:22:11,337.76,Mobile App,Bronze,Refunded,Chicago
+TXN-101684,USR-2085,2024-03-31 18:38:26,269.29,Online,Bronze,Refunded,San Francisco
+TXN-101685,USR-2250,2024-01-15 01:27:41,95.88,Online,Bronze,Refunded,Seattle
+TXN-101686,USR-2308,2024-11-01 13:33:29,230.74,Online,Silver,Refunded,San Francisco
+TXN-101687,USR-2115,2024-01-09 06:42:04,27.55,Online,Gold,Refunded,Austin
+TXN-101688,USR-2148,2024-12-06 12:29:54,149.0,In-Store,Platinum,Failed,Boston
+TXN-101689,USR-2325,2024-07-16 14:02:20,288.46,Mobile App,Bronze,Failed,Austin
+TXN-101690,USR-2006,2024-01-21 19:11:22,150.77,Mobile App,Platinum,Completed,New York
+TXN-101691,USR-2385,2024-10-24 04:21:28,163.91,Online,Platinum,Completed,San Francisco
+TXN-101692,USR-2293,2024-11-12 20:29:24,214.5,Online,Platinum,Completed,Seattle
+TXN-101693,USR-2052,2024-02-11 09:44:35,327.08,In-Store,Platinum,Completed,New York
+TXN-101694,USR-2018,2024-02-06 01:11:48,221.39,Mobile App,Gold,Completed,San Francisco
+TXN-101695,USR-2044,2024-06-22 21:13:44,126.95,Mobile App,Silver,Completed,Chicago
+TXN-101696,USR-2119,2024-06-07 02:58:45,116.52,In-Store,Gold,Failed,San Francisco
+TXN-101697,USR-2082,2024-10-28 10:17:17,205.13,In-Store,Bronze,Completed,Chicago
+TXN-101698,USR-2372,2024-12-06 08:57:27,135.66,Online,Gold,Completed,Seattle
+TXN-101699,USR-2355,2024-06-05 23:35:20,210.51,Mobile App,Silver,Failed,Boston
+TXN-101700,USR-2197,2024-09-08 12:01:04,335.68,Mobile App,Silver,Completed,New York
+TXN-101701,USR-2232,2024-10-23 10:55:34,337.11,Mobile App,Silver,Completed,San Francisco
+TXN-101702,USR-2259,2024-12-22 14:41:50,255.42,Online,Gold,Refunded,Seattle
+TXN-101703,USR-2192,2024-08-29 10:58:55,339.87,Online,Platinum,Completed,Boston
+TXN-101704,USR-2198,2024-09-29 08:32:48,166.83,Online,Silver,Failed,San Francisco
+TXN-101705,USR-2295,2024-07-06 00:53:03,280.0,In-Store,Platinum,Completed,Austin
+TXN-101706,USR-2017,2024-09-05 23:20:06,16.96,Online,Platinum,Refunded,Chicago
+TXN-101707,USR-2163,2024-10-05 11:50:36,218.52,Online,Platinum,Refunded,Chicago
+TXN-101708,USR-2173,2024-08-04 10:20:24,146.72,In-Store,Silver,Completed,San Francisco
+TXN-101709,USR-2384,2024-11-14 07:19:17,146.7,In-Store,Platinum,Completed,New York
+TXN-101710,USR-2052,2024-05-07 05:59:25,236.98,Mobile App,Platinum,Completed,New York
+TXN-101711,USR-2118,2024-02-21 09:18:51,255.31,Mobile App,Bronze,Failed,Boston
+TXN-101712,USR-2276,2024-02-28 14:38:01,148.17,Mobile App,Gold,Refunded,Chicago
+TXN-101713,USR-2309,2024-03-08 10:23:29,125.3,Mobile App,Bronze,Completed,New York
+TXN-101714,USR-2024,2024-02-13 03:23:45,277.56,In-Store,Bronze,Completed,New York
+TXN-101715,USR-2167,2024-08-15 08:30:29,39.72,Mobile App,Silver,Refunded,Seattle
+TXN-101716,USR-2132,2024-08-31 10:11:39,339.26,In-Store,Bronze,Completed,Chicago
+TXN-101717,USR-2044,2024-08-03 22:40:45,15.4,In-Store,Silver,Completed,Boston
+TXN-101718,USR-2391,2024-05-25 19:36:55,192.84,In-Store,Bronze,Completed,Boston
+TXN-101719,USR-2351,2024-03-17 08:50:15,300.65,In-Store,Silver,Failed,New York
+TXN-101720,USR-2031,2024-07-10 18:27:30,237.88,In-Store,Platinum,Completed,Boston
+TXN-101721,USR-2125,2024-05-03 02:44:48,301.79,In-Store,Platinum,Refunded,New York
+TXN-101722,USR-2310,2024-07-24 22:48:46,57.36,In-Store,Silver,Completed,Chicago
+TXN-101723,USR-2010,2024-10-09 10:19:18,86.46,Mobile App,Gold,Refunded,New York
+TXN-101724,USR-2246,2024-10-05 18:13:55,36.15,Online,Bronze,Refunded,Chicago
+TXN-101725,USR-2097,2024-08-31 19:26:23,102.7,Mobile App,Silver,Refunded,Austin
+TXN-101726,USR-2259,2024-08-17 13:01:52,121.15,Online,Platinum,Completed,Austin
+TXN-101727,USR-2222,2024-03-28 12:12:39,20.01,In-Store,Bronze,Completed,Boston
+TXN-101728,USR-2292,2024-02-24 08:04:27,235.63,In-Store,Silver,Completed,Boston
+TXN-101729,USR-2205,2024-12-10 21:21:04,320.36,In-Store,Silver,Refunded,Austin
+TXN-101730,USR-2298,2024-05-04 14:48:05,217.68,Online,Silver,Completed,San Francisco
+TXN-101731,USR-2094,2024-04-27 00:10:39,153.85,In-Store,Gold,Failed,Chicago
+TXN-101732,USR-2382,2024-06-17 22:33:08,271.86,In-Store,Bronze,Refunded,New York
+TXN-101733,USR-2038,2024-01-18 23:50:49,277.36,Mobile App,Gold,Completed,New York
+TXN-101734,USR-2309,2024-07-04 23:41:51,23.21,Online,Gold,Failed,San Francisco
+TXN-101735,USR-2359,2024-09-26 14:53:48,213.93,Online,Platinum,Completed,Boston
+TXN-101736,USR-2085,2024-01-21 05:53:28,192.77,Online,Gold,Refunded,Seattle
+TXN-101737,USR-2050,2024-05-31 12:40:49,20.3,Online,Platinum,Completed,Chicago
+TXN-101738,USR-2059,2024-06-03 02:47:19,74.82,Mobile App,Bronze,Refunded,Chicago
+TXN-101739,USR-2074,2024-07-26 20:18:29,123.54,Online,Silver,Completed,Seattle
+TXN-101740,USR-2163,2024-07-09 04:23:22,235.39,Mobile App,Silver,Completed,Boston
+TXN-101741,USR-2233,2024-07-08 20:33:00,80.51,In-Store,Gold,Failed,San Francisco
+TXN-101742,USR-2034,2024-04-08 23:25:44,337.16,In-Store,Platinum,Failed,San Francisco
+TXN-101743,USR-2349,2024-03-25 02:35:31,39.62,Mobile App,Platinum,Completed,New York
+TXN-101744,USR-2111,2024-06-01 14:30:41,157.61,In-Store,Platinum,Failed,Austin
+TXN-101745,USR-2053,2024-04-23 06:30:07,68.7,In-Store,Silver,Completed,Chicago
+TXN-101746,USR-2106,2024-05-20 09:21:57,281.82,Mobile App,Silver,Completed,New York
+TXN-101747,USR-2380,2024-03-05 12:25:41,249.31,In-Store,Gold,Failed,Boston
+TXN-101748,USR-2286,2024-12-19 01:32:44,186.28,Online,Bronze,Completed,New York
+TXN-101749,USR-2241,2024-09-04 06:15:25,190.8,Mobile App,Silver,Failed,Boston
+TXN-101750,USR-2218,2024-05-15 12:18:59,270.44,Online,Silver,Completed,New York
+TXN-101751,USR-2241,2024-11-24 03:32:25,17.21,Online,Gold,Completed,Chicago
+TXN-101752,USR-2278,2024-06-18 15:46:12,99.88,In-Store,Silver,Refunded,Austin
+TXN-101753,USR-2313,2024-06-02 14:53:09,270.28,Mobile App,Bronze,Refunded,Chicago
+TXN-101754,USR-2319,2024-10-02 11:51:00,133.42,Online,Bronze,Completed,San Francisco
+TXN-101755,USR-2041,2024-09-24 10:32:56,186.94,In-Store,Gold,Completed,Boston
+TXN-101756,USR-2065,2024-09-25 00:01:39,158.81,Online,Bronze,Completed,Chicago
+TXN-101757,USR-2214,2024-04-03 10:48:26,348.67,Mobile App,Bronze,Completed,Chicago
+TXN-101758,USR-2381,2024-03-14 22:39:46,92.36,In-Store,Gold,Failed,Boston
+TXN-101759,USR-2072,2024-11-09 08:39:12,81.16,Online,Bronze,Completed,Austin
+TXN-101760,USR-2392,2024-01-12 16:53:11,62.42,In-Store,Bronze,Failed,Austin
+TXN-101761,USR-2363,2024-12-15 11:13:42,89.07,Mobile App,Platinum,Refunded,Seattle
+TXN-101762,USR-2241,2024-01-01 13:22:30,18.1,Mobile App,Gold,Completed,San Francisco
+TXN-101763,USR-2129,2024-06-18 06:49:39,330.86,Mobile App,Gold,Completed,Seattle
+TXN-101764,USR-2237,2024-04-22 16:23:33,25.26,In-Store,Gold,Completed,Seattle
+TXN-101765,USR-2014,2024-07-09 05:16:49,125.28,Mobile App,Gold,Completed,Chicago
+TXN-101766,USR-2297,2024-01-02 09:29:18,293.1,In-Store,Silver,Refunded,San Francisco
+TXN-101767,USR-2049,2024-01-08 01:14:55,135.15,In-Store,Platinum,Completed,Seattle
+TXN-101768,USR-2293,2024-03-16 18:51:18,48.07,Online,Gold,Refunded,Chicago
+TXN-101769,USR-2362,2024-09-27 10:07:05,139.78,Online,Silver,Completed,Boston
+TXN-101770,USR-2282,2024-03-15 23:53:00,123.67,Mobile App,Platinum,Completed,Boston
+TXN-101771,USR-2155,2024-01-23 05:45:26,132.2,In-Store,Gold,Completed,Austin
+TXN-101772,USR-2207,2024-09-19 16:09:08,329.37,Online,Gold,Completed,New York
+TXN-101773,USR-2395,2024-10-28 11:34:47,44.12,Online,Gold,Completed,San Francisco
+TXN-101774,USR-2259,2024-09-30 10:54:52,294.67,In-Store,Silver,Refunded,Austin
+TXN-101775,USR-2020,2024-07-25 10:09:53,42.62,In-Store,Bronze,Completed,Chicago
+TXN-101776,USR-2010,2024-12-16 11:03:59,319.34,In-Store,Bronze,Completed,Boston
+TXN-101777,USR-2388,2024-06-16 16:21:17,172.75,Online,Gold,Failed,Chicago
+TXN-101778,USR-2091,2024-09-29 19:56:38,347.2,Mobile App,Gold,Failed,Boston
+TXN-101779,USR-2374,2024-05-06 14:24:00,214.75,In-Store,Gold,Completed,Seattle
+TXN-101780,USR-2208,2024-08-23 20:08:15,122.59,Online,Bronze,Refunded,Boston
+TXN-101781,USR-2096,2024-03-27 19:10:04,346.46,Online,Gold,Refunded,San Francisco
+TXN-101782,USR-2239,2024-04-07 03:13:57,340.47,Mobile App,Bronze,Refunded,New York
+TXN-101783,USR-2199,2024-11-25 16:01:31,199.08,Mobile App,Platinum,Completed,New York
+TXN-101784,USR-2387,2024-03-06 04:49:04,309.2,Online,Bronze,Completed,Chicago
+TXN-101785,USR-2103,2024-05-26 00:12:38,252.62,Online,Bronze,Refunded,Seattle
+TXN-101786,USR-2100,2024-01-28 07:41:26,168.6,Online,Silver,Completed,New York
+TXN-101787,USR-2351,2024-10-14 13:42:50,109.06,Online,Silver,Refunded,Boston
+TXN-101788,USR-2292,2024-12-09 06:08:34,267.96,In-Store,Silver,Failed,Austin
+TXN-101789,USR-2053,2024-12-20 07:51:40,248.14,Online,Silver,Completed,Seattle
+TXN-101790,USR-2346,2024-09-19 18:36:45,265.64,Mobile App,Silver,Refunded,Seattle
+TXN-101791,USR-2187,2024-07-18 01:07:17,303.36,In-Store,Bronze,Failed,Seattle
+TXN-101792,USR-2395,2024-06-30 12:35:31,274.94,Mobile App,Silver,Completed,New York
+TXN-101793,USR-2364,2024-04-02 02:58:31,321.66,Mobile App,Gold,Failed,Seattle
+TXN-101794,USR-2298,2024-09-10 18:48:44,299.63,Mobile App,Gold,Failed,San Francisco
+TXN-101795,USR-2236,2024-02-12 20:15:02,306.3,Online,Platinum,Completed,Austin
+TXN-101796,USR-2297,2024-09-05 15:33:28,264.18,Mobile App,Gold,Completed,Boston
+TXN-101797,USR-2118,2024-08-08 14:33:49,272.48,Online,Platinum,Completed,New York
+TXN-101798,USR-2375,2024-12-23 03:19:22,98.58,In-Store,Silver,Completed,Seattle
+TXN-101799,USR-2264,2024-11-30 20:27:23,334.86,In-Store,Bronze,Completed,Austin
+TXN-101800,USR-2310,2024-11-28 01:50:56,338.65,Mobile App,Platinum,Failed,Seattle
+TXN-101801,USR-2387,2024-06-10 19:21:49,323.85,In-Store,Bronze,Completed,Austin
+TXN-101802,USR-2244,2024-04-29 01:33:39,118.66,In-Store,Bronze,Failed,Austin
+TXN-101803,USR-2355,2024-09-17 04:08:38,34.02,Online,Platinum,Completed,Austin
+TXN-101804,USR-2198,2024-11-29 22:40:08,309.85,Online,Gold,Completed,Boston
+TXN-101805,USR-2013,2024-05-30 15:31:45,179.8,In-Store,Silver,Completed,Chicago
+TXN-101806,USR-2097,2024-04-19 17:17:18,254.69,Online,Silver,Completed,Chicago
+TXN-101807,USR-2209,2024-08-03 06:41:21,211.94,Mobile App,Bronze,Failed,Boston
+TXN-101808,USR-2095,2024-02-23 16:31:59,44.14,In-Store,Platinum,Completed,San Francisco
+TXN-101809,USR-2100,2024-09-17 13:54:36,168.63,In-Store,Gold,Completed,New York
+TXN-101810,USR-2145,2024-09-24 23:00:16,165.91,Online,Silver,Failed,Chicago
+TXN-101811,USR-2065,2024-04-23 09:48:58,104.73,Mobile App,Gold,Completed,New York
+TXN-101812,USR-2299,2024-05-13 20:37:03,252.97,In-Store,Platinum,Completed,New York
+TXN-101813,USR-2076,2024-04-07 15:55:49,28.72,Online,Silver,Completed,Austin
+TXN-101814,USR-2158,2024-08-06 21:08:24,328.9,Mobile App,Platinum,Completed,Austin
+TXN-101815,USR-2056,2024-12-26 01:51:54,51.1,In-Store,Bronze,Completed,Boston
+TXN-101816,USR-2075,2024-01-06 12:59:52,241.8,Mobile App,Gold,Refunded,New York
+TXN-101817,USR-2224,2024-12-03 14:29:47,49.63,Online,Silver,Refunded,Boston
+TXN-101818,USR-2363,2024-06-11 19:39:32,137.17,In-Store,Gold,Completed,Chicago
+TXN-101819,USR-2343,2024-05-05 18:25:35,328.83,Mobile App,Gold,Completed,New York
+TXN-101820,USR-2064,2024-01-03 13:40:28,86.1,Mobile App,Platinum,Refunded,Austin
+TXN-101821,USR-2393,2024-12-24 10:20:57,217.91,Online,Silver,Failed,Boston
+TXN-101822,USR-2070,2024-08-11 21:54:48,152.33,In-Store,Bronze,Refunded,San Francisco
+TXN-101823,USR-2347,2024-09-26 15:10:01,26.85,In-Store,Silver,Refunded,Austin
+TXN-101824,USR-2289,2024-11-20 08:07:33,256.49,Online,Platinum,Refunded,Seattle
+TXN-101825,USR-2008,2024-01-25 02:31:25,332.23,In-Store,Platinum,Completed,San Francisco
+TXN-101826,USR-2172,2024-08-23 03:35:45,149.14,Online,Platinum,Completed,Boston
+TXN-101827,USR-2236,2024-05-12 08:06:58,322.43,In-Store,Bronze,Completed,Chicago
+TXN-101828,USR-2019,2024-04-08 04:44:45,84.41,Mobile App,Bronze,Completed,Austin
+TXN-101829,USR-2223,2024-02-14 11:15:57,174.33,Mobile App,Silver,Failed,Boston
+TXN-101830,USR-2037,2024-10-20 04:15:49,232.43,In-Store,Silver,Failed,Seattle
+TXN-101831,USR-2376,2024-12-23 05:45:40,263.11,Mobile App,Silver,Completed,New York
+TXN-101832,USR-2001,2024-03-02 23:43:24,90.15,Online,Platinum,Completed,New York
+TXN-101833,USR-2028,2024-03-31 13:20:06,57.18,In-Store,Platinum,Failed,Austin
+TXN-101834,USR-2383,2024-05-02 13:12:00,75.91,Mobile App,Gold,Completed,Austin
+TXN-101835,USR-2376,2024-03-05 16:01:54,194.38,In-Store,Silver,Failed,New York
+TXN-101836,USR-2204,2024-07-20 09:15:55,65.49,In-Store,Bronze,Completed,New York
+TXN-101837,USR-2085,2024-12-16 02:55:54,341.97,Mobile App,Gold,Refunded,Austin
+TXN-101838,USR-2360,2024-02-23 08:14:02,137.5,In-Store,Gold,Refunded,Austin
+TXN-101839,USR-2209,2024-09-25 23:35:48,297.96,Online,Platinum,Completed,San Francisco
+TXN-101840,USR-2225,2024-11-13 02:58:49,247.75,Mobile App,Silver,Completed,San Francisco
+TXN-101841,USR-2236,2024-04-07 07:50:23,166.77,Mobile App,Platinum,Completed,Seattle
+TXN-101842,USR-2274,2024-09-27 15:22:23,354.96,In-Store,Gold,Completed,Austin
+TXN-101843,USR-2162,2024-01-21 12:40:11,171.81,Mobile App,Bronze,Refunded,Chicago
+TXN-101844,USR-2314,2024-12-23 18:56:57,182.54,Online,Gold,Failed,Chicago
+TXN-101845,USR-2204,2024-07-18 02:14:23,35.53,Online,Platinum,Failed,Boston
+TXN-101846,USR-2368,2024-04-09 20:52:54,251.99,Online,Platinum,Completed,New York
+TXN-101847,USR-2000,2024-09-07 16:15:05,80.62,In-Store,Platinum,Completed,New York
+TXN-101848,USR-2171,2024-07-19 03:02:49,259.09,Online,Silver,Refunded,New York
+TXN-101849,USR-2353,2024-12-03 20:28:35,141.63,In-Store,Gold,Refunded,Boston
+TXN-101850,USR-2032,2024-12-14 13:55:50,171.18,Online,Silver,Completed,San Francisco
+TXN-101851,USR-2068,2024-05-24 21:21:48,244.38,In-Store,Gold,Failed,New York
+TXN-101852,USR-2204,2024-08-27 13:02:16,43.39,In-Store,Gold,Completed,Seattle
+TXN-101853,USR-2010,2024-02-16 00:29:55,162.4,Mobile App,Bronze,Failed,Boston
+TXN-101854,USR-2263,2024-05-22 12:51:56,177.78,Online,Bronze,Refunded,Austin
+TXN-101855,USR-2239,2024-11-17 04:17:38,257.72,Mobile App,Bronze,Completed,San Francisco
+TXN-101856,USR-2115,2024-05-24 20:31:10,157.26,In-Store,Platinum,Completed,Seattle
+TXN-101857,USR-2194,2024-04-24 01:12:38,249.29,Mobile App,Bronze,Refunded,Boston
+TXN-101858,USR-2027,2024-12-25 18:25:16,341.44,In-Store,Bronze,Completed,New York
+TXN-101859,USR-2346,2024-08-03 15:28:00,32.08,In-Store,Gold,Refunded,New York
+TXN-101860,USR-2371,2024-05-15 03:44:25,18.96,In-Store,Gold,Completed,Seattle
+TXN-101861,USR-2242,2024-03-30 04:25:58,244.84,In-Store,Silver,Completed,New York
+TXN-101862,USR-2041,2024-12-15 23:58:51,346.57,Mobile App,Gold,Completed,Seattle
+TXN-101863,USR-2308,2024-09-26 01:32:20,105.13,In-Store,Gold,Refunded,Boston
+TXN-101864,USR-2117,2024-10-17 16:15:22,156.46,Mobile App,Gold,Failed,San Francisco
+TXN-101865,USR-2389,2024-09-20 09:17:40,131.09,In-Store,Gold,Completed,Boston
+TXN-101866,USR-2332,2024-04-20 09:03:40,33.81,Online,Gold,Completed,Boston
+TXN-101867,USR-2108,2024-11-01 14:28:58,112.73,In-Store,Gold,Refunded,New York
+TXN-101868,USR-2096,2024-08-25 21:56:15,168.63,Online,Platinum,Completed,Austin
+TXN-101869,USR-2384,2024-09-23 16:45:35,263.42,In-Store,Platinum,Refunded,Austin
+TXN-101870,USR-2273,2024-10-24 22:05:59,264.09,Online,Gold,Completed,San Francisco
+TXN-101871,USR-2254,2024-08-20 12:23:50,285.79,In-Store,Bronze,Completed,San Francisco
+TXN-101872,USR-2266,2024-07-16 17:31:41,221.15,Online,Gold,Completed,San Francisco
+TXN-101873,USR-2301,2024-11-14 06:10:31,26.68,Mobile App,Platinum,Failed,Chicago
+TXN-101874,USR-2145,2024-04-13 02:56:59,240.74,Mobile App,Bronze,Completed,Seattle
+TXN-101875,USR-2316,2024-04-10 08:48:28,201.88,Mobile App,Silver,Failed,San Francisco
+TXN-101876,USR-2074,2024-12-16 01:18:16,261.77,Online,Bronze,Refunded,Boston
+TXN-101877,USR-2029,2024-01-28 12:05:35,139.6,In-Store,Gold,Failed,Austin
+TXN-101878,USR-2346,2024-09-16 13:07:10,315.52,In-Store,Gold,Refunded,Seattle
+TXN-101879,USR-2113,2024-08-12 00:51:52,40.59,Mobile App,Bronze,Completed,Seattle
+TXN-101880,USR-2340,2024-10-07 20:50:02,32.53,In-Store,Silver,Completed,Boston
+TXN-101881,USR-2140,2024-12-09 14:27:55,17.79,Online,Silver,Failed,Boston
+TXN-101882,USR-2214,2024-07-11 08:54:15,66.88,In-Store,Silver,Completed,New York
+TXN-101883,USR-2171,2024-11-15 11:31:22,114.33,In-Store,Platinum,Completed,Seattle
+TXN-101884,USR-2052,2024-10-21 15:33:38,62.2,Mobile App,Platinum,Failed,Boston
+TXN-101885,USR-2130,2024-04-28 11:14:42,259.16,Mobile App,Bronze,Failed,San Francisco
+TXN-101886,USR-2089,2024-02-10 06:29:41,98.05,Mobile App,Gold,Failed,Boston
+TXN-101887,USR-2242,2024-06-26 20:58:25,42.0,Online,Platinum,Completed,San Francisco
+TXN-101888,USR-2274,2024-02-25 22:42:25,285.91,In-Store,Silver,Completed,Austin
+TXN-101889,USR-2228,2024-09-09 01:36:43,222.59,In-Store,Platinum,Refunded,Seattle
+TXN-101890,USR-2277,2024-04-23 20:46:00,169.44,Mobile App,Gold,Failed,Seattle
+TXN-101891,USR-2132,2024-04-01 11:57:09,269.09,Mobile App,Bronze,Refunded,New York
+TXN-101892,USR-2312,2024-09-25 17:10:06,256.88,Online,Platinum,Completed,New York
+TXN-101893,USR-2353,2024-09-27 01:24:23,337.46,Mobile App,Gold,Completed,Boston
+TXN-101894,USR-2032,2024-04-06 18:40:21,84.95,In-Store,Bronze,Failed,New York
+TXN-101895,USR-2078,2024-11-01 21:12:22,296.9,Mobile App,Platinum,Completed,Seattle
+TXN-101896,USR-2124,2024-06-07 02:39:59,255.79,Online,Bronze,Refunded,San Francisco
+TXN-101897,USR-2209,2024-02-21 09:14:44,284.11,In-Store,Silver,Failed,New York
+TXN-101898,USR-2238,2024-04-07 23:49:21,235.17,In-Store,Bronze,Completed,San Francisco
+TXN-101899,USR-2118,2024-02-20 16:41:12,141.89,Mobile App,Gold,Completed,Chicago
+TXN-101900,USR-2127,2024-09-19 05:12:05,86.42,Online,Platinum,Completed,New York
+TXN-101901,USR-2274,2024-04-25 19:54:19,227.97,Mobile App,Gold,Refunded,Austin
+TXN-101902,USR-2096,2024-08-30 22:29:11,282.93,Online,Silver,Completed,Seattle
+TXN-101903,USR-2357,2024-08-04 13:12:53,179.67,Mobile App,Bronze,Completed,Austin
+TXN-101904,USR-2213,2024-05-14 15:38:06,121.85,In-Store,Gold,Completed,Seattle
+TXN-101905,USR-2205,2024-10-02 05:06:17,92.6,Mobile App,Bronze,Refunded,Seattle
+TXN-101906,USR-2014,2024-07-21 19:45:16,225.54,Online,Gold,Completed,Chicago
+TXN-101907,USR-2038,2024-07-28 19:54:34,321.48,Mobile App,Platinum,Completed,Seattle
+TXN-101908,USR-2021,2024-05-31 12:07:09,294.45,In-Store,Gold,Completed,Chicago
+TXN-101909,USR-2274,2024-11-22 11:52:45,313.34,In-Store,Gold,Failed,Austin
+TXN-101910,USR-2018,2024-09-17 03:26:37,66.63,Online,Silver,Completed,Seattle
+TXN-101911,USR-2276,2024-11-03 20:12:50,305.46,In-Store,Silver,Failed,Chicago
+TXN-101912,USR-2381,2024-06-17 00:02:17,322.52,Mobile App,Platinum,Completed,San Francisco
+TXN-101913,USR-2064,2024-07-30 17:04:25,326.37,Mobile App,Silver,Refunded,Austin
+TXN-101914,USR-2277,2024-06-28 17:18:51,77.36,In-Store,Platinum,Completed,New York
+TXN-101915,USR-2369,2024-12-20 11:37:06,65.1,Mobile App,Platinum,Completed,Seattle
+TXN-101916,USR-2115,2024-10-15 16:48:01,161.61,Online,Platinum,Completed,Chicago
+TXN-101917,USR-2340,2024-09-04 16:02:39,91.23,In-Store,Gold,Failed,Boston
+TXN-101918,USR-2360,2024-06-14 03:55:23,175.91,Online,Silver,Completed,Boston
+TXN-101919,USR-2066,2024-01-15 04:40:37,182.4,Online,Gold,Refunded,San Francisco
+TXN-101920,USR-2109,2024-07-01 11:00:17,192.8,Online,Bronze,Completed,Chicago
+TXN-101921,USR-2397,2024-11-16 08:45:26,88.91,Online,Silver,Refunded,Seattle
+TXN-101922,USR-2176,2024-10-02 10:05:26,324.13,Online,Gold,Refunded,New York
+TXN-101923,USR-2390,2024-12-18 17:25:37,125.91,Mobile App,Silver,Completed,Seattle
+TXN-101924,USR-2230,2024-02-10 09:20:25,232.5,Mobile App,Platinum,Refunded,Seattle
+TXN-101925,USR-2275,2024-09-04 15:09:33,135.49,Mobile App,Platinum,Completed,Boston
+TXN-101926,USR-2235,2024-12-05 07:58:23,191.76,Mobile App,Platinum,Completed,Seattle
+TXN-101927,USR-2005,2024-09-17 16:04:02,337.91,Mobile App,Platinum,Completed,Austin
+TXN-101928,USR-2382,2024-08-30 04:22:12,84.42,Online,Silver,Completed,San Francisco
+TXN-101929,USR-2278,2024-12-22 12:33:52,125.65,In-Store,Platinum,Failed,New York
+TXN-101930,USR-2005,2024-08-26 19:50:37,313.54,Mobile App,Gold,Refunded,Seattle
+TXN-101931,USR-2303,2024-01-13 08:09:10,336.23,Mobile App,Platinum,Completed,New York
+TXN-101932,USR-2325,2024-02-03 01:35:33,214.2,Online,Bronze,Failed,Chicago
+TXN-101933,USR-2125,2024-04-03 17:18:05,186.4,In-Store,Platinum,Failed,New York
+TXN-101934,USR-2388,2024-05-18 04:47:49,63.17,Mobile App,Bronze,Refunded,San Francisco
+TXN-101935,USR-2280,2024-02-15 10:13:14,27.79,Mobile App,Silver,Completed,Chicago
+TXN-101936,USR-2234,2024-06-05 18:45:30,295.63,Mobile App,Bronze,Completed,Chicago
+TXN-101937,USR-2325,2024-06-27 23:02:07,179.49,Online,Gold,Refunded,Austin
+TXN-101938,USR-2187,2024-06-28 16:29:22,159.55,In-Store,Gold,Failed,San Francisco
+TXN-101939,USR-2253,2024-05-24 00:36:20,205.4,Mobile App,Bronze,Completed,San Francisco
+TXN-101940,USR-2165,2024-08-06 16:53:31,245.59,In-Store,Bronze,Completed,Austin
+TXN-101941,USR-2058,2024-11-22 03:53:08,187.17,Mobile App,Bronze,Completed,Seattle
+TXN-101942,USR-2114,2024-05-01 12:50:12,130.57,Online,Gold,Failed,Chicago
+TXN-101943,USR-2031,2024-09-07 14:03:05,314.56,In-Store,Silver,Refunded,New York
+TXN-101944,USR-2201,2024-09-01 08:07:29,47.25,In-Store,Silver,Completed,New York
+TXN-101945,USR-2153,2024-05-04 03:32:06,179.63,Online,Bronze,Completed,Chicago
+TXN-101946,USR-2020,2024-08-29 22:25:07,173.65,Mobile App,Platinum,Completed,Chicago
+TXN-101947,USR-2013,2024-04-26 13:55:54,259.77,Online,Silver,Failed,Boston
+TXN-101948,USR-2185,2024-11-01 03:56:37,72.72,Online,Gold,Completed,San Francisco
+TXN-101949,USR-2004,2024-06-18 12:32:58,210.22,Online,Gold,Completed,Boston
+TXN-101950,USR-2011,2024-10-05 06:43:31,98.92,Online,Bronze,Failed,San Francisco
+TXN-101951,USR-2367,2024-08-14 09:54:12,133.45,In-Store,Bronze,Completed,Boston
+TXN-101952,USR-2013,2024-12-20 14:41:30,324.9,Mobile App,Bronze,Completed,Chicago
+TXN-101953,USR-2335,2024-06-06 22:07:30,317.92,Online,Bronze,Completed,Seattle
+TXN-101954,USR-2304,2024-03-20 04:55:04,334.86,Mobile App,Silver,Completed,San Francisco
+TXN-101955,USR-2257,2024-08-21 08:06:35,173.45,In-Store,Platinum,Completed,Boston
+TXN-101956,USR-2090,2024-03-13 02:17:07,158.22,Mobile App,Silver,Refunded,San Francisco
+TXN-101957,USR-2065,2024-10-27 07:25:06,272.28,Online,Bronze,Completed,Boston
+TXN-101958,USR-2362,2024-01-16 07:32:48,183.34,Online,Gold,Completed,Seattle
+TXN-101959,USR-2156,2024-08-21 22:13:58,26.51,Online,Bronze,Failed,Seattle
+TXN-101960,USR-2194,2024-03-14 02:40:20,116.18,Online,Bronze,Refunded,Boston
+TXN-101961,USR-2294,2024-09-17 11:23:16,27.09,Online,Silver,Failed,San Francisco
+TXN-101962,USR-2200,2024-02-06 13:04:38,258.57,Mobile App,Silver,Failed,Chicago
+TXN-101963,USR-2389,2024-07-08 22:19:59,310.14,Online,Gold,Refunded,Boston
+TXN-101964,USR-2356,2024-11-29 07:32:25,320.28,In-Store,Silver,Completed,Boston
+TXN-101965,USR-2280,2024-07-15 13:55:03,45.9,Mobile App,Gold,Failed,New York
+TXN-101966,USR-2164,2024-10-30 14:10:22,52.52,Online,Bronze,Completed,Chicago
+TXN-101967,USR-2139,2024-07-10 11:57:26,213.47,Online,Gold,Completed,Seattle
+TXN-101968,USR-2243,2024-07-11 14:24:59,130.56,Mobile App,Gold,Refunded,Boston
+TXN-101969,USR-2078,2024-02-29 00:57:53,252.01,Online,Bronze,Completed,Austin
+TXN-101970,USR-2387,2024-03-17 01:25:09,54.42,In-Store,Platinum,Completed,Boston
+TXN-101971,USR-2257,2024-09-17 21:58:58,46.1,In-Store,Bronze,Completed,San Francisco
+TXN-101972,USR-2394,2024-03-13 23:56:43,342.15,In-Store,Platinum,Refunded,Chicago
+TXN-101973,USR-2030,2024-01-06 07:21:36,148.64,Mobile App,Gold,Refunded,Austin
+TXN-101974,USR-2305,2024-11-30 11:52:05,148.07,In-Store,Silver,Refunded,Chicago
+TXN-101975,USR-2111,2024-10-15 05:42:25,34.85,In-Store,Gold,Refunded,Seattle
+TXN-101976,USR-2004,2024-01-26 12:22:52,209.3,Mobile App,Bronze,Completed,Seattle
+TXN-101977,USR-2215,2024-03-24 16:32:10,98.63,Online,Platinum,Completed,San Francisco
+TXN-101978,USR-2273,2024-07-29 09:06:56,113.21,In-Store,Silver,Refunded,Seattle
+TXN-101979,USR-2333,2024-10-11 08:40:37,96.54,Online,Platinum,Completed,Chicago
+TXN-101980,USR-2072,2024-07-29 09:22:33,300.06,In-Store,Silver,Failed,Boston
+TXN-101981,USR-2191,2024-05-18 06:49:10,331.76,Mobile App,Bronze,Failed,Chicago
+TXN-101982,USR-2317,2024-10-30 14:11:11,314.55,Online,Silver,Completed,San Francisco
+TXN-101983,USR-2265,2024-07-11 11:24:39,275.73,In-Store,Silver,Completed,Seattle
+TXN-101984,USR-2363,2024-11-22 16:26:21,80.48,In-Store,Silver,Refunded,Chicago
+TXN-101985,USR-2123,2024-04-01 09:57:12,20.69,Mobile App,Gold,Failed,Austin
+TXN-101986,USR-2186,2024-11-06 12:28:11,119.25,Mobile App,Platinum,Failed,Boston
+TXN-101987,USR-2245,2024-10-24 18:23:06,47.92,Online,Silver,Completed,New York
+TXN-101988,USR-2204,2024-12-11 17:50:16,50.39,Online,Platinum,Completed,Austin
+TXN-101989,USR-2204,2024-04-27 06:00:07,55.81,Online,Bronze,Completed,New York
+TXN-101990,USR-2383,2024-06-19 15:37:12,99.78,Online,Bronze,Completed,Boston
+TXN-101991,USR-2159,2024-01-29 05:32:07,250.52,Mobile App,Platinum,Completed,New York
+TXN-101992,USR-2052,2024-03-17 23:45:39,144.55,Mobile App,Bronze,Completed,New York
+TXN-101993,USR-2264,2024-01-09 14:18:56,70.74,Mobile App,Gold,Failed,San Francisco
+TXN-101994,USR-2363,2024-04-10 06:38:21,141.99,Online,Platinum,Completed,Seattle
+TXN-101995,USR-2126,2024-11-25 19:59:22,184.7,Online,Platinum,Refunded,Austin
+TXN-101996,USR-2045,2024-12-06 16:53:20,285.33,In-Store,Gold,Completed,Boston
+TXN-101997,USR-2351,2024-08-08 01:07:04,109.07,Mobile App,Platinum,Completed,Austin
+TXN-101998,USR-2014,2024-02-03 11:45:00,92.34,Online,Platinum,Completed,Boston
+TXN-101999,USR-2070,2024-03-26 15:38:32,181.34,In-Store,Platinum,Completed,Seattle
+TXN-102000,USR-2241,2024-09-10 01:39:36,245.14,In-Store,Platinum,Completed,Boston
