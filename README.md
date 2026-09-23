@@ -3,10 +3,6 @@
 > **Upload your data. Ask questions. Discover insights.**  
 > *AI reasons over computed data and verified analytical results, not hallucinations.*
 
----
-
-## Overview
-
 **InsightIQ** is an enterprise-grade Business Intelligence Copilot built for modern data-driven decision making. It bridges the gap between raw datasets (CSV/Excel) and executive business intelligence by orchestrating automated data profiling, data quality auditing, safe interactive transformations, automated KPI derivation, interactive Plotly visualizations, and natural-language Text-to-SQL exploration.
 
 ---
