@@ -51,7 +51,7 @@ export default function App() {
         }
       } catch (err: any) {
         console.error('Initialization error:', err);
-        setError('Failed to connect to InsightIQ backend. Please verify FastAPI is running on http://127.0.0.1:8000.');
+        setError('Failed to connect to InsightIQ backend. Please verify FastAPI is running and accessible.');
       } finally {
         setLoading(false);
       }

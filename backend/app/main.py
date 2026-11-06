@@ -35,10 +35,17 @@ datasets_original_store: Dict[str, pd.DataFrame] = {}
 cleaning_audit_logs: Dict[str, list] = {}
 
 # Locate sample data directory
-SAMPLE_DATA_DIR = os.path.join(
-    os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
-    "sample_data"
+SAMPLE_DATA_DIR = os.getenv(
+    "SAMPLE_DATA_DIR",
+    os.path.join(
+        os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+        "sample_data"
+    )
 )
+if not os.path.exists(SAMPLE_DATA_DIR):
+    possible_dir = os.path.join(os.getcwd(), "sample_data")
+    if os.path.exists(possible_dir):
+        SAMPLE_DATA_DIR = possible_dir
 
 SAMPLE_METADATA = {
     "ecommerce_sales": {
@@ -252,3 +259,34 @@ async def upload_dataset(file: UploadFile = File(...)):
         }
     except Exception as e:
         raise HTTPException(status_code=400, detail=f"Failed to parse file: {str(e)}")
+
+# Optional: Serve production frontend build if present (Unified fullstack deployment)
+FRONTEND_DIST_DIR = os.getenv(
+    "FRONTEND_DIST_DIR",
+    os.path.join(
+        os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+        "frontend",
+        "dist"
+    )
+)
+
+if os.path.exists(FRONTEND_DIST_DIR):
+    from fastapi.staticfiles import StaticFiles
+    from fastapi.responses import FileResponse
+
+    assets_dir = os.path.join(FRONTEND_DIST_DIR, "assets")
+    if os.path.exists(assets_dir):
+        app.mount("/assets", StaticFiles(directory=assets_dir), name="assets")
+
+    @app.get("/{full_path:path}")
+    async def serve_spa(full_path: str):
+        if full_path.startswith("api/") or full_path.startswith("docs") or full_path.startswith("openapi.json"):
+            raise HTTPException(status_code=404, detail="Not found")
+        target_file = os.path.join(FRONTEND_DIST_DIR, full_path)
+        if full_path and os.path.isfile(target_file):
+            return FileResponse(target_file)
+        index_file = os.path.join(FRONTEND_DIST_DIR, "index.html")
+        if os.path.isfile(index_file):
+            return FileResponse(index_file)
+        raise HTTPException(status_code=404, detail="Frontend index not found")
+
