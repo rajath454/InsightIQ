@@ -51,9 +51,9 @@ echo ""
 # ── Backend: venv setup ───────────────────────────────────────────────────────
 echo -e "${BLUE}${BOLD}[Backend]${RESET} Checking Python virtual environment..."
 
-# Detect stale/broken venv: the activate script must reference our own SCRIPT_DIR
-if [[ -f "$VENV_DIR/bin/activate" ]]; then
-  VENV_PATH_IN_ACTIVATE=$(grep -m1 "^VIRTUAL_ENV=" "$VENV_DIR/bin/activate" | cut -d'"' -f2 || true)
+# Detect stale/broken venv
+if [[ -f "$VENV_DIR/bin/python" ]]; then
+  VENV_PATH_IN_ACTIVATE=$("$VENV_DIR/bin/python" -c "import sys; print(sys.prefix)" 2>/dev/null || true)
   if [[ "$VENV_PATH_IN_ACTIVATE" != "$VENV_DIR" ]]; then
     echo -e "${YELLOW}[Backend]${RESET} Stale venv detected (points to old path). Recreating..."
     rm -rf "$VENV_DIR"
