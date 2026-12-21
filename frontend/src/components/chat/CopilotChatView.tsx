@@ -16,6 +16,8 @@ interface CopilotChatViewProps {
   dataset: DatasetMeta;
 }
 
+const generateMsgId = (prefix: string) => `${prefix}_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
+
 export const CopilotChatView: React.FC<CopilotChatViewProps> = ({ dataset }) => {
   const [inputQuestion, setInputQuestion] = useState('');
   const [loading, setLoading] = useState(false);
@@ -93,7 +95,7 @@ export const CopilotChatView: React.FC<CopilotChatViewProps> = ({ dataset }) => 
     
     // User message
     const userMsg: CopilotMessage = {
-      id: `user_${Date.now()}`,
+      id: generateMsgId('user'),
       sender: 'user',
       timestamp: new Date().toLocaleTimeString(),
       question: q,
@@ -109,7 +111,7 @@ export const CopilotChatView: React.FC<CopilotChatViewProps> = ({ dataset }) => 
       setMessages(prev => [
         ...prev,
         {
-          id: `error_${Date.now()}`,
+          id: generateMsgId('error'),
           sender: 'copilot',
           timestamp: new Date().toLocaleTimeString(),
           question: q,

@@ -21,7 +21,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   profile,
   onNavigateToCopilot,
 }) => {
-  const rows = profile.preview_rows || [];
+  const rows = useMemo(() => profile.preview_rows || [], [profile.preview_rows]);
 
   // Compute Domain KPIs
   const kpis = useMemo(() => {

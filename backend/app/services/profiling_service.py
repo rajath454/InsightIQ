@@ -14,7 +14,7 @@ def infer_column_type(series: pd.Series) -> str:
     sample_non_null = series.dropna().head(20)
     if len(sample_non_null) > 0:
         try:
-            pd.to_datetime(sample_non_null)
+            pd.to_datetime(sample_non_null, format="mixed")
             return "Datetime"
         except Exception:
             pass

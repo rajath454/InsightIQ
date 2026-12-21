@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { 
   BarChart3, 
   Search, 
@@ -38,6 +38,26 @@ export default function App() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
+  // Load specific dataset data
+  const loadDatasetData = useCallback(async (datasetId: string) => {
+    setLoading(true);
+    setError(null);
+    try {
+      const [p, q] = await Promise.all([
+        api.getDatasetProfile(datasetId),
+        api.getDatasetQuality(datasetId),
+      ]);
+      setProfile(p);
+      setQuality(q);
+      setAuditHistory([]);
+    } catch (err: any) {
+      console.error('Failed to load dataset details:', err);
+      setError(`Failed to load dataset '${datasetId}'.`);
+    } finally {
+      setLoading(false);
+    }
+  }, []);
+
   // Initial Load: Fetch all datasets
   useEffect(() => {
     async function init() {
@@ -57,27 +77,7 @@ export default function App() {
       }
     }
     init();
-  }, []);
-
-  // Load specific dataset data
-  const loadDatasetData = async (datasetId: string) => {
-    setLoading(true);
-    setError(null);
-    try {
-      const [p, q] = await Promise.all([
-        api.getDatasetProfile(datasetId),
-        api.getDatasetQuality(datasetId),
-      ]);
-      setProfile(p);
-      setQuality(q);
-      setAuditHistory([]);
-    } catch (err: any) {
-      console.error('Failed to load dataset details:', err);
-      setError(`Failed to load dataset '${datasetId}'.`);
-    } finally {
-      setLoading(false);
-    }
-  };
+  }, [loadDatasetData]);
 
   const handleSelectDataset = (id: string) => {
     setActiveDatasetId(id);
