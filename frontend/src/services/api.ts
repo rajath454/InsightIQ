@@ -33,6 +33,11 @@ export const api = {
     return response.data;
   },
 
+  async getAuditHistory(datasetId: string): Promise<AuditEntry[]> {
+    const response = await apiClient.get<AuditEntry[]>(`/datasets/${datasetId}/audit-history`);
+    return response.data;
+  },
+
   // Cleaning
   async cleanDataset(
     datasetId: string, 

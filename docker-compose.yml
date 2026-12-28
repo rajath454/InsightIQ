@@ -1,33 +1,45 @@
 services:
-  backend:
-    build:
-      context: .
-      dockerfile: backend/Dockerfile
-    ports:
-      - "8000:8000"
+  db:
+    image: postgres:16-alpine
     environment:
-      - ENVIRONMENT=production
-      - DEBUG=False
-      - SECRET_KEY=${SECRET_KEY:-insightiq-super-secret-production-key-change-me-32chars}
-      - LLM_PROVIDER=${LLM_PROVIDER:-mock}
-      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
-      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
-      - CORS_ORIGINS=http://localhost,http://localhost:80,http://localhost:5173
+      POSTGRES_DB: insightiq_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
     volumes:
-      - ./sample_data:/sample_data:ro
-      - uploads_data:/app/uploads
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d insightiq_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
     restart: unless-stopped
 
-  frontend:
+  app:
     build:
       context: .
-      dockerfile: frontend/Dockerfile
+      dockerfile: Dockerfile
     ports:
-      - "80:80"
+      - "${PORT:-8000}:8000"
+    environment:
+      - ENVIRONMENT=production
+      - DEBUG=false
+      - PORT=8000
+      - SECRET_KEY=${SECRET_KEY:-change-me-in-production-min-32-characters-long}
+      - DATABASE_URL=postgresql+psycopg2://postgres:${POSTGRES_PASSWORD:-postgres}@db:5432/insightiq_db
+      - SAMPLE_DATA_DIR=/app/sample_data
+      - FRONTEND_DIST_DIR=/app/frontend/dist
+      - LLM_PROVIDER=${LLM_PROVIDER:-mock}
+      - LLM_MODEL=${LLM_MODEL:-gemini-1.5-flash}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - CORS_ORIGINS=${CORS_ORIGINS:-*}
+    volumes:
+      - uploads_data:/app/uploads
     depends_on:
-      - backend
+      db:
+        condition: service_healthy
     restart: unless-stopped
 
 volumes:
+  postgres_data:
   uploads_data:
-

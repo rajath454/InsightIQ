@@ -43,13 +43,14 @@ export default function App() {
     setLoading(true);
     setError(null);
     try {
-      const [p, q] = await Promise.all([
+      const [p, q, history] = await Promise.all([
         api.getDatasetProfile(datasetId),
         api.getDatasetQuality(datasetId),
+        api.getAuditHistory(datasetId),
       ]);
       setProfile(p);
       setQuality(q);
-      setAuditHistory([]);
+      setAuditHistory(history);
     } catch (err: any) {
       console.error('Failed to load dataset details:', err);
       setError(`Failed to load dataset '${datasetId}'.`);

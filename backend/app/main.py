@@ -1,18 +1,23 @@
 import os
 import io
+import re
+import logging
 import pandas as pd
 from typing import Dict, Any, Optional
-from fastapi import FastAPI, UploadFile, File, HTTPException, Query
+from fastapi import FastAPI, UploadFile, File, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
 from app.core.config import settings
+from app.core import database
 from app.services.profiling_service import profile_dataset
 from app.services.quality_service import evaluate_data_quality
 from app.services.cleaning_service import apply_cleaning_action
 from app.services.sql_guard_service import execute_sandboxed_sql
-from app.services.copilot_service import generate_copilot_response
+from app.services.copilot_service import generate_copilot_response, is_llm_active
 from app.services.analytics_service import compute_rfm_segmentation, detect_anomalies
+
+logger = logging.getLogger(__name__)
 
 app = FastAPI(
     title="InsightIQ API",
@@ -21,10 +26,12 @@ app = FastAPI(
 )
 
 # CORS Configuration
+_cors_origins = settings.cors_origins_list or ["*"]
+_allow_credentials = "*" not in _cors_origins
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
+    allow_origins=_cors_origins,
+    allow_credentials=_allow_credentials,
     allow_methods=["*"],
     allow_headers=["*"],
 )
@@ -85,8 +92,29 @@ SAMPLE_METADATA = {
     }
 }
 
+def _sanitize_dataset_id(filename: str) -> str:
+    stem = os.path.splitext(os.path.basename(filename))[0].lower()
+    cleaned = re.sub(r"[^a-z0-9]+", "_", stem).strip("_")
+    return cleaned or f"dataset_{len(datasets_store) + 1}"
+
+
 def load_sample_datasets():
-    for dataset_id, meta in SAMPLE_METADATA.items():
+    backend = database.init_db()
+    logger.info("InsightIQ storage initialized using '%s' backend.", backend)
+
+    # 1. Restore all persisted datasets (including uploads & cleaned states)
+    persisted = database.load_all_datasets()
+    for item in persisted:
+        d_id = item["id"]
+        datasets_store[d_id] = item["current_df"]
+        datasets_original_store[d_id] = item["original_df"]
+        cleaning_audit_logs[d_id] = item["audit_logs"]
+        SAMPLE_METADATA[d_id] = item["meta"]
+
+    # 2. Seed any missing built-in sample datasets into the database
+    for dataset_id, meta in list(SAMPLE_METADATA.items()):
+        if dataset_id in datasets_store:
+            continue
         filepath = os.path.join(SAMPLE_DATA_DIR, meta["filename"])
         if os.path.exists(filepath):
             try:
@@ -94,10 +122,19 @@ def load_sample_datasets():
                 datasets_store[dataset_id] = df.copy()
                 datasets_original_store[dataset_id] = df.copy()
                 cleaning_audit_logs[dataset_id] = []
+                database.save_dataset(
+                    dataset_id=dataset_id,
+                    meta=meta,
+                    current_df=df,
+                    original_df=df,
+                    audit_logs=[],
+                    is_sample=True,
+                )
             except Exception as e:
-                print(f"Error loading {filepath}: {e}")
+                logger.error("Error loading sample dataset %s: %s", filepath, e)
 
-# Load sample data on startup
+
+# Load persisted + sample data on startup
 load_sample_datasets()
 
 # Pydantic Schemas for Requests
@@ -122,8 +159,10 @@ def health_check():
         "status": "healthy",
         "service": "InsightIQ Analytical API",
         "version": "1.0.0",
+        "storage_backend": database.storage_backend,
         "loaded_datasets": list(datasets_store.keys()),
-        "llm_provider": settings.LLM_PROVIDER
+        "llm_provider": settings.LLM_PROVIDER,
+        "llm_active": is_llm_active(),
     }
 
 @app.get("/api/v1/datasets")
@@ -159,6 +198,25 @@ def get_dataset_quality(dataset_id: str):
     df = datasets_store[dataset_id]
     return evaluate_data_quality(df)
 
+@app.get("/api/v1/datasets/{dataset_id}/audit-history")
+def get_dataset_audit_history(dataset_id: str):
+    if dataset_id not in datasets_store:
+        raise HTTPException(status_code=404, detail="Dataset not found")
+    return cleaning_audit_logs.get(dataset_id, [])
+
+
+@app.delete("/api/v1/datasets/{dataset_id}")
+def remove_dataset(dataset_id: str):
+    if dataset_id not in datasets_store:
+        raise HTTPException(status_code=404, detail="Dataset not found")
+    database.delete_dataset(dataset_id)
+    datasets_store.pop(dataset_id, None)
+    datasets_original_store.pop(dataset_id, None)
+    cleaning_audit_logs.pop(dataset_id, None)
+    SAMPLE_METADATA.pop(dataset_id, None)
+    return {"success": True, "deleted_id": dataset_id}
+
+
 @app.post("/api/v1/datasets/{dataset_id}/clean")
 def clean_dataset(dataset_id: str, req: CleanActionRequest):
     if dataset_id not in datasets_store:
@@ -172,12 +230,14 @@ def clean_dataset(dataset_id: str, req: CleanActionRequest):
     )
     
     datasets_store[dataset_id] = cleaned_df
-    cleaning_audit_logs.setdefault(dataset_id, []).append(audit_entry)
+    history = cleaning_audit_logs.setdefault(dataset_id, [])
+    history.append(audit_entry)
+    database.update_dataset_state(dataset_id, cleaned_df, history)
     
     return {
         "success": True,
         "audit_entry": audit_entry,
-        "audit_history": cleaning_audit_logs[dataset_id],
+        "audit_history": history,
         "profile": profile_dataset(cleaned_df),
         "quality": evaluate_data_quality(cleaned_df)
     }
@@ -186,12 +246,14 @@ def clean_dataset(dataset_id: str, req: CleanActionRequest):
 def revert_dataset(dataset_id: str):
     if dataset_id not in datasets_original_store:
         raise HTTPException(status_code=404, detail="Original dataset not found")
-    datasets_store[dataset_id] = datasets_original_store[dataset_id].copy()
+    original_df = datasets_original_store[dataset_id].copy()
+    datasets_store[dataset_id] = original_df
     cleaning_audit_logs[dataset_id] = []
+    database.update_dataset_state(dataset_id, original_df, [])
     return {
         "success": True,
         "message": "Dataset reverted to original state.",
-        "quality": evaluate_data_quality(datasets_store[dataset_id])
+        "quality": evaluate_data_quality(original_df)
     }
 
 @app.post("/api/v1/sql/query")
@@ -224,31 +286,50 @@ def get_anomalies(dataset_id: str):
 
 @app.post("/api/v1/datasets/upload")
 async def upload_dataset(file: UploadFile = File(...)):
-    filename = file.filename
+    filename = file.filename or "uploaded.csv"
     content = await file.read()
-    
-    dataset_id = os.path.splitext(filename)[0].lower().replace(" ", "_").replace("-", "_")
-    
+
+    max_bytes = settings.MAX_UPLOAD_SIZE_MB * 1024 * 1024
+    if len(content) > max_bytes:
+        raise HTTPException(
+            status_code=413,
+            detail=f"File exceeds maximum allowed size of {settings.MAX_UPLOAD_SIZE_MB} MB.",
+        )
+
+    dataset_id = _sanitize_dataset_id(filename)
+    lower_name = filename.lower()
+
     try:
-        if filename.endswith(".csv"):
+        if lower_name.endswith(".csv"):
             df = pd.read_csv(io.BytesIO(content))
-        elif filename.endswith((".xlsx", ".xls")):
+        elif lower_name.endswith((".xlsx", ".xls")):
             df = pd.read_excel(io.BytesIO(content))
         else:
             raise HTTPException(status_code=400, detail="Only CSV and Excel files are supported.")
-            
-        datasets_store[dataset_id] = df.copy()
-        datasets_original_store[dataset_id] = df.copy()
-        cleaning_audit_logs[dataset_id] = []
-        
-        SAMPLE_METADATA[dataset_id] = {
+
+        meta = {
             "id": dataset_id,
             "name": dataset_id.replace("_", " ").title(),
             "category": "User Upload",
             "description": f"Uploaded file: {filename} with {len(df)} rows and {len(df.columns)} columns.",
-            "filename": filename
+            "filename": filename,
+            "is_sample": False,
         }
-        
+
+        datasets_store[dataset_id] = df.copy()
+        datasets_original_store[dataset_id] = df.copy()
+        cleaning_audit_logs[dataset_id] = []
+        SAMPLE_METADATA[dataset_id] = meta
+
+        database.save_dataset(
+            dataset_id=dataset_id,
+            meta=meta,
+            current_df=df,
+            original_df=df,
+            audit_logs=[],
+            is_sample=False,
+        )
+
         return {
             "success": True,
             "dataset_id": dataset_id,
@@ -257,6 +338,8 @@ async def upload_dataset(file: UploadFile = File(...)):
             "profile": profile_dataset(df),
             "quality": evaluate_data_quality(df)
         }
+    except HTTPException:
+        raise
     except Exception as e:
         raise HTTPException(status_code=400, detail=f"Failed to parse file: {str(e)}")
 

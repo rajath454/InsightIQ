@@ -1,6 +1,123 @@
+import json
+import logging
+import re
+import httpx
 import pandas as pd
-from typing import Dict, Any, List
+from typing import Dict, Any, List, Optional, Tuple
+from app.core.config import settings
 from app.services.sql_guard_service import execute_sandboxed_sql
+
+logger = logging.getLogger(__name__)
+
+
+def is_llm_active() -> bool:
+    provider = settings.LLM_PROVIDER.lower().strip()
+    if provider == "gemini" and settings.GEMINI_API_KEY.strip():
+        return True
+    if provider == "openai" and settings.OPENAI_API_KEY.strip():
+        return True
+    return False
+
+
+def _build_schema_summary(df: pd.DataFrame) -> str:
+    lines = []
+    for col in df.columns:
+        dtype = str(df[col].dtype)
+        samples = [str(v) for v in df[col].dropna().unique()[:3]]
+        sample_str = ", ".join(samples) if samples else "none"
+        lines.append(f"- {col} ({dtype}) | samples: {sample_str}")
+    return "\n".join(lines)
+
+
+def _strip_sql_fences(raw: str) -> str:
+    text = raw.strip()
+    fenced = re.search(r"```(?:sql)?\s*(.*?)```", text, flags=re.IGNORECASE | re.DOTALL)
+    if fenced:
+        text = fenced.group(1).strip()
+    return text.rstrip(";").strip()
+
+
+def _call_llm_text(prompt: str, timeout: float = 12.0) -> Optional[str]:
+    provider = settings.LLM_PROVIDER.lower().strip()
+    try:
+        if provider == "gemini" and settings.GEMINI_API_KEY.strip():
+            model = settings.LLM_MODEL or "gemini-1.5-flash"
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+            resp = httpx.post(
+                url,
+                params={"key": settings.GEMINI_API_KEY.strip()},
+                json={"contents": [{"parts": [{"text": prompt}]}]},
+                timeout=timeout,
+            )
+            resp.raise_for_status()
+            data = resp.json()
+            return data["candidates"][0]["content"]["parts"][0]["text"]
+
+        if provider == "openai" and settings.OPENAI_API_KEY.strip():
+            model = settings.LLM_MODEL if settings.LLM_MODEL.startswith("gpt") else "gpt-4o-mini"
+            resp = httpx.post(
+                "https://api.openai.com/v1/chat/completions",
+                headers={"Authorization": f"Bearer {settings.OPENAI_API_KEY.strip()}"},
+                json={
+                    "model": model,
+                    "messages": [{"role": "user", "content": prompt}],
+                    "temperature": 0.1,
+                },
+                timeout=timeout,
+            )
+            resp.raise_for_status()
+            data = resp.json()
+            return data["choices"][0]["message"]["content"]
+    except Exception as exc:
+        logger.warning("LLM provider '%s' call failed, falling back cleanly: %s", provider, exc)
+    return None
+
+
+def _synthesize_sql_with_llm(question: str, df: pd.DataFrame, table_name: str = "dataset") -> Optional[str]:
+    if not is_llm_active():
+        return None
+    schema = _build_schema_summary(df)
+    prompt = (
+        f"You are a SQLite analyst. Write ONE read-only SELECT query against table `{table_name}` "
+        f"to answer the user's question. Return ONLY the raw SQL query with no explanation.\n\n"
+        f"Schema ({len(df)} rows):\n{schema}\n\n"
+        f"Question: {question}"
+    )
+    raw = _call_llm_text(prompt)
+    if not raw:
+        return None
+    cleaned = _strip_sql_fences(raw)
+    return cleaned if cleaned else None
+
+
+def _generate_narrative_with_llm(
+    question: str, query: str, rows: List[Dict[str, Any]], row_count: int
+) -> Tuple[Optional[str], Optional[str]]:
+    if not is_llm_active() or not rows:
+        return None, None
+    preview = json.dumps(rows[:10], default=str)
+    prompt = (
+        "Given the verified SQL result below, respond strictly as JSON with keys "
+        '"interpretation" and "recommendation" (each 1 concise executive sentence). '
+        "Do NOT invent numbers absent from the result.\n\n"
+        f"Question: {question}\n"
+        f"SQL: {query}\n"
+        f"Total matched rows: {row_count}\n"
+        f"Top rows JSON: {preview}"
+    )
+    raw = _call_llm_text(prompt)
+    if not raw:
+        return None, None
+    try:
+        cleaned = raw.strip()
+        fenced = re.search(r"```(?:json)?\s*(.*?)```", cleaned, flags=re.IGNORECASE | re.DOTALL)
+        if fenced:
+            cleaned = fenced.group(1).strip()
+        parsed = json.loads(cleaned)
+        return parsed.get("interpretation"), parsed.get("recommendation")
+    except Exception as exc:
+        logger.warning("Failed to parse LLM narrative JSON: %s", exc)
+        return None, None
 
 def synthesize_query_for_question(question: str, df: pd.DataFrame, table_name: str = "dataset") -> str:
     q = question.lower()
@@ -69,9 +186,20 @@ def synthesize_query_for_question(question: str, df: pd.DataFrame, table_name: s
         return "SELECT * FROM dataset LIMIT 10"
 
 def generate_copilot_response(df: pd.DataFrame, question: str, sql_override: str = None) -> Dict[str, Any]:
-    query = sql_override or synthesize_query_for_question(question, df)
+    llm_query = None if sql_override else _synthesize_sql_with_llm(question, df)
+    query = sql_override or llm_query or synthesize_query_for_question(question, df)
+    used_llm = bool(llm_query)
     execution_result = execute_sandboxed_sql(df, query)
-    
+
+    # If an LLM-generated query hit a SQLite syntax/column error, retry safely with rule fallback
+    if not execution_result["success"] and used_llm and not sql_override:
+        fallback_query = synthesize_query_for_question(question, df)
+        fallback_result = execute_sandboxed_sql(df, fallback_query)
+        if fallback_result["success"]:
+            query = fallback_query
+            execution_result = fallback_result
+            used_llm = False
+
     if not execution_result["success"]:
         return {
             "question": question,
@@ -82,7 +210,8 @@ def generate_copilot_response(df: pd.DataFrame, question: str, sql_override: str
             "calculation": f"Query: {query}",
             "interpretation": "The query could not be executed safely on the target schema.",
             "recommendation": "Review the column names in the Data Profiler tab and refine your query.",
-            "chart_config": None
+            "chart_config": None,
+            "llm_provider": settings.LLM_PROVIDER if used_llm else "mock",
         }
         
     rows = execution_result["rows"]
@@ -101,8 +230,9 @@ def generate_copilot_response(df: pd.DataFrame, question: str, sql_override: str
         fact = f"Top performer is '{top_row[first_col]}' with {second_col} = {top_row[second_col]} across {len(rows)} grouped segments."
         
     calculation = f"SQL: `{query}`. Verified with sqlglot AST sandboxing (read-only execution in {execution_result['execution_time_ms']}ms)."
-    interpretation = f"Analyzed {execution_result['row_count']} total rows. Data exhibits significant concentration in leading categories, indicating primary drivers of business activity."
-    recommendation = "Focus operational optimization and marketing campaigns on high-leverage segments while addressing lagging underperformers."
+    llm_interp, llm_rec = _generate_narrative_with_llm(question, query, rows, execution_result["row_count"])
+    interpretation = llm_interp or f"Analyzed {execution_result['row_count']} total rows. Data exhibits significant concentration in leading categories, indicating primary drivers of business activity."
+    recommendation = llm_rec or "Focus operational optimization and marketing campaigns on high-leverage segments while addressing lagging underperformers."
     
     # Chart configuration
     chart_config = None
@@ -136,5 +266,6 @@ def generate_copilot_response(df: pd.DataFrame, question: str, sql_override: str
         "columns": cols,
         "rows": rows[:10],
         "execution_time_ms": execution_result["execution_time_ms"],
-        "chart_config": chart_config
+        "chart_config": chart_config,
+        "llm_provider": settings.LLM_PROVIDER if (used_llm or llm_interp) else "mock",
     }

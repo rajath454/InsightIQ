@@ -1,37 +1,41 @@
+# Render Blueprint — Unified Dynamic Fullstack Deployment (No Static Site)
+# Builds React frontend + FastAPI backend in one Docker container with PostgreSQL.
+databases:
+  - name: insightiq-db
+    databaseName: insightiq
+    user: insightiq
+    plan: free # Note: Render free Postgres expires after 30 days; upgrade for long-term storage
+
 services:
-  # Backend API Service (FastAPI)
   - type: web
-    name: insightiq-backend
-    runtime: python
-    buildCommand: pip install -r backend/requirements.txt
-    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    name: insightiq
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/v1/health
+    autoDeploy: true
     envVars:
-      - key: PYTHON_VERSION
-        value: 3.12.0
       - key: ENVIRONMENT
         value: production
       - key: DEBUG
-        value: false
-      - key: LLM_PROVIDER
-        value: mock
+        value: "false"
       - key: SECRET_KEY
         generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: insightiq-db
+          property: connectionString
       - key: SAMPLE_DATA_DIR
-        value: ../sample_data
+        value: /app/sample_data
+      - key: FRONTEND_DIST_DIR
+        value: /app/frontend/dist
       - key: CORS_ORIGINS
         value: "*"
-
-  # Frontend SPA (Static Site)
-  - type: web
-    name: insightiq-frontend
-    runtime: static
-    buildCommand: cd frontend && npm install && npm run build
-    staticPublishPath: frontend/dist
-    routes:
-      - type: rewrite
-        source: /*
-        destination: /index.html
-    envVars:
-      - key: VITE_API_BASE_URL
+      # Set LLM_PROVIDER to "gemini" or "openai" and add the matching API key in Render Dashboard
+      - key: LLM_PROVIDER
+        value: mock
+      - key: LLM_MODEL
+        value: gemini-1.5-flash
+      - key: GEMINI_API_KEY
         sync: false
-
+      - key: OPENAI_API_KEY
+        sync: false
